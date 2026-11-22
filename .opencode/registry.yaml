@@ -1,0 +1,14 @@
+version: "1.0"
+
+registry:
+  enabled: true
+  type: rtk
+  url: https://registry.opencode.dev
+  visibility: public
+  package_name: structlog4j
+
+versioning:
+  source: gradle.properties
+  version_field: version
+  auto_sync: true
+  sync_on_tags: true
