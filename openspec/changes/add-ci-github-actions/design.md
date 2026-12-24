@@ -81,7 +81,7 @@ find . -path '*/build/test-results/test/*.xml' -print -quit
 
 ### D8 — Dependency cache keyed on the build scripts
 
-`actions/cache@v4` over `~/.gradle/caches`, keyed on the hash of every `*.gradle.kts` (which covers root `settings.gradle.kts` and `buildSrc/src/main/kotlin/*.gradle.kts`) plus `gradle.properties`, with `restore-keys` falling back to the newest partial match. Only the dependency cache is stored — `~/.gradle/daemon` logs and registry state are left out, so the cache entry does not grow with every run.
+`actions/cache@v5` over `~/.gradle/caches`, keyed on the hash of every `*.gradle.kts` (which covers root `settings.gradle.kts` and `buildSrc/src/main/kotlin/*.gradle.kts`) plus `gradle.properties`, with `restore-keys` falling back to the newest partial match. Only the dependency cache is stored — `~/.gradle/daemon` logs and registry state are left out, so the cache entry does not grow with every run. `v5` is the node24 release; `v4` still runs but is flagged by GitHub as deprecated.
 
 The key must cover `buildSrc`: the convention plugin decides the dependency set (Lombok, SpotBugs, FindSecBugs), so a change there has to invalidate the cache. The mise action caches the toolchain separately with its own key — no overlap.
 
@@ -99,7 +99,7 @@ For a pull request `github.ref` is `refs/pull/<n>/merge`, so each PR gets its ow
 
 ### D10 — Actions referenced by version tag
 
-`actions/checkout@v6`, `jdx/mise-action@v5`, `actions/cache@v4`, `dorny/test-reporter@v3` — the same versions the reference project uses. The user explicitly chose tags over commit SHAs; the residual supply-chain risk is recorded in Risks, and the permissions in D5 cap the blast radius.
+`actions/checkout@v6`, `jdx/mise-action@v5`, `actions/cache@v5`, `dorny/test-reporter@v3` — the reference project's versions, except the cache action, which moves to `v5` because `v4` targets the deprecated node20 runtime. The user explicitly chose tags over commit SHAs; the residual supply-chain risk is recorded in Risks, and the permissions in D5 cap the blast radius.
 
 ## Risks / Trade-offs
 
