@@ -301,6 +301,1665 @@ dependencies:
   - path: skills/ponytail/LICENSE
     source: LICENSE
     hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- repo_url: github/awesome-copilot
+  name: awesome-copilot
+  host: github.com
+  resolved_commit: 72b50b3a8e3730d0d4f715cb8202740894414f74
+  version: unknown
+  package_type: skill_bundle
+  deployed_files:
+  - .agents/skills/java-docs
+  - .agents/skills/java-docs/LICENSE
+  - .agents/skills/java-docs/SKILL.md
+  - .agents/skills/java-junit
+  - .agents/skills/java-junit/LICENSE
+  - .agents/skills/java-junit/SKILL.md
+  - .agents/skills/java-junit/references/assertj-and-mockito.md
+  - .agents/skills/java-junit/references/build-setup.md
+  - .agents/skills/java-upgrade
+  - .agents/skills/java-upgrade/LICENSE
+  - .agents/skills/java-upgrade/SKILL.md
+  - .agents/skills/java-upgrade/references/java-11-to-17.md
+  - .agents/skills/java-upgrade/references/java-17-to-21.md
+  - .agents/skills/java-upgrade/references/java-21-to-25.md
+  - .agents/skills/java-upgrade/references/upstream-sources.md
+  deployed_file_hashes:
+    .agents/skills/java-docs/LICENSE: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+    .agents/skills/java-docs/SKILL.md: sha256:efc6ef95b4af71c8cf1a4f127c06e9f260e314dda81ba1862f140eef09956cec
+    .agents/skills/java-junit/LICENSE: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+    .agents/skills/java-junit/SKILL.md: sha256:836790283679a14b3e1c78ff2f5f596361f4b8155077355f4afa343a4355c537
+    .agents/skills/java-junit/references/assertj-and-mockito.md: sha256:57ba321cde1b425f9a40ecf377f395d29dce922891f6c54b22f4ccb3e76b7482
+    .agents/skills/java-junit/references/build-setup.md: sha256:97193e9a1fca184a222811c0b9051f842fc8f1502bb7caa31929dbcad868e439
+    .agents/skills/java-upgrade/LICENSE: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+    .agents/skills/java-upgrade/SKILL.md: sha256:c443266cc8c77ddefbfaa12ec013c87db4647bfa76353111c994b49e50a61702
+    .agents/skills/java-upgrade/references/java-11-to-17.md: sha256:d63d4a0fc58089c2df342ecff6f76bdcb78ec116be265a4d1fd7c879af479d75
+    .agents/skills/java-upgrade/references/java-17-to-21.md: sha256:24ee77f15c8ce2ba7a757b5202d19c9f6a4b3d7e9915f2a5bb4774087bb061d9
+    .agents/skills/java-upgrade/references/java-21-to-25.md: sha256:2f558a84db94a9e88f879d0cedaf4538f9b9d3f89e791c5281a032e9af9e1b09
+    .agents/skills/java-upgrade/references/upstream-sources.md: sha256:50b5684be6e8c820b466498ab7f5317932857f92f2168930926da50bc9fdc1fd
+  content_hash: sha256:6c849420d2d0e7f5a13ac89a9f4459666e3a2a7d09910618a421fd0339229e75
+  skill_subset:
+  - java-docs
+  - java-junit
+  - java-upgrade
+  carried_licenses:
+  - path: .github/skills/agentic-workflows/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: .github/skills/awesome-copilot-plugin-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: .github/skills/code-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: .github/skills/create-canvas-extension/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/3d-printing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/acquire-codebase-knowledge/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/acreadiness-assess/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/acreadiness-generate-instructions/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/acreadiness-policy/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/activity-log/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ad-campaign-analyzer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/add-educational-comments/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/adobe-after-effects-integrations/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/adobe-after-effects-scripting/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/adobe-illustrator-integrations/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/adobe-illustrator-scripting/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/agent-governance/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/agent-owasp-compliance/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/agent-skill-stack/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/agent-supply-chain/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/agentic-eval/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ai-prompt-engineering-safety-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ai-ready/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/api-breaking-change-detector/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/apple-appstore-reviewer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arch-linux-triage/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/architecture-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arduino-azure-iot-edge-integration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-ai-provider-integration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-annotation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-dataset/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-evaluator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-experiment/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-instrumentation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-link/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-prompt-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/arize-trace/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aspire/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aspnet-minimal-api-openapi/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/audit-integrity/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/automate-this/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/autoresearch/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aws-cdk-python-setup/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aws-cloudwatch-investigation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aws-cost-optimize/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aws-resource-health-diagnose/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aws-resource-query/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/aws-well-architected-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/az-cost-optimize/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-architecture-autopilot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-container-registry-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-deployment-preflight/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-developer-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-devops-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-logic-apps-standard-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-pricing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-resource-health-diagnose/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-smart-city-iot-solution-builder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-static-web-apps/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/azure-well-architected-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/batch-files/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/batch-script-progress/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/bench-read/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/bigquery-pipeline-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/boost-prompt/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/brag-sheet/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/breakdown-epic-arch/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/breakdown-epic-pm/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/breakdown-feature-implementation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/breakdown-feature-prd/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/breakdown-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/breakdown-test/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/bug-receipt/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/bug-reproduction-brief/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/build-evidence-map/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/caption-qa/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/centos-linux-triage/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/chrome-devtools/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/chromium-tab-visibility/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/cli-mastery/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/cloud-design-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/code-exemplars-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/code-tour/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/codebase-memory-mcp/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/codeql/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/comment-code-generate-a-tutorial/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/commit-message-storyteller/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/competitor-ad-intelligence/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/containerize-aspnet-framework/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/containerize-aspnetcore/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/content-management-systems/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/context-map/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/conventional-branch/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/conventional-commit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/convert-excel-to-md/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/convert-pdf-to-md/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/convert-plaintext-to-md/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/convert-word-to-md/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-cli-quickstart/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-instructions-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-pr-autopilot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-sdk/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-spaces/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-studio-agent-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/copilot-usage-metrics/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/cosmosdb-datamodeling/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-agentsmd/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-architectural-decision-record/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-github-action-workflow-specification/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-github-issue-feature-from-specification/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-github-issues-feature-from-implementation-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-github-issues-for-unmet-specification-requirements/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-implementation-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-llms/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-quarkus-project/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-readme/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-specification/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-spring-boot-java-project/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-spring-boot-kotlin-project/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-technical-spike/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/create-tldr-page/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/creating-oracle-to-postgres-master-migration-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/creating-oracle-to-postgres-migration-bug-report/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/creating-oracle-to-postgres-migration-integration-tests/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/csharp-async/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/csharp-docs/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/csharp-mstest/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/csharp-nunit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/csharp-tunit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/csharp-xunit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/cypress-flake-fixer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/d2-erd-to-entities/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/d365-solution-blueprint/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/daily-focus-board/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/daily-prep/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/data-breach-blast-radius/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/datanalysis-credit-risk/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dataverse-python-advanced-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dataverse-python-production-code/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dataverse-python-quickstart/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dataverse-python-usecase-builder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/debian-linux-triage/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/declarative-agents/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dependabot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/desk-journal/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/desk-open/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/devops-rollout-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/diagnose-ci-gate/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/diagnose/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/doc-and-modernize/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/docs-sync-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/documentation-writer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dotnet-best-practices/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dotnet-design-pattern-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dotnet-mcp-builder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dotnet-timezone/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/dotnet-upgrade/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/doublecheck/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/draw-io-diagram-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/drawio/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/editorconfig/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ef-core/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/efcore-d2-db-diagram/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/em-dash/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/email-drafter/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/embedding-anisotropy-check/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/entra-agent-user/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/eval-driven-dev/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/exam-ready/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/excalidraw-diagram-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/eyeball/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/fabric-lakehouse/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/fedora-linux-triage/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/finalize-agent-prompt/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/finnish-humanizer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/first-ask/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-apps-canvas-edit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-apps-canvas-mcp/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-apps-canvas-read/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-apps-canvas-ship/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-automate-build/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-automate-debug/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-automate-governance/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-automate-mcp/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/flowstudio-power-automate-monitoring/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/fluentui-blazor/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/folder-structure-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/foundry-agent-sync/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/foundry-agentic-loop/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/foundry-hosted-agent-copilotkit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/freecad-scripts/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/from-the-other-side-anitta/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/from-the-other-side-quinn/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/from-the-other-side-vega/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/from-the-other-side-wiggins/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/game-engine/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gdpr-compliant/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gem-devops-guidelines/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gen-specs-as-issues/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/generate-custom-instructions-from-codebase/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/generate-image/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/geofeed-tuner/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gh-attach/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/git-commit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/git-flow-branch-creator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-actions-efficiency/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-actions-hardening/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-actions-runtime-upgrade-conventions/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-codespaces-efficiency/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-copilot-starter/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-issues/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/github-release/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gitmoji/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/globestudio/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/go-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gsap-framer-scroll-animation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-0-to-1-launch/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-ai-gtm/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-board-and-investor-communication/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-developer-ecosystem/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-enterprise-account-planning/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-enterprise-onboarding/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-operating-cadence/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-partnership-architecture/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-positioning-strategy/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-product-led-growth/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/gtm-technical-product-pricing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/harness-engineering/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/image-annotations/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/image-manipulation-image-magick/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/impediment-prioritization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/import-infrastructure-as-code/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/incident-postmortem/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ingress-nginx-security-backport/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/integrate-context-matic/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/intent-drift/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ios-accessibility-localization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ios-app-architecture/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ios-platform-features/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ios-testing-debugging/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ios-version-upgrades/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/issue-fields-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-add-graalvm-native-image-support/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-debugging/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-development/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-diagnostics/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-docs/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-helidon/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-hibernate-jpa/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-junit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-refactoring-extract-method/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-refactoring-remove-parameter/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-springboot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-testcontainers/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/java-upgrade/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/javascript-typescript-jest/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/javax-to-jakarta-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/kotlin-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/kotlin-springboot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/landing-page-conversion-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/latchshot-page-capture/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/lean-comments/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/legacy-circuit-mockups/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/linkedin-post-formatter/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/lsp-setup/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/macos-golden-gate-design/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/make-blog-post/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/make-repo-contribution/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/markdown-to-html/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/markdown-to-word-mermaid/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/markstream-install/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-copilot-studio-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-create-adaptive-cards/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-create-declarative-agent/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-deploy-manage-agents/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-implementation-security-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-release-qa/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mcp-security-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/md-to-docx/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/meeting-minutes/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/memory-merger/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mentoring-juniors/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/microsoft-agent-framework/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/microsoft-code-reference/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/microsoft-docs/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/microsoft-skill-creator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/microsoft-store-publisher/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/migrating-oracle-to-postgres-data-access-code/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/migrating-oracle-to-postgres-stored-procedures/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/minecraft-plugin-development/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mini-context-graph/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mkdocs-translations/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/msgraph-sdk/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/msstore-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/multi-stage-dockerfile/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mvvm-toolkit-di/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mvvm-toolkit-messenger/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/mvvm-toolkit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/namecheap/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/nano-banana-pro-openrouter/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/napkin/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/next-intl-add-language/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/noob-mode/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/npm-trusted-publishing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/nuget-manager/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/on-device-delegate/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/onboard-context-matic/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/oo-component-documentation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/openapi-to-application-code/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/openapi-to-application-java-spring-boot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/optimize-simplicite-logs/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pdftk-server/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/penpot-uiux-design/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/performance-review-writer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pester-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pester-should-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/phoenix-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/phoenix-evals/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/phoenix-tracing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/php-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pinecone-rag/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/planning-oracle-to-postgres-migration-integration-testing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/plantuml-ascii/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/playwright-automation-fill-in-form/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/playwright-explore-website/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/playwright-generate-test/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/poka-yoke/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/polytype-middleware/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ponder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/postgresql-code-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/postgresql-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-apps-code-app-scaffold/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-bi-dax-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-bi-model-design-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-bi-performance-troubleshooting/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-bi-report-design-consultation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-platform-alm-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-platform-architect/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/power-platform-mcp-connector-suite/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/powerbi-modeling/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pr-address-feedback/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pr-artifact-explorer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pr-dashboard/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pr-screenshots/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/prd/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/premium-frontend-ui/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/project-workflow-analysis-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/prompt-optimizer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/protobuf-grpc-api-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/publish-to-pages/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/pytest-coverage/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/python-azure-iot-edge-modules/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/python-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/python-pypi-package-builder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-clients-sdk/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-deployment-options/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-model-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-monitoring/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-monitoring/debugging/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-monitoring/setup/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-performance-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-performance-optimization/indexing-performance-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-performance-optimization/memory-usage-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-performance-optimization/search-speed-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/minimize-latency/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-data-volume/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-data-volume/horizontal-scaling/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-data-volume/sliding-time-window/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-data-volume/tenant-scaling/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-data-volume/vertical-scaling/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-qps/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-scaling/scaling-query-volume/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-search-quality/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-search-quality/diagnosis/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-search-quality/search-strategies/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/qdrant-version-upgrade/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/quarkus-application-development/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/quarkus-dev-services-and-testing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/quarkus-native-and-container/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/quasi-coder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react-audit-grep-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react-container-presentation-component/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react18-batching-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react18-dep-compatibility/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react18-enzyme-to-rtl/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react18-legacy-context/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react18-lifecycle-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react18-string-refs/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react19-concurrent-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react19-source-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/react19-test-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/readme-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/rebase-current-branch/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/receipts/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/refactor-method-complexity-reduce/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/refactor-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/refactor/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/remember-interactive-programming/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/remember/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/repo-standardizer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/repo-story-time/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/resx-source-generator-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/review-and-refactor/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/reviewing-oracle-to-postgres-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/rhino3d-scripts/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/roslyn-analyzers/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/roundup-setup/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/roundup/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ruby-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ruff-recursive-fix/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/rust-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/salesforce-apex-quality/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/salesforce-component-standards/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/salesforce-flow-design/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/sandbox-npm-install/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/scaffolding-oracle-to-postgres-migration-test-project/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/scoutqa-test/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/screen-recording/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/secret-scanning/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/security-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/semantic-kernel/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/server-side-conversion-tracking/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/setup-my-iq/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/shopify-review-triage/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/shuffle-json-data/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/signal-write/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/skill-distribution-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/slang-shader-engineer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/snowflake-semanticview/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/speak-summary/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/sponsor-finder/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/spring-boot-4-migration/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/spring-boot-testing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/spring-observability/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/spring-security/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/sql-code-review/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/sql-object-impact-analysis/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/sql-optimization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/sql-server-table-reconciliation/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ssma-console/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/steno-mode/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/structured-autonomy-generate/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/structured-autonomy-implement/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/structured-autonomy-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/suggest-awesome-github-copilot-agents/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/suggest-awesome-github-copilot-instructions/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/suggest-awesome-github-copilot-skills/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/supabase-rls-policies/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/swift-concurrency/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/swift-language/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/swift-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/swiftdata/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/swiftui/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/system-commandline-cli/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/technical-job-search/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/technology-stack-blueprint-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/terraform-azurerm-set-diff-analyzer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/test-gap-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/threat-model-analyst/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/tiny-stepping/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/tldr-prompt/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/tm7-threat-model/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/transloadit-media-processing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/tugboat/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/typescript-mcp-server-generator/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/typespec-api-operations/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/typespec-create-agent/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/typespec-create-api-plugin/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/ui-screenshots/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/unit-test-vue-pinia/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/update-avm-modules-in-bicep/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/update-implementation-plan/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/update-llms/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/update-markdown-file-index/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/update-specification/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/upstash-redis/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/v-development/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/vardoger-analyze/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/vcpkg/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/verify-agent-action/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/vscode-ext-commands/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/vscode-ext-localization/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/web-design-reviewer/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/webapp-testing/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/webmcpify/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/what-context-needed/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/winui3-migration-guide/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/workiq-copilot/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/workshop-create/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/write-coding-standards-from-file/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+  - path: skills/x-twitter-scraper/LICENSE
+    source: LICENSE
+    hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+- repo_url: gradle/gradle-skills
+  name: gradle-best-practices
+  host: github.com
+  resolved_commit: 02d98d4ed55c422fd718aa909aa0c2fab3519c83
+  version: unknown
+  virtual_path: skills/gradle-best-practices
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/gradle-best-practices
+  - .agents/skills/gradle-best-practices/LICENSE
+  - .agents/skills/gradle-best-practices/SKILL.md
+  - .agents/skills/gradle-best-practices/metadata.json
+  - .agents/skills/gradle-best-practices/references/dependencies.md
+  - .agents/skills/gradle-best-practices/references/detection.md
+  - .agents/skills/gradle-best-practices/references/fixes/apply_exclusions_narrowly.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_after_evaluate.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_computations_in_configuration_phase.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_depends_on.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_duplicate_dependencies.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_eager_file_collection_apis.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_empty_projects.md
+  - .agents/skills/gradle-best-practices/references/fixes/avoid_provider_get_outside_task_action.md
+  - .agents/skills/gradle-best-practices/references/fixes/build-published-artifacts-securely.md
+  - .agents/skills/gradle-best-practices/references/fixes/builds_should_be_reproducible.md
+  - .agents/skills/gradle-best-practices/references/fixes/consider_use_of_incubating_apis_carefully.md
+  - .agents/skills/gradle-best-practices/references/fixes/default_path_sensitivities.md
+  - .agents/skills/gradle-best-practices/references/fixes/do_not_use_gradle_properties_in_subprojects.md
+  - .agents/skills/gradle-best-practices/references/fixes/do_not_use_internal_apis.md
+  - .agents/skills/gradle-best-practices/references/fixes/dont_access_project_instance_inside_task.md
+  - .agents/skills/gradle-best-practices/references/fixes/dont_assume_plugin_order.md
+  - .agents/skills/gradle-best-practices/references/fixes/dont_depend_on_kotlin_stdlib.md
+  - .agents/skills/gradle-best-practices/references/fixes/dont_hardcode_task_names.md
+  - .agents/skills/gradle-best-practices/references/fixes/dont_resolve_configurations_before_task_execution.md
+  - .agents/skills/gradle-best-practices/references/fixes/favor_collection_properties.md
+  - .agents/skills/gradle-best-practices/references/fixes/favor_composite_builds.md
+  - .agents/skills/gradle-best-practices/references/fixes/group_describe_tasks.md
+  - .agents/skills/gradle-best-practices/references/fixes/map_versus_flatmap.md
+  - .agents/skills/gradle-best-practices/references/fixes/modularize_builds.md
+  - .agents/skills/gradle-best-practices/references/fixes/name_version_catalog_entries.md
+  - .agents/skills/gradle-best-practices/references/fixes/name_your_root_project.md
+  - .agents/skills/gradle-best-practices/references/fixes/no_source_in_root.md
+  - .agents/skills/gradle-best-practices/references/fixes/obtain_loggers_via_logging_get_logger.md
+  - .agents/skills/gradle-best-practices/references/fixes/prefer_bin_distribution.md
+  - .agents/skills/gradle-best-practices/references/fixes/run_gradle_on_external_projects.md
+  - .agents/skills/gradle-best-practices/references/fixes/set_up_repositories_in_settings.md
+  - .agents/skills/gradle-best-practices/references/fixes/single-gav-string.md
+  - .agents/skills/gradle-best-practices/references/fixes/test_custom_types_with_testkit.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_attributes_on_configurations.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_build_cache.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_cacheability_annotations.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_configuration_cache.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_content_filtering.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_convention_plugins.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_kotlin_dsl.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_latest_minor_versions.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_the_gradle_properties_file.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_the_plugins_block.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_unique_output_files_and_directories.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_utf8_encoding.md
+  - .agents/skills/gradle-best-practices/references/fixes/use_version_catalogs.md
+  - .agents/skills/gradle-best-practices/references/fixes/validate_gradle_checksum.md
+  - .agents/skills/gradle-best-practices/references/fixes/validate_wrapper_checksum.md
+  - .agents/skills/gradle-best-practices/references/general.md
+  - .agents/skills/gradle-best-practices/references/index.md
+  - .agents/skills/gradle-best-practices/references/performance.md
+  - .agents/skills/gradle-best-practices/references/security.md
+  - .agents/skills/gradle-best-practices/references/structuring-builds.md
+  - .agents/skills/gradle-best-practices/references/tasks.md
+  - .agents/skills/gradle-best-practices/references/testing.md
+  deployed_file_hashes:
+    .agents/skills/gradle-best-practices/LICENSE: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+    .agents/skills/gradle-best-practices/SKILL.md: sha256:f03755a84004d59beb91e4219f866da84efa39f0a4da518ffaa8decdb74d6f52
+    .agents/skills/gradle-best-practices/metadata.json: sha256:215bf6761fe1d4a478e20a8d8fb4a342e0fc7662a6c7227bc6ada7c353642c5a
+    .agents/skills/gradle-best-practices/references/dependencies.md: sha256:4bbcbb8b4dca05249e1907ed56328bce204ddea0fb7b2dca663c5dc5dbe8af15
+    .agents/skills/gradle-best-practices/references/detection.md: sha256:3ae9f9299e52c961b657b1e7c7bb71fb6998e24cbef45ce31e47e546482fa6c3
+    .agents/skills/gradle-best-practices/references/fixes/apply_exclusions_narrowly.md: sha256:ed068516d919d0d690f9db165a4fc3deef85095c3e77de571c7d9c6d90d0cb31
+    .agents/skills/gradle-best-practices/references/fixes/avoid_after_evaluate.md: sha256:ae8bd99dded03e83523029a71bebab1d0c70af4cfb9fdffae7ae1a572fdbf991
+    .agents/skills/gradle-best-practices/references/fixes/avoid_computations_in_configuration_phase.md: sha256:5c1b8e63ef7f9cbcb97adc52089aaa2dd2aee0f1f1e10d14908e5ef545ac897c
+    .agents/skills/gradle-best-practices/references/fixes/avoid_depends_on.md: sha256:55da004a94e5718d8a4ca68c1e3babd6ba18e450a657b11ae900d63d4635b5dc
+    .agents/skills/gradle-best-practices/references/fixes/avoid_duplicate_dependencies.md: sha256:7e6dae61e8cf304373873a89422c84b4426617deb3e42686eb4a76187d564df3
+    .agents/skills/gradle-best-practices/references/fixes/avoid_eager_file_collection_apis.md: sha256:c7bfdae7e4d5d7e3f1b845eac3539222581ee223f0036ac34a49345c0867bf55
+    .agents/skills/gradle-best-practices/references/fixes/avoid_empty_projects.md: sha256:3122e701deeb89cec2910787185ad6a42b3b7f6387c090e9a02e9ce2d0a8529c
+    .agents/skills/gradle-best-practices/references/fixes/avoid_provider_get_outside_task_action.md: sha256:2caf0297d2efb887f5499f3856fc161dafa311850276c5aed6467b15a7228ed9
+    .agents/skills/gradle-best-practices/references/fixes/build-published-artifacts-securely.md: sha256:0becb800eb3b33ac7c2ba6f0a452fcd42e7f10dd04f6aefb5d9781b5f9c5c248
+    .agents/skills/gradle-best-practices/references/fixes/builds_should_be_reproducible.md: sha256:85a8aa17b7734f7a40f91a1700daa8dbdde4d509c8a7340f23fad8c85e2b8714
+    .agents/skills/gradle-best-practices/references/fixes/consider_use_of_incubating_apis_carefully.md: sha256:f98f28c507d381139125dd66b2b24d014f69b3ceb22ef5cada29947c26c4acad
+    .agents/skills/gradle-best-practices/references/fixes/default_path_sensitivities.md: sha256:f64e0b0e4d93ec36f8cebb049ca108ea69c62fa36c7182404cad9379b40faedc
+    .agents/skills/gradle-best-practices/references/fixes/do_not_use_gradle_properties_in_subprojects.md: sha256:4503a114e4b394c19a52403716e99e25329261e06ddddf67b385bd45a8d0ffa5
+    .agents/skills/gradle-best-practices/references/fixes/do_not_use_internal_apis.md: sha256:141f6ef1906f4e01e91a14d2983b37680a6f1b0332f3f8e3dba844ebea0fea86
+    .agents/skills/gradle-best-practices/references/fixes/dont_access_project_instance_inside_task.md: sha256:8894ec05f3d9319c24d0ee216da558e03b266c48e2b12a1d2194c2b445ffc97f
+    .agents/skills/gradle-best-practices/references/fixes/dont_assume_plugin_order.md: sha256:d1e47eda43070a720ab2b0683f823f4cff153881fe65301dbba4eefda2e67d12
+    .agents/skills/gradle-best-practices/references/fixes/dont_depend_on_kotlin_stdlib.md: sha256:e38f1483b3f6461c1decfd1e898b5760429b8a6932e338ed064c009e00376ed0
+    .agents/skills/gradle-best-practices/references/fixes/dont_hardcode_task_names.md: sha256:7555bf5bbf4dda3879b6a62e28df4c9f8042582cd84a7aa3e011042ae67f4a99
+    .agents/skills/gradle-best-practices/references/fixes/dont_resolve_configurations_before_task_execution.md: sha256:318158a148e47e28a7b810e62cba0f4c900c09ac5f947f53222068f6b391ccad
+    .agents/skills/gradle-best-practices/references/fixes/favor_collection_properties.md: sha256:44c84348210abb11f6bd7aa89c6bea87125b1e301deb0094428866a7e8869dc4
+    .agents/skills/gradle-best-practices/references/fixes/favor_composite_builds.md: sha256:a698df834ba6360d107ec722455e537830cc7a867045fe684b07b686d200831a
+    .agents/skills/gradle-best-practices/references/fixes/group_describe_tasks.md: sha256:c1eb006037197ba69abd10e9569b01db359f6debb680143e49d3dfb259da957d
+    .agents/skills/gradle-best-practices/references/fixes/map_versus_flatmap.md: sha256:c574767b7c199c81c7c1f57b8bff32edd4866ec84a7a525f758f21c396a82424
+    .agents/skills/gradle-best-practices/references/fixes/modularize_builds.md: sha256:7f7ea9bf6d30ea9206d27359224dde98193b59e735d58e91bc7b1d8879687295
+    .agents/skills/gradle-best-practices/references/fixes/name_version_catalog_entries.md: sha256:106e93c5fedd03ea5f0783bc6aa6a4902258b916974ed8a1ff7b2f6872a8137a
+    .agents/skills/gradle-best-practices/references/fixes/name_your_root_project.md: sha256:e5fb7ea6ed4dd4ab955964968571792cb29a3fc10fa00594fc5006cd3910b3fc
+    .agents/skills/gradle-best-practices/references/fixes/no_source_in_root.md: sha256:6d46e3e7ea22d4633d40a38ae84068b7af92a894b34be27bf436b2da4fe0ab45
+    .agents/skills/gradle-best-practices/references/fixes/obtain_loggers_via_logging_get_logger.md: sha256:928c64ecf992d5e9315e5233173b6216583df15311e1cc765071656a08382d40
+    .agents/skills/gradle-best-practices/references/fixes/prefer_bin_distribution.md: sha256:1fd22f013dae32f3c093fa3ca5f47f3db4bbcd4982372cdefe16c5ec38c0ce62
+    .agents/skills/gradle-best-practices/references/fixes/run_gradle_on_external_projects.md: sha256:e4f68a260987cf8a66274351303670a19669010e6d554115b8a2e8be73f6372c
+    .agents/skills/gradle-best-practices/references/fixes/set_up_repositories_in_settings.md: sha256:c6d205bbf21cb0321b8223959b98328a00867ae7fb7d0ab448062bfda480f24b
+    .agents/skills/gradle-best-practices/references/fixes/single-gav-string.md: sha256:035d39afee6d76f6a721d30e36e2f229638bf9e588d67749347d92eb066796d4
+    .agents/skills/gradle-best-practices/references/fixes/test_custom_types_with_testkit.md: sha256:7db40fe7ccc8830324a7b3bb30d94fddc82e69fdf93afc936a618ec6b897505e
+    .agents/skills/gradle-best-practices/references/fixes/use_attributes_on_configurations.md: sha256:69ea0dda2e136c00fac31401483ad18d9e9a2e09ff5363f62e8efe5946319b15
+    .agents/skills/gradle-best-practices/references/fixes/use_build_cache.md: sha256:fee20ce1052915584496b28acd9038eafe8b90888dfcead67a3f0b9081d28413
+    .agents/skills/gradle-best-practices/references/fixes/use_cacheability_annotations.md: sha256:c14d2e1cbce43647edb8846d778d3093ae904cc4796a06f76a57ff37c1576f7a
+    .agents/skills/gradle-best-practices/references/fixes/use_configuration_cache.md: sha256:ee5007793986ddb6837cd2d0a034c26ff2fcf6ad579c2caad5c6e408ff453364
+    .agents/skills/gradle-best-practices/references/fixes/use_content_filtering.md: sha256:2a74a390d76737d50ede0b2f90b2acb8cd2296948b68e82f21d6dfc4df8b7d03
+    .agents/skills/gradle-best-practices/references/fixes/use_convention_plugins.md: sha256:de0a1f4de0a39a0f6eda51fcce5443dc86fc8133d343e4c2f6c5041e32c02c88
+    .agents/skills/gradle-best-practices/references/fixes/use_kotlin_dsl.md: sha256:3b64c040a412f9c11cdc1870e1b8c10cc575fcfa0d1703d9478eed624375ad07
+    .agents/skills/gradle-best-practices/references/fixes/use_latest_minor_versions.md: sha256:73e9926aadabe4f1b193eff8904a8e375945e9ebffb4dae0de97a98b57510807
+    .agents/skills/gradle-best-practices/references/fixes/use_the_gradle_properties_file.md: sha256:f8c96b8916ac529e2a5a04974ffd758a8c24ad885bf2e60f9d2e6efa4c4dd15a
+    .agents/skills/gradle-best-practices/references/fixes/use_the_plugins_block.md: sha256:d86f8f3aa6ddf5343b9e936f32aeb2b484947bb739e00b018fa15987275aaeb4
+    .agents/skills/gradle-best-practices/references/fixes/use_unique_output_files_and_directories.md: sha256:323c20a07810a64d33cd615540fe74a0204066c21691948fbc4c55b8ed8a7b5e
+    .agents/skills/gradle-best-practices/references/fixes/use_utf8_encoding.md: sha256:5ebd20f3e84b73c8e44e85dae1de5f951c212fb024cd078ff2206777236017cf
+    .agents/skills/gradle-best-practices/references/fixes/use_version_catalogs.md: sha256:b2ec316e1486f6a229ebf885b1d589881d375dd433abf5b33596db589dd0cbda
+    .agents/skills/gradle-best-practices/references/fixes/validate_gradle_checksum.md: sha256:40188c66cf5ba0ae3443defca7d8ff3d094b2f5b7e4cc45d449ebe2ccd53705e
+    .agents/skills/gradle-best-practices/references/fixes/validate_wrapper_checksum.md: sha256:f810c2c91549ae671ba8f28bdc0415e567c64150faf30b3939a5d944118dc4eb
+    .agents/skills/gradle-best-practices/references/general.md: sha256:a1a9128ee2c806914b27bdc1902e746da3df0bd28b8e459e4778842c33d986f6
+    .agents/skills/gradle-best-practices/references/index.md: sha256:4b2aad927eefea0dfefc24dc391c45cee42dff6a265fee12d42a368e3386b150
+    .agents/skills/gradle-best-practices/references/performance.md: sha256:f11f721e83c37cac0f1bce6b425cc5b1970a9b6a5455cc0b9f7296cf0693d37d
+    .agents/skills/gradle-best-practices/references/security.md: sha256:84b0cfe822ba358eb236a2bda3c86816a85e527aa7308bd9c1638448617d5bb0
+    .agents/skills/gradle-best-practices/references/structuring-builds.md: sha256:b03f775ebd51cfa283209048f70a85c6eee62c37226ab18b19aa4de72703ab9f
+    .agents/skills/gradle-best-practices/references/tasks.md: sha256:c3df1025dfa3820636729856f9dbd6d1e6af1e96959843e61f11ad8461d6d02f
+    .agents/skills/gradle-best-practices/references/testing.md: sha256:1436d025d85b426631b8f29633950938c13cb79d1be7404e72c52e01a0026d55
+  content_hash: sha256:2d4422bc45a9b07ca6ca8b2fb04695bec58978553b0d9fc77f660b9e32d2144b
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
 - repo_url: mattpocock/skills
   name: mattpocock-skills
   host: github.com
@@ -1054,6 +2713,555 @@ deployments:
   content_hash: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
 - kind: project-relative
   target: opencode
+  value: .agents/skills/gradle-best-practices
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:f03755a84004d59beb91e4219f866da84efa39f0a4da518ffaa8decdb74d6f52
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/metadata.json
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:215bf6761fe1d4a478e20a8d8fb4a342e0fc7662a6c7227bc6ada7c353642c5a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/dependencies.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:4bbcbb8b4dca05249e1907ed56328bce204ddea0fb7b2dca663c5dc5dbe8af15
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/detection.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:3ae9f9299e52c961b657b1e7c7bb71fb6998e24cbef45ce31e47e546482fa6c3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/apply_exclusions_narrowly.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:ed068516d919d0d690f9db165a4fc3deef85095c3e77de571c7d9c6d90d0cb31
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_after_evaluate.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:ae8bd99dded03e83523029a71bebab1d0c70af4cfb9fdffae7ae1a572fdbf991
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_computations_in_configuration_phase.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:5c1b8e63ef7f9cbcb97adc52089aaa2dd2aee0f1f1e10d14908e5ef545ac897c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_depends_on.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:55da004a94e5718d8a4ca68c1e3babd6ba18e450a657b11ae900d63d4635b5dc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_duplicate_dependencies.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:7e6dae61e8cf304373873a89422c84b4426617deb3e42686eb4a76187d564df3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_eager_file_collection_apis.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:c7bfdae7e4d5d7e3f1b845eac3539222581ee223f0036ac34a49345c0867bf55
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_empty_projects.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:3122e701deeb89cec2910787185ad6a42b3b7f6387c090e9a02e9ce2d0a8529c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/avoid_provider_get_outside_task_action.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:2caf0297d2efb887f5499f3856fc161dafa311850276c5aed6467b15a7228ed9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/build-published-artifacts-securely.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:0becb800eb3b33ac7c2ba6f0a452fcd42e7f10dd04f6aefb5d9781b5f9c5c248
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/builds_should_be_reproducible.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:85a8aa17b7734f7a40f91a1700daa8dbdde4d509c8a7340f23fad8c85e2b8714
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/consider_use_of_incubating_apis_carefully.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:f98f28c507d381139125dd66b2b24d014f69b3ceb22ef5cada29947c26c4acad
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/default_path_sensitivities.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:f64e0b0e4d93ec36f8cebb049ca108ea69c62fa36c7182404cad9379b40faedc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/do_not_use_gradle_properties_in_subprojects.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:4503a114e4b394c19a52403716e99e25329261e06ddddf67b385bd45a8d0ffa5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/do_not_use_internal_apis.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:141f6ef1906f4e01e91a14d2983b37680a6f1b0332f3f8e3dba844ebea0fea86
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/dont_access_project_instance_inside_task.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:8894ec05f3d9319c24d0ee216da558e03b266c48e2b12a1d2194c2b445ffc97f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/dont_assume_plugin_order.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:d1e47eda43070a720ab2b0683f823f4cff153881fe65301dbba4eefda2e67d12
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/dont_depend_on_kotlin_stdlib.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:e38f1483b3f6461c1decfd1e898b5760429b8a6932e338ed064c009e00376ed0
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/dont_hardcode_task_names.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:7555bf5bbf4dda3879b6a62e28df4c9f8042582cd84a7aa3e011042ae67f4a99
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/dont_resolve_configurations_before_task_execution.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:318158a148e47e28a7b810e62cba0f4c900c09ac5f947f53222068f6b391ccad
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/favor_collection_properties.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:44c84348210abb11f6bd7aa89c6bea87125b1e301deb0094428866a7e8869dc4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/favor_composite_builds.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:a698df834ba6360d107ec722455e537830cc7a867045fe684b07b686d200831a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/group_describe_tasks.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:c1eb006037197ba69abd10e9569b01db359f6debb680143e49d3dfb259da957d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/map_versus_flatmap.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:c574767b7c199c81c7c1f57b8bff32edd4866ec84a7a525f758f21c396a82424
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/modularize_builds.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:7f7ea9bf6d30ea9206d27359224dde98193b59e735d58e91bc7b1d8879687295
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/name_version_catalog_entries.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:106e93c5fedd03ea5f0783bc6aa6a4902258b916974ed8a1ff7b2f6872a8137a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/name_your_root_project.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:e5fb7ea6ed4dd4ab955964968571792cb29a3fc10fa00594fc5006cd3910b3fc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/no_source_in_root.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:6d46e3e7ea22d4633d40a38ae84068b7af92a894b34be27bf436b2da4fe0ab45
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/obtain_loggers_via_logging_get_logger.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:928c64ecf992d5e9315e5233173b6216583df15311e1cc765071656a08382d40
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/prefer_bin_distribution.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:1fd22f013dae32f3c093fa3ca5f47f3db4bbcd4982372cdefe16c5ec38c0ce62
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/run_gradle_on_external_projects.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:e4f68a260987cf8a66274351303670a19669010e6d554115b8a2e8be73f6372c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/set_up_repositories_in_settings.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:c6d205bbf21cb0321b8223959b98328a00867ae7fb7d0ab448062bfda480f24b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/single-gav-string.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:035d39afee6d76f6a721d30e36e2f229638bf9e588d67749347d92eb066796d4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/test_custom_types_with_testkit.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:7db40fe7ccc8830324a7b3bb30d94fddc82e69fdf93afc936a618ec6b897505e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_attributes_on_configurations.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:69ea0dda2e136c00fac31401483ad18d9e9a2e09ff5363f62e8efe5946319b15
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_build_cache.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:fee20ce1052915584496b28acd9038eafe8b90888dfcead67a3f0b9081d28413
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_cacheability_annotations.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:c14d2e1cbce43647edb8846d778d3093ae904cc4796a06f76a57ff37c1576f7a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_configuration_cache.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:ee5007793986ddb6837cd2d0a034c26ff2fcf6ad579c2caad5c6e408ff453364
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_content_filtering.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:2a74a390d76737d50ede0b2f90b2acb8cd2296948b68e82f21d6dfc4df8b7d03
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_convention_plugins.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:de0a1f4de0a39a0f6eda51fcce5443dc86fc8133d343e4c2f6c5041e32c02c88
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_kotlin_dsl.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:3b64c040a412f9c11cdc1870e1b8c10cc575fcfa0d1703d9478eed624375ad07
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_latest_minor_versions.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:73e9926aadabe4f1b193eff8904a8e375945e9ebffb4dae0de97a98b57510807
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_the_gradle_properties_file.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:f8c96b8916ac529e2a5a04974ffd758a8c24ad885bf2e60f9d2e6efa4c4dd15a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_the_plugins_block.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:d86f8f3aa6ddf5343b9e936f32aeb2b484947bb739e00b018fa15987275aaeb4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_unique_output_files_and_directories.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:323c20a07810a64d33cd615540fe74a0204066c21691948fbc4c55b8ed8a7b5e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_utf8_encoding.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:5ebd20f3e84b73c8e44e85dae1de5f951c212fb024cd078ff2206777236017cf
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/use_version_catalogs.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:b2ec316e1486f6a229ebf885b1d589881d375dd433abf5b33596db589dd0cbda
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/validate_gradle_checksum.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:40188c66cf5ba0ae3443defca7d8ff3d094b2f5b7e4cc45d449ebe2ccd53705e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/fixes/validate_wrapper_checksum.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:f810c2c91549ae671ba8f28bdc0415e567c64150faf30b3939a5d944118dc4eb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/general.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:a1a9128ee2c806914b27bdc1902e746da3df0bd28b8e459e4778842c33d986f6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/index.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:4b2aad927eefea0dfefc24dc391c45cee42dff6a265fee12d42a368e3386b150
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/performance.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:f11f721e83c37cac0f1bce6b425cc5b1970a9b6a5455cc0b9f7296cf0693d37d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/security.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:84b0cfe822ba358eb236a2bda3c86816a85e527aa7308bd9c1638448617d5bb0
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/structuring-builds.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:b03f775ebd51cfa283209048f70a85c6eee62c37226ab18b19aa4de72703ab9f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/tasks.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:c3df1025dfa3820636729856f9dbd6d1e6af1e96959843e61f11ad8461d6d02f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gradle-best-practices/references/testing.md
+  runtime: null
+  scope: project
+  owners:
+  - gradle/gradle-skills/skills/gradle-best-practices
+  active_owner: gradle/gradle-skills/skills/gradle-best-practices
+  content_hash: sha256:1436d025d85b426631b8f29633950938c13cb79d1be7404e72c52e01a0026d55
+- kind: project-relative
+  target: opencode
   value: .agents/skills/grill-me
   runtime: null
   scope: project
@@ -1313,6 +3521,141 @@ deployments:
   - mattpocock/skills
   active_owner: mattpocock/skills
   content_hash: sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-docs
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-docs/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-docs/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:efc6ef95b4af71c8cf1a4f127c06e9f260e314dda81ba1862f140eef09956cec
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-junit
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-junit/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-junit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:836790283679a14b3e1c78ff2f5f596361f4b8155077355f4afa343a4355c537
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-junit/references/assertj-and-mockito.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:57ba321cde1b425f9a40ecf377f395d29dce922891f6c54b22f4ccb3e76b7482
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-junit/references/build-setup.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:97193e9a1fca184a222811c0b9051f842fc8f1502bb7caa31929dbcad868e439
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:c443266cc8c77ddefbfaa12ec013c87db4647bfa76353111c994b49e50a61702
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade/references/java-11-to-17.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:d63d4a0fc58089c2df342ecff6f76bdcb78ec116be265a4d1fd7c879af479d75
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade/references/java-17-to-21.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:24ee77f15c8ce2ba7a757b5202d19c9f6a4b3d7e9915f2a5bb4774087bb061d9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade/references/java-21-to-25.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:2f558a84db94a9e88f879d0cedaf4538f9b9d3f89e791c5281a032e9af9e1b09
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/java-upgrade/references/upstream-sources.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot
+  active_owner: github/awesome-copilot
+  content_hash: sha256:50b5684be6e8c820b466498ab7f5317932857f92f2168930926da50bc9fdc1fd
 - kind: project-relative
   target: opencode
   value: .agents/skills/ponytail
