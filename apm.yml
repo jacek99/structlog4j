@@ -11,6 +11,12 @@ dependencies:
     - DietrichGebert/ponytail
     - OWASP/secure-agent-playbook
     - cloudflare/security-audit-skill
+    - git: github/awesome-copilot
+      skills:
+        - java-docs
+        - java-junit
+        - java-upgrade
+    - gradle/gradle-skills/skills/gradle-best-practices
   mcp: []
 includes: auto
 scripts: {}
