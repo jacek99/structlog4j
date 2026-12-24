@@ -30,6 +30,18 @@ Run `mise install` once and activate mise, then use the pinned Gradle directly:
     gradle build   # compiles and runs check: SpotBugs + FindSecBugs + tests
     gradle test
 
+## CI
+
+GitHub Actions workflow `.github/workflows/ci.yml` verifies every change on the server:
+
+- **Triggers**: pull requests targeting `develop` (opened, pushed, reopened, marked
+  ready for review) and pushes to `develop` after a merge.
+- **Build**: `mise exec -- gradle clean build` on the same mise-pinned toolchain
+  (Gradle 9.9.4, Java 21) used locally — compile, SpotBugs + FindSecBugs, tests.
+- **Test results**: the run summary lists every JUnit test case with its outcome
+  (Gradle's JUnit XML rendered by `dorny/test-reporter`); the run fails when the
+  build produced no test results at all.
+
 ## AI Tooling
 
 - **OpenCode — recommended default development environment.** Terminal-based coding

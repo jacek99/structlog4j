@@ -1,5 +1,7 @@
 ![Structlog4J](img/logo.png)
 
+[![CI](https://github.com/jacek99/structlog4j/actions/workflows/ci.yml/badge.svg)](https://github.com/jacek99/structlog4j/actions/workflows/ci.yml)
+
 Structured logging Java, on top of the SLF4J API.
 Designed to generate easily parsable log messages for consumption in services such as LogStash, Splunk, ElasticSearch, etc.
 
