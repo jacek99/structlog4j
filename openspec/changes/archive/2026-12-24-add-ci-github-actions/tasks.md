@@ -12,7 +12,7 @@
 
 ## 3. Documentation
 - [x] 3.1 Add a CI section to `AGENTS.md` (workflow path, the events that trigger it, that the run summary carries the per-test JUnit results, and that CI uses the same mise-pinned toolchain as a local build); verify every statement in it matches the implemented workflow file.
-- [ ] 3.2 Add a CI status badge to `README.md` next to the logo, pointing at `jacek99/structlog4j`'s `ci.yml` workflow; the badge markup and its link are in place (the link targets that workflow's runs page), but the last check — that the badge image renders — is observable only after the first `develop` run on the remote, so the task stays open until then (see Workflow follow-up).
+- [x] 3.2 Add a CI status badge to `README.md` next to the logo, pointing at `jacek99/structlog4j`'s `ci.yml` workflow; verified: the badge link targets that workflow's runs page, and the badge image renders (`CI - passing`) after the first `develop` run.
 
 ## 4. Integration, project housekeeping, security gate
 - [x] 4.1 Run the `code-review-graph` update over the tree (Hard Rule 3); verify it reports success at the new head.
