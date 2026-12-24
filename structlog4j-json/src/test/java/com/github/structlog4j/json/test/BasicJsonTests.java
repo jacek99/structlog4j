@@ -84,6 +84,14 @@ public class BasicJsonTests {
     }
 
     @Test
+    public void numericKeyValueTypesTest() {
+        log.error("This is an error","short",(short)1,"int",2,"long",3L,"float",4.5f,"double",5.5d);
+
+        JsonTestUtils.assertJsonMessage(entries,0);
+        assertMessage(entries,0,Level.ERROR,"{\"message\":\"This is an error\",\"short\":1,\"int\":2,\"long\":3,\"float\":4.5,\"double\":5.5}",false);
+    }
+
+    @Test
     public void iToLogSingleTest() {
         log.error("This is an error",iToLog);
 

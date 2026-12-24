@@ -202,6 +202,13 @@ public class BasicKeyValuePairTests {
     }
 
     @Test
+    public void crlfCharactersAreEscapedTest() {
+        log.error("Line 1\r\nLine 2","user","Jacek Admin\r\nnext","tenant\nId","TEST");
+
+        assertMessage(entries,0,Level.ERROR,"Line 1\\r\\nLine 2 user=\"Jacek Admin\\r\\nnext\" tenant\\nId=TEST",false);
+    }
+
+    @Test
     public void kitchenSinkWithMandatoryContextTest() {
 
         BusinessObjectContext ctx = new BusinessObjectContext("Country","CA");

@@ -15,18 +15,20 @@ adopt it with no changes to its existing logging configuration.
 
 ## Core Technologies
 
-- Java 8
-- Gradle (multi-project build)
-- SLF4J (logging API)
+- Java 21
+- Gradle 9.9.4 (multi-project build, Kotlin DSL, managed by mise)
+- SLF4J 2.x (logging API)
 - Lombok (compile-only)
-- javax.json / JSR 353 (JSON formatter)
+- Jakarta JSON / Parsson (JSON formatter)
 - SnakeYAML (YAML formatter)
-- FindBugs (static analysis)
+- SpotBugs with FindSecBugs (static analysis)
 
 ## Building & Testing
 
-    ./gradlew build   # compiles and runs check: FindBugs + tests
-    ./gradlew test
+Run `mise install` once and activate mise, then use the pinned Gradle directly:
+
+    gradle build   # compiles and runs check: SpotBugs + FindSecBugs + tests
+    gradle test
 
 ## AI Tooling
 
@@ -69,9 +71,13 @@ adopt it with no changes to its existing logging configuration.
 
 ## Hard Rules for Agents
 
-1. **Never commit.** The agent must never run `git commit`, `git push`, `git merge`,
-   or `git tag` — not even when the user asks. Decline and remind the user that
-   only the developer performs commits.
+1. **Never commit on your own.** The agent must never run `git commit`, `git push`,
+   `git merge`, or `git tag` unless the user explicitly asks for that specific
+   action in the current request. Never commit as a side effect of another task,
+   never stage-and-commit to "finish up", and never infer permission from an
+   earlier request or from a workflow's default steps. When a request does not
+   explicitly ask for the commit, decline and remind the user that only the
+   developer performs commits.
 2. **OpenSpec-first development.** Any change beyond a trivial one must be made as an
    OpenSpec proposal (`openspec new change`, then implement via its `tasks.md`).
    OpenSpec is the primary mechanism for developing new features in this repo.

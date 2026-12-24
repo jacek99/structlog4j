@@ -2,9 +2,8 @@ package com.github.structlog4j.json.test;
 
 import java.io.StringReader;
 import java.util.List;
-import javax.json.Json;
-import javax.json.JsonReader;
-import javax.json.JsonStructure;
+import jakarta.json.Json;
+import jakarta.json.JsonReader;
 import lombok.experimental.UtilityClass;
 import org.slf4j.impl.LogEntry;
 
@@ -19,9 +18,9 @@ public class JsonTestUtils {
     public void assertJsonMessage(List<LogEntry> entries, int entryIndex) {
         try {
             JsonReader reader = Json.createReader(new StringReader(entries.get(entryIndex).getMessage()));
-            JsonStructure parsed = reader.read();
+            reader.read();
         } catch (Exception e) {
-            throw new RuntimeException("Unable to parse: " + entries.get(entryIndex).getMessage(),e);
+            throw new IllegalStateException("Unable to parse: " + entries.get(entryIndex).getMessage(),e);
         }
     }
 

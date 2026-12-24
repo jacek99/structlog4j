@@ -3,13 +3,13 @@ package com.github.structlog4j.json;
 import com.github.structlog4j.IFormatter;
 import org.slf4j.Logger;
 
-import javax.json.Json;
-import javax.json.JsonObjectBuilder;
-import javax.json.JsonWriter;
+import jakarta.json.Json;
+import jakarta.json.JsonObjectBuilder;
+import jakarta.json.JsonWriter;
 import java.io.StringWriter;
 
 /**
- * Basic JSON formatter. Formats using Glassfish JSON library as it has minimal
+ * Basic JSON formatter. Formats using Jakarta JSON as it has minimal
  * dependencies
  *
  * @author Jacek Furmankiewicz
@@ -46,12 +46,16 @@ public class JsonFormatter implements IFormatter<JsonObjectBuilder> {
             bld.addNull(key);
         } else if (value instanceof Boolean) {
             bld.add(key,(boolean)value);
-        } else if (value instanceof Integer || value instanceof Short) {
+        } else if (value instanceof Integer) {
             bld.add(key,(int)value);
+        } else if (value instanceof Short) {
+            bld.add(key,((Short)value).intValue());
         } else if (value instanceof Long) {
             bld.add(key,(long)value);
-        } else if (value instanceof Double || value instanceof Float) {
+        } else if (value instanceof Double) {
             bld.add(key,(double)value);
+        } else if (value instanceof Float) {
+            bld.add(key,((Float)value).doubleValue());
         } else {
             bld.add(key,String.valueOf(value));
         }
