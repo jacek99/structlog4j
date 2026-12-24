@@ -1,0 +1,2980 @@
+lockfile_version: '4'
+apm_version: 1.0.1
+manifest_targets:
+- opencode
+dependencies:
+- repo_url: cloudflare/security-audit-skill
+  name: security-audit-skill
+  host: github.com
+  resolved_commit: ff8913ca900023b4b50b7d0db54fb9c321d7d29f
+  version: unknown
+  package_type: skill_bundle
+  deployed_files:
+  - .agents/skills/security-audit
+  - .agents/skills/security-audit/AI-AND-LLM.md
+  - .agents/skills/security-audit/ATTACK-CLASSES.md
+  - .agents/skills/security-audit/CLIENT-SIDE.md
+  - .agents/skills/security-audit/CLOUD-AND-DEPLOYMENT.md
+  - .agents/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md
+  - .agents/skills/security-audit/DELEGATION.md
+  - .agents/skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md
+  - .agents/skills/security-audit/DIFF-REVIEW.md
+  - .agents/skills/security-audit/FRAMEWORK-DEFAULTS.md
+  - .agents/skills/security-audit/HUNTING.md
+  - .agents/skills/security-audit/LICENSE
+  - .agents/skills/security-audit/MEMORY-SAFETY-AND-BINARY.md
+  - .agents/skills/security-audit/ORG-CONTEXT-TEMPLATE.md
+  - .agents/skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md
+  - .agents/skills/security-audit/RECONNAISSANCE.md
+  - .agents/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md
+  - .agents/skills/security-audit/SKILL.md
+  - .agents/skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md
+  - .agents/skills/security-audit/THREAT-MODEL.md
+  - .agents/skills/security-audit/UNIT-REVIEW.md
+  - .agents/skills/security-audit/VALIDATION-AND-REPORTING.md
+  - .agents/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md
+  - .agents/skills/security-audit/advise.cjs
+  - .agents/skills/security-audit/advise.test.cjs
+  - .agents/skills/security-audit/attack-classes.cjs
+  - .agents/skills/security-audit/attack-classes.test.cjs
+  - .agents/skills/security-audit/delegate/omp-audit-reader.md
+  - .agents/skills/security-audit/delegate/omp-source.py
+  - .agents/skills/security-audit/delegate/omp-source.test.py
+  - .agents/skills/security-audit/delegate/run-agents.cjs
+  - .agents/skills/security-audit/delegate/run-agents.test.cjs
+  - .agents/skills/security-audit/deps/parsers.cjs
+  - .agents/skills/security-audit/deps/scan-deps.cjs
+  - .agents/skills/security-audit/deps/scan-deps.test.cjs
+  - .agents/skills/security-audit/diff-review/build-packet.cjs
+  - .agents/skills/security-audit/diff-review/build-packet.test.cjs
+  - .agents/skills/security-audit/diff-review/examples/github-actions.yml
+  - .agents/skills/security-audit/diff-review/examples/gitlab-ci.yml
+  - .agents/skills/security-audit/diff-review/gate.cjs
+  - .agents/skills/security-audit/diff-review/gate.test.cjs
+  - .agents/skills/security-audit/diff-review/host-contract.test.cjs
+  - .agents/skills/security-audit/diff-review/instructions.host.md
+  - .agents/skills/security-audit/diff-review/instructions.md
+  - .agents/skills/security-audit/diff-review/review-schema.json
+  - .agents/skills/security-audit/diff-review/verify.md
+  - .agents/skills/security-audit/examples/sparse-checkout/README.md
+  - .agents/skills/security-audit/examples/sparse-checkout/coverage-ledger.json
+  - .agents/skills/security-audit/examples/sparse-checkout/create-fixture.sh
+  - .agents/skills/security-audit/framework-defaults.cjs
+  - .agents/skills/security-audit/framework-defaults.test.cjs
+  - .agents/skills/security-audit/org-context.cjs
+  - .agents/skills/security-audit/org-context.test.cjs
+  - .agents/skills/security-audit/prompt-parts.md
+  - .agents/skills/security-audit/report-schema.json
+  - .agents/skills/security-audit/safe-git.cjs
+  - .agents/skills/security-audit/safe-git.test.cjs
+  - .agents/skills/security-audit/safe-open.cjs
+  - .agents/skills/security-audit/safe-open.test.cjs
+  - .agents/skills/security-audit/scan-deps-zip.test.cjs
+  - .agents/skills/security-audit/target-files.cjs
+  - .agents/skills/security-audit/target-files.test.cjs
+  - .agents/skills/security-audit/unit-review/candidate-rules.md
+  - .agents/skills/security-audit/unit-review/chain.md
+  - .agents/skills/security-audit/unit-review/cross-unit.cjs
+  - .agents/skills/security-audit/unit-review/cross-unit.md
+  - .agents/skills/security-audit/unit-review/cross-unit.test.cjs
+  - .agents/skills/security-audit/unit-review/dep-parser.md
+  - .agents/skills/security-audit/unit-review/entry-group.md
+  - .agents/skills/security-audit/unit-review/entry-inventory.md
+  - .agents/skills/security-audit/unit-review/examples/github-actions.yml
+  - .agents/skills/security-audit/unit-review/examples/gitlab-ci.yml
+  - .agents/skills/security-audit/unit-review/final-report.cjs
+  - .agents/skills/security-audit/unit-review/final-report.test.cjs
+  - .agents/skills/security-audit/unit-review/instructions.md
+  - .agents/skills/security-audit/unit-review/lifecycle-flow.md
+  - .agents/skills/security-audit/unit-review/lifecycle-inventory.md
+  - .agents/skills/security-audit/unit-review/merge-units.cjs
+  - .agents/skills/security-audit/unit-review/merge-units.test.cjs
+  - .agents/skills/security-audit/unit-review/plan-units.cjs
+  - .agents/skills/security-audit/unit-review/plan-units.test.cjs
+  - .agents/skills/security-audit/unit-review/variant.md
+  - .agents/skills/security-audit/unit-review/verify.md
+  - .agents/skills/security-audit/validate-coverage-ledger.cjs
+  - .agents/skills/security-audit/validate-coverage-ledger.test.cjs
+  - .agents/skills/security-audit/validate-findings.cjs
+  - .agents/skills/security-audit/validate-findings.test.cjs
+  deployed_file_hashes:
+    .agents/skills/security-audit/AI-AND-LLM.md: sha256:0e70f2a50c43e995def852bec686f101104599644d8f9930743eecebfed31545
+    .agents/skills/security-audit/ATTACK-CLASSES.md: sha256:b0f5c101d3ed4e62809c4f83d6621b2bb484dcc83e308587ccc894b60b445e2e
+    .agents/skills/security-audit/CLIENT-SIDE.md: sha256:7b53a42545a59b3a956a1d62ea93d511e7a893a8545d91343208710203a9325a
+    .agents/skills/security-audit/CLOUD-AND-DEPLOYMENT.md: sha256:31a451fda67223aa246357dfa9d956095e9d996e0533cad33332a3db213ec4cb
+    .agents/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md: sha256:b738277d8e6916ef29f01fec895639c8e77e3357c2d03d4a739c30bba20fe3cc
+    .agents/skills/security-audit/DELEGATION.md: sha256:b2cbd1149a3ac6390f97fdd7846aa866d64ce2b4b5a5a40a2ce08bd43c0d384c
+    .agents/skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md: sha256:2b2c2e34d4030b8029878c09745a204ced38f25dbc38037626ec5fad77d5fcc8
+    .agents/skills/security-audit/DIFF-REVIEW.md: sha256:72111ee3209136701da3af574419f1fbec03dcbc2bdfee6a306744b86cd5d00a
+    .agents/skills/security-audit/FRAMEWORK-DEFAULTS.md: sha256:f06078c701b67ac345e48033e026fa3b1d25ad4e5b42f4b706a5b54dac1bc667
+    .agents/skills/security-audit/HUNTING.md: sha256:bdb224331a0a28e5679b1b6f7452e86cb6858a5b66b6125dd4a03e95b2a5097d
+    .agents/skills/security-audit/LICENSE: sha256:e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391
+    .agents/skills/security-audit/MEMORY-SAFETY-AND-BINARY.md: sha256:152ebc802fb7b8cf907a924e57e9d4eca71523a1c9ae920fab51137113e6f2a1
+    .agents/skills/security-audit/ORG-CONTEXT-TEMPLATE.md: sha256:009d2887fa2289d36cfeb5890f24cba8361f70e92aebb185b462cae09418504e
+    .agents/skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md: sha256:58473f98f70b6de1ae09d4b5f720bccd4ee96b5a0ffe795818d90cf335cdb961
+    .agents/skills/security-audit/RECONNAISSANCE.md: sha256:4ce32a57c992780aad9d31485e20566949b97921a7da64e7d35a55de18a74a12
+    .agents/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md: sha256:70eecfd82e8226d63405c6e69bff9aaba2b37069761caf0b9d94027858c89095
+    .agents/skills/security-audit/SKILL.md: sha256:aaa50f472a339eb6ee810d9f7e6fb695f93c0c33bb426b816e2de62dc1445165
+    .agents/skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md: sha256:81a9548ba685b0393ecb3aadfb9a50160c6e17ed39eefb1098d252f42a99d0a7
+    .agents/skills/security-audit/THREAT-MODEL.md: sha256:a917b91fbc19a1e9cbdf2594fe26bb5c2bfda55e6240963880bbea1ed8a59ed0
+    .agents/skills/security-audit/UNIT-REVIEW.md: sha256:8d898b0a97ceb4f7ba19acd86ff47ce3184c42dfe7736f4c51e29915ff991fa8
+    .agents/skills/security-audit/VALIDATION-AND-REPORTING.md: sha256:5908818a9f7d4cf7519860a23fce6f0cc66712f98fd531ae8322e30bf38fcc07
+    .agents/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md: sha256:59d6af76ff6055f8cd25f915f6cf8058a9b31aa2c6d3c4d5402188dac0e2345a
+    .agents/skills/security-audit/advise.cjs: sha256:b4f5dc2c42fd1cd06f7e1c9a57f9bf21d5aef1c0929761101ff45822e7a60b7f
+    .agents/skills/security-audit/advise.test.cjs: sha256:bab99c624b9aca4f46e28eee42b036acbbf4a53ede38dfc0f4b236e3da47c527
+    .agents/skills/security-audit/attack-classes.cjs: sha256:554f5222b43f1bbb61dea86839977980f07cf08408cd8963eab6d80b7c9e311a
+    .agents/skills/security-audit/attack-classes.test.cjs: sha256:f8eeebf21bc7876593c0e6dfdca09114832c22144914ac8c601223f80eb29358
+    .agents/skills/security-audit/delegate/omp-audit-reader.md: sha256:9da7ba8b5df559508aac5af578a0a1055ea424f0c67e2f2026ab9417d3e9d117
+    .agents/skills/security-audit/delegate/omp-source.py: sha256:22d28a8cda08923a4abdeffaa9508079a053159913c6ed02c446ceb82f5804e3
+    .agents/skills/security-audit/delegate/omp-source.test.py: sha256:2554142cb5697d4d49949ffa16b27009de8872aac04c7b1583d2a2ee7c6a5085
+    .agents/skills/security-audit/delegate/run-agents.cjs: sha256:19ba4757ea22a7c2ec505e7f028da8bd7be28dd27db1fd26e78f771a5744d890
+    .agents/skills/security-audit/delegate/run-agents.test.cjs: sha256:3bb7a73af5bd669e620edde7ba4883eccf6c8fbfb9db8222d868f07a5f0bf758
+    .agents/skills/security-audit/deps/parsers.cjs: sha256:b714c5e48254a6db8e82f7a0f41362c479eb7b80510b30e2da5c4d608a4ec983
+    .agents/skills/security-audit/deps/scan-deps.cjs: sha256:ac466089d711252b5786076a1e667d0b754948e63bffcb0f35074a8638c2be35
+    .agents/skills/security-audit/deps/scan-deps.test.cjs: sha256:5037e9d4d429d4ae3a851cc8cef505123292a038ab0cb5bd6035a72416ae1442
+    .agents/skills/security-audit/diff-review/build-packet.cjs: sha256:9745989e535194a0bfcd0c3d4d92db37d46b92f29bfa12384f1337b2d7f1f1d6
+    .agents/skills/security-audit/diff-review/build-packet.test.cjs: sha256:eae65f01f05e510e9d31f4179d70a525c9acbb69b72ed2615719f6f63e5fef4b
+    .agents/skills/security-audit/diff-review/examples/github-actions.yml: sha256:d9a769f553e7bbb269ba45df34e69ca77710849ed2c5de799b7d8c9b8363037d
+    .agents/skills/security-audit/diff-review/examples/gitlab-ci.yml: sha256:f0233d5b5ba6cf7dc43a7d03097345fd718b3d1cd6a7da479af3d438a553b2ba
+    .agents/skills/security-audit/diff-review/gate.cjs: sha256:6ca9707fcf5697306c42d745af07df9b4d3622ca35e177119624b6b414251283
+    .agents/skills/security-audit/diff-review/gate.test.cjs: sha256:e42a26d6569845777868d1112fd43f363c4f38ed4c3ba041b38327e6809590aa
+    .agents/skills/security-audit/diff-review/host-contract.test.cjs: sha256:73e2ff8801d022d23040b9401d43443b4d1ceb7caf7d92d27ab3f3288c7bb224
+    .agents/skills/security-audit/diff-review/instructions.host.md: sha256:78533ee9927fd2c8322f8cd4e9f68100e976d7c58184ba2116eac0a51f13a46e
+    .agents/skills/security-audit/diff-review/instructions.md: sha256:8d9ead7b0f567ab43fe884403373b25ef6bbc102e21fc8598b6106a853c0ee5e
+    .agents/skills/security-audit/diff-review/review-schema.json: sha256:b150090710035ffd5783b436ef6b8555bc06fa1e5563e9be1cfccdb7298b6975
+    .agents/skills/security-audit/diff-review/verify.md: sha256:b58c748055c701ef046e7be920f2ca615d66b2e001c8a9e4b33f11d03ad809b9
+    .agents/skills/security-audit/examples/sparse-checkout/README.md: sha256:b01c151ba8c7e0efaaaaa35dfe1c2eb7be40a5d1d24143f3cd023970b1532912
+    .agents/skills/security-audit/examples/sparse-checkout/coverage-ledger.json: sha256:a21baea9d93b69f5b67cdd5c02d98a632aea9fcdbecfdaeb8d1b7c0f35e7c049
+    .agents/skills/security-audit/examples/sparse-checkout/create-fixture.sh: sha256:09b1940463bfff8d3e95ab47ea7ae085cac571dcb465756f7cea2e4f738aa219
+    .agents/skills/security-audit/framework-defaults.cjs: sha256:ddcf71422005095c78761b6c0cecf99d1817856775db467760d79d4189de35af
+    .agents/skills/security-audit/framework-defaults.test.cjs: sha256:b95cb48edd7b1be3a070ee40bd38b057ac69aed3337aafe45fedb9ac5a0b2b6d
+    .agents/skills/security-audit/org-context.cjs: sha256:f5d7e9a6d574ab8cfa25c38dbbfbb514f5b0fde1175842644e361e12b6f23e90
+    .agents/skills/security-audit/org-context.test.cjs: sha256:25bf6ad93944c573a2482d28896d36ddb79686eae26e90280a8dce2a10a99f58
+    .agents/skills/security-audit/prompt-parts.md: sha256:662ef53ca93fc540c87404a5cb7b622529195cd58a25dc58141e43de7c83a8b8
+    .agents/skills/security-audit/report-schema.json: sha256:6575c9de4a62255699ea052ebf9a49ebfb373a32891bcd89af6f55cc84b35519
+    .agents/skills/security-audit/safe-git.cjs: sha256:4ce6fc80548450a47278d2d2b10ac796894830566e29754fee2a50b4b06e6953
+    .agents/skills/security-audit/safe-git.test.cjs: sha256:2d0b5cefbbe5ada4ece79de21ef0e884de7af81f0a7d3744d3c8128412ccc997
+    .agents/skills/security-audit/safe-open.cjs: sha256:96b5efcd4e8335f9662a086b494c895f21dcc00b2570e79042abae7fdb4e57f7
+    .agents/skills/security-audit/safe-open.test.cjs: sha256:2ee8ae62452fd3fbf7bf4df45b41f89878eea20fa4d2ff80c8f6c37f6d6f5187
+    .agents/skills/security-audit/scan-deps-zip.test.cjs: sha256:5a6a44048372de84365e79b4468a463c213c0136702f9e5ab6ca4448f8b7774d
+    .agents/skills/security-audit/target-files.cjs: sha256:0dc8f4b12379546389524e9404b201d0426fe44ed6e85dca563b84885af323f3
+    .agents/skills/security-audit/target-files.test.cjs: sha256:6ad5c01920fe5b6c666709f1b5b510e446e07f0710af0949f3707cbbd023a8a9
+    .agents/skills/security-audit/unit-review/candidate-rules.md: sha256:581ee6fe6c12d8a638ae218b290f97b7cab6a46b47c0b868d2cc6b1ea12f816e
+    .agents/skills/security-audit/unit-review/chain.md: sha256:56775dda67a513bc6d609f108d3f0ef1201f57c7a4b62274b0af1f6777c5c574
+    .agents/skills/security-audit/unit-review/cross-unit.cjs: sha256:bab206e5b11cb99f5f6cb69d14182be0101a61a2593369bb74bff6c1c0630302
+    .agents/skills/security-audit/unit-review/cross-unit.md: sha256:baf941b9f079a79408f2320e8487969c27011d41f152df987475e31200625e5f
+    .agents/skills/security-audit/unit-review/cross-unit.test.cjs: sha256:36900ee872948403ef6e114eb551b2408a79f80d263637a331860a948bc96ee0
+    .agents/skills/security-audit/unit-review/dep-parser.md: sha256:0fe70bb461fb95ec2f34f13e625db4085d6b4af153d4d93fc649dd0f0fd41c02
+    .agents/skills/security-audit/unit-review/entry-group.md: sha256:0041401522764a93c19f369cea00540829df946fec38a50f21263b22c26e9c83
+    .agents/skills/security-audit/unit-review/entry-inventory.md: sha256:3701c74d9263304e0497e51ca14bd534adc0fd26b8cbfce419f509fc57759ce9
+    .agents/skills/security-audit/unit-review/examples/github-actions.yml: sha256:ed284d0b5799194ff2fa9e022d64b1231b84454226852e11f16b63c4a1015f64
+    .agents/skills/security-audit/unit-review/examples/gitlab-ci.yml: sha256:e2e865a9c5ac4199b0d1d6ce35c77b3f0ceb92c94c85185e771b5644d00897ab
+    .agents/skills/security-audit/unit-review/final-report.cjs: sha256:edcd87e44d6fd3509b64083e37789233f1279596586b58436906ddc8aedb2eb5
+    .agents/skills/security-audit/unit-review/final-report.test.cjs: sha256:09576a95e7daae16d39045db2d6491db74529bd121a50931689bfbd4b01fccd6
+    .agents/skills/security-audit/unit-review/instructions.md: sha256:394f9c4828d6c7f1b074663b58ec6bb1c9d05df274c9efa5f78dc116aaadfa7c
+    .agents/skills/security-audit/unit-review/lifecycle-flow.md: sha256:44303b65acc666fe09d0a1eb3259dd38f068e869646177041c5a4bd166b3947a
+    .agents/skills/security-audit/unit-review/lifecycle-inventory.md: sha256:7e5297a99f96313dd31e1cb47d3b5b31ae48ed69ca0a1d893bdc18ba8cff4183
+    .agents/skills/security-audit/unit-review/merge-units.cjs: sha256:89c7427e581bea1172b0d2cbe3d5c50145c3880457b7ff40c08405d40feda3be
+    .agents/skills/security-audit/unit-review/merge-units.test.cjs: sha256:942c66500fc09216d55e5f0f702a193e06a096a16d0cb4637e772cd3e12c4d86
+    .agents/skills/security-audit/unit-review/plan-units.cjs: sha256:0d9a123bd663868516a1fff27f804f16b4e1fc670592c58097c9641f647781dc
+    .agents/skills/security-audit/unit-review/plan-units.test.cjs: sha256:db6625492168b52b8ee7aef93643101a805ab893853034d656b93612f83eaafb
+    .agents/skills/security-audit/unit-review/variant.md: sha256:4810f5d45e6168dc23dea54c41e3c9ce8b5acd3ca1d7f87d3fac233a0e0a73b6
+    .agents/skills/security-audit/unit-review/verify.md: sha256:fb91b12e88b35866f1b6d55fb25f3c30a2e178f1599d2187776515798d5f1897
+    .agents/skills/security-audit/validate-coverage-ledger.cjs: sha256:3e7a1e27eb92dd3ae8dda796f4959e4ed907dff6ed403def7a364d972bfb8bb5
+    .agents/skills/security-audit/validate-coverage-ledger.test.cjs: sha256:d2aa108318fbdd5aac9cc836451f0a771b4c6771a14c2f365edb192dba4115a5
+    .agents/skills/security-audit/validate-findings.cjs: sha256:f66b37915410d2aa5c6106a87ef68ab7acd2dbf1177b4bd29abb10cb22eb4acf
+    .agents/skills/security-audit/validate-findings.test.cjs: sha256:61767b469ccf8cd6933d0a791f49a33d86ba079b17dce99df1355c4507a6aaac
+  content_hash: sha256:9235bfb871078be8468750c1baf2c87a76bbdbc05d752585bef0eacbbce420cc
+  carried_licenses:
+  - path: bench/audit-variants/lean/LICENSE
+    source: LICENSE
+    hash: sha256:e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391
+  - path: skills/security-audit/LICENSE
+    source: LICENSE
+    hash: sha256:e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391
+- repo_url: dietrichgebert/ponytail
+  materialization_repo_url: DietrichGebert/ponytail
+  name: ponytail
+  host: github.com
+  resolved_commit: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+  version: c018488
+  package_type: marketplace_plugin
+  deployed_files:
+  - .agents/skills/ponytail
+  - .agents/skills/ponytail-audit
+  - .agents/skills/ponytail-audit/LICENSE
+  - .agents/skills/ponytail-audit/SKILL.md
+  - .agents/skills/ponytail-debt
+  - .agents/skills/ponytail-debt/LICENSE
+  - .agents/skills/ponytail-debt/SKILL.md
+  - .agents/skills/ponytail-gain
+  - .agents/skills/ponytail-gain/LICENSE
+  - .agents/skills/ponytail-gain/SKILL.md
+  - .agents/skills/ponytail-help
+  - .agents/skills/ponytail-help/LICENSE
+  - .agents/skills/ponytail-help/SKILL.md
+  - .agents/skills/ponytail-review
+  - .agents/skills/ponytail-review/LICENSE
+  - .agents/skills/ponytail-review/SKILL.md
+  - .agents/skills/ponytail-task-to-pr
+  - .agents/skills/ponytail-task-to-pr/LICENSE
+  - .agents/skills/ponytail-task-to-pr/SKILL.md
+  - .agents/skills/ponytail/LICENSE
+  - .agents/skills/ponytail/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/ponytail-audit/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail-audit/SKILL.md: sha256:2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28
+    .agents/skills/ponytail-debt/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail-debt/SKILL.md: sha256:b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f
+    .agents/skills/ponytail-gain/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail-gain/SKILL.md: sha256:231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090
+    .agents/skills/ponytail-help/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail-help/SKILL.md: sha256:0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3
+    .agents/skills/ponytail-review/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail-review/SKILL.md: sha256:d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da
+    .agents/skills/ponytail-task-to-pr/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail-task-to-pr/SKILL.md: sha256:3ded8e0e8ae80be3cb0558adaeed836d41f807e3ead0fdc7aaeb0f7caec8a844
+    .agents/skills/ponytail/LICENSE: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+    .agents/skills/ponytail/SKILL.md: sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509
+  content_hash: sha256:587f02c399ebb7c7b30f495725df291979184cf9497ded93a1a5002278cbb8a4
+  carried_licenses:
+  - path: .apm/skills/ponytail-audit/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .apm/skills/ponytail-debt/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .apm/skills/ponytail-gain/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .apm/skills/ponytail-help/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .apm/skills/ponytail-review/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .apm/skills/ponytail-task-to-pr/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .apm/skills/ponytail/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail-audit/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail-debt/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail-gain/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail-help/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail-review/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail-task-to-pr/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: .openclaw/skills/ponytail/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail-audit/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail-debt/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail-gain/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail-help/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail-review/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail-task-to-pr/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+  - path: skills/ponytail/LICENSE
+    source: LICENSE
+    hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- repo_url: mattpocock/skills
+  name: mattpocock-skills
+  host: github.com
+  resolved_commit: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
+  version: 1.3.2
+  package_type: marketplace_plugin
+  deployed_files:
+  - .agents/skills/ask-matt
+  - .agents/skills/ask-matt/LICENSE
+  - .agents/skills/ask-matt/PHASE-BOUNDARIES.md
+  - .agents/skills/ask-matt/SKILL.md
+  - .agents/skills/ask-matt/agents/openai.yaml
+  - .agents/skills/code-review
+  - .agents/skills/code-review/LICENSE
+  - .agents/skills/code-review/SKILL.md
+  - .agents/skills/code-review/agents/openai.yaml
+  - .agents/skills/codebase-design
+  - .agents/skills/codebase-design/DEEPENING.md
+  - .agents/skills/codebase-design/DESIGN-IT-TWICE.md
+  - .agents/skills/codebase-design/LICENSE
+  - .agents/skills/codebase-design/SKILL.md
+  - .agents/skills/codebase-design/agents/openai.yaml
+  - .agents/skills/diagnosing-bugs
+  - .agents/skills/diagnosing-bugs/LICENSE
+  - .agents/skills/diagnosing-bugs/SKILL.md
+  - .agents/skills/diagnosing-bugs/agents/openai.yaml
+  - .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  - .agents/skills/domain-modeling
+  - .agents/skills/domain-modeling/ADR-FORMAT.md
+  - .agents/skills/domain-modeling/GLOSSARY-FORMAT.md
+  - .agents/skills/domain-modeling/LICENSE
+  - .agents/skills/domain-modeling/SKILL.md
+  - .agents/skills/domain-modeling/agents/openai.yaml
+  - .agents/skills/grill-me
+  - .agents/skills/grill-me/LICENSE
+  - .agents/skills/grill-me/SKILL.md
+  - .agents/skills/grill-me/agents/openai.yaml
+  - .agents/skills/grill-with-docs
+  - .agents/skills/grill-with-docs/LICENSE
+  - .agents/skills/grill-with-docs/SKILL.md
+  - .agents/skills/grill-with-docs/agents/openai.yaml
+  - .agents/skills/grilling
+  - .agents/skills/grilling/LICENSE
+  - .agents/skills/grilling/SKILL.md
+  - .agents/skills/grilling/agents/openai.yaml
+  - .agents/skills/handoff
+  - .agents/skills/handoff/LICENSE
+  - .agents/skills/handoff/SKILL.md
+  - .agents/skills/handoff/agents/openai.yaml
+  - .agents/skills/implement
+  - .agents/skills/implement-spec
+  - .agents/skills/implement-spec/LICENSE
+  - .agents/skills/implement-spec/SKILL.md
+  - .agents/skills/implement-spec/agents/openai.yaml
+  - .agents/skills/implement/LICENSE
+  - .agents/skills/implement/SKILL.md
+  - .agents/skills/implement/agents/openai.yaml
+  - .agents/skills/improve-codebase-architecture
+  - .agents/skills/improve-codebase-architecture/HTML-REPORT.md
+  - .agents/skills/improve-codebase-architecture/LICENSE
+  - .agents/skills/improve-codebase-architecture/SKILL.md
+  - .agents/skills/improve-codebase-architecture/agents/openai.yaml
+  - .agents/skills/pr
+  - .agents/skills/pr/CREDITS.md
+  - .agents/skills/pr/LICENSE
+  - .agents/skills/pr/SKILL.md
+  - .agents/skills/pr/agents/openai.yaml
+  - .agents/skills/prototype
+  - .agents/skills/prototype/LICENSE
+  - .agents/skills/prototype/LOGIC.md
+  - .agents/skills/prototype/SKILL.md
+  - .agents/skills/prototype/UI.md
+  - .agents/skills/prototype/agents/openai.yaml
+  - .agents/skills/research
+  - .agents/skills/research/LICENSE
+  - .agents/skills/research/SKILL.md
+  - .agents/skills/research/agents/openai.yaml
+  - .agents/skills/retro
+  - .agents/skills/retro/LICENSE
+  - .agents/skills/retro/SKILL.md
+  - .agents/skills/retro/agents/openai.yaml
+  - .agents/skills/setup-matt-pocock-skills
+  - .agents/skills/setup-matt-pocock-skills/LICENSE
+  - .agents/skills/setup-matt-pocock-skills/SKILL.md
+  - .agents/skills/setup-matt-pocock-skills/agents/openai.yaml
+  - .agents/skills/setup-matt-pocock-skills/domain.md
+  - .agents/skills/setup-matt-pocock-skills/issue-tracker-github.md
+  - .agents/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md
+  - .agents/skills/setup-matt-pocock-skills/issue-tracker-local.md
+  - .agents/skills/setup-matt-pocock-skills/triage-labels.md
+  - .agents/skills/tdd
+  - .agents/skills/tdd/LICENSE
+  - .agents/skills/tdd/SKILL.md
+  - .agents/skills/tdd/agents/openai.yaml
+  - .agents/skills/tdd/mocking.md
+  - .agents/skills/tdd/tests.md
+  - .agents/skills/teach
+  - .agents/skills/teach/LEARNING-RECORD-FORMAT.md
+  - .agents/skills/teach/LICENSE
+  - .agents/skills/teach/MISSION-FORMAT.md
+  - .agents/skills/teach/RESOURCES-FORMAT.md
+  - .agents/skills/teach/SKILL.md
+  - .agents/skills/teach/agents/openai.yaml
+  - .agents/skills/to-questionnaire
+  - .agents/skills/to-questionnaire/LICENSE
+  - .agents/skills/to-questionnaire/SKILL.md
+  - .agents/skills/to-questionnaire/agents/openai.yaml
+  - .agents/skills/to-spec
+  - .agents/skills/to-spec/LICENSE
+  - .agents/skills/to-spec/SKILL.md
+  - .agents/skills/to-spec/agents/openai.yaml
+  - .agents/skills/to-tickets
+  - .agents/skills/to-tickets/LICENSE
+  - .agents/skills/to-tickets/SKILL.md
+  - .agents/skills/to-tickets/agents/openai.yaml
+  - .agents/skills/triage
+  - .agents/skills/triage/AGENT-BRIEF.md
+  - .agents/skills/triage/LICENSE
+  - .agents/skills/triage/OUT-OF-SCOPE.md
+  - .agents/skills/triage/SKILL.md
+  - .agents/skills/triage/agents/openai.yaml
+  - .agents/skills/wait-what
+  - .agents/skills/wait-what/LICENSE
+  - .agents/skills/wait-what/SKILL.md
+  - .agents/skills/wait-what/agents/openai.yaml
+  - .agents/skills/wayfinder
+  - .agents/skills/wayfinder/LICENSE
+  - .agents/skills/wayfinder/SKILL.md
+  - .agents/skills/wayfinder/agents/openai.yaml
+  - .agents/skills/wizard
+  - .agents/skills/wizard/LICENSE
+  - .agents/skills/wizard/SKILL.md
+  - .agents/skills/wizard/agents/openai.yaml
+  - .agents/skills/wizard/template.sh
+  - .agents/skills/writing-for-agents
+  - .agents/skills/writing-for-agents/LICENSE
+  - .agents/skills/writing-for-agents/SKILL-MECHANICS.md
+  - .agents/skills/writing-for-agents/SKILL.md
+  - .agents/skills/writing-for-agents/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/ask-matt/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/ask-matt/PHASE-BOUNDARIES.md: sha256:a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed
+    .agents/skills/ask-matt/SKILL.md: sha256:e2256c5fe1e7a0e674eb7eb3fb5e0c70462d09cfd6ceb3dbe0afcaecc1cdbfbe
+    .agents/skills/ask-matt/agents/openai.yaml: sha256:bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c
+    .agents/skills/code-review/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/code-review/SKILL.md: sha256:a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81
+    .agents/skills/code-review/agents/openai.yaml: sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352
+    .agents/skills/codebase-design/DEEPENING.md: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
+    .agents/skills/codebase-design/DESIGN-IT-TWICE.md: sha256:c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a
+    .agents/skills/codebase-design/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/codebase-design/SKILL.md: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
+    .agents/skills/codebase-design/agents/openai.yaml: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
+    .agents/skills/diagnosing-bugs/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/diagnosing-bugs/SKILL.md: sha256:849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d
+    .agents/skills/diagnosing-bugs/agents/openai.yaml: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
+    .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
+    .agents/skills/domain-modeling/ADR-FORMAT.md: sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4
+    .agents/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
+    .agents/skills/domain-modeling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/domain-modeling/SKILL.md: sha256:52fa37ac49e192742ebb8b58fae5cc32d06f6a634b02ea6ea546afbd704778a3
+    .agents/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+    .agents/skills/grill-me/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grill-me/SKILL.md: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
+    .agents/skills/grill-me/agents/openai.yaml: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
+    .agents/skills/grill-with-docs/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grill-with-docs/SKILL.md: sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe
+    .agents/skills/grill-with-docs/agents/openai.yaml: sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9
+    .agents/skills/grilling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grilling/SKILL.md: sha256:f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb
+    .agents/skills/grilling/agents/openai.yaml: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+    .agents/skills/handoff/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/handoff/SKILL.md: sha256:b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05
+    .agents/skills/handoff/agents/openai.yaml: sha256:5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28
+    .agents/skills/implement-spec/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/implement-spec/SKILL.md: sha256:345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0
+    .agents/skills/implement-spec/agents/openai.yaml: sha256:fd41efb42c60c96320d6531be7e4bf15cbf5518cd652d57dff27ccffa46988e9
+    .agents/skills/implement/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/implement/SKILL.md: sha256:8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb
+    .agents/skills/implement/agents/openai.yaml: sha256:8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc
+    .agents/skills/improve-codebase-architecture/HTML-REPORT.md: sha256:deb066baae18bfb513f42895e3a805e3937720cb7966b4f41923055f69abc6b4
+    .agents/skills/improve-codebase-architecture/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/improve-codebase-architecture/SKILL.md: sha256:8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2
+    .agents/skills/improve-codebase-architecture/agents/openai.yaml: sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1
+    .agents/skills/pr/CREDITS.md: sha256:a7a087127665d7298a72280ef6e19c41ad8404523712a788c8dc3ab414bc2497
+    .agents/skills/pr/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/pr/SKILL.md: sha256:ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd
+    .agents/skills/pr/agents/openai.yaml: sha256:2295b586624db4ef546f3fd4695492f039d941a46d8a1593a702ce3ca511b8ad
+    .agents/skills/prototype/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/prototype/LOGIC.md: sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9
+    .agents/skills/prototype/SKILL.md: sha256:04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a
+    .agents/skills/prototype/UI.md: sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3
+    .agents/skills/prototype/agents/openai.yaml: sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc
+    .agents/skills/research/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/research/SKILL.md: sha256:1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33
+    .agents/skills/research/agents/openai.yaml: sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d
+    .agents/skills/retro/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/retro/SKILL.md: sha256:627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1
+    .agents/skills/retro/agents/openai.yaml: sha256:cb6fb9d7e6b4be5975f41f6def1dd00a1255bad5d9b02696b124c924a8b8745c
+    .agents/skills/setup-matt-pocock-skills/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/setup-matt-pocock-skills/SKILL.md: sha256:f127d9014f637ee69c6544477c81835fa675da82490e06aff6d3e6028092cacd
+    .agents/skills/setup-matt-pocock-skills/agents/openai.yaml: sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939
+    .agents/skills/setup-matt-pocock-skills/domain.md: sha256:593a7042218689f1d24df89df14eaf0a20e19e0d0a7d479a01947ac78f0784b9
+    .agents/skills/setup-matt-pocock-skills/issue-tracker-github.md: sha256:ba87daa828db9353ba130f75a5d116a4cac77cffd0b349bf9ab10db72a9e3eb3
+    .agents/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md: sha256:f18c649797b91d0d4e6848de74087c51c7cc332747ab1e4307ac4dcec26deedd
+    .agents/skills/setup-matt-pocock-skills/issue-tracker-local.md: sha256:53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d
+    .agents/skills/setup-matt-pocock-skills/triage-labels.md: sha256:ae512af838c78b8750471c42cd2b20fa32319553e61d84c9a23d171b40ce14aa
+    .agents/skills/tdd/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/tdd/SKILL.md: sha256:b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de
+    .agents/skills/tdd/agents/openai.yaml: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
+    .agents/skills/tdd/mocking.md: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
+    .agents/skills/tdd/tests.md: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
+    .agents/skills/teach/LEARNING-RECORD-FORMAT.md: sha256:30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf
+    .agents/skills/teach/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/teach/MISSION-FORMAT.md: sha256:8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418
+    .agents/skills/teach/RESOURCES-FORMAT.md: sha256:e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec
+    .agents/skills/teach/SKILL.md: sha256:daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add
+    .agents/skills/teach/agents/openai.yaml: sha256:5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f
+    .agents/skills/to-questionnaire/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/to-questionnaire/SKILL.md: sha256:b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b
+    .agents/skills/to-questionnaire/agents/openai.yaml: sha256:9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2
+    .agents/skills/to-spec/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/to-spec/SKILL.md: sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088
+    .agents/skills/to-spec/agents/openai.yaml: sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb
+    .agents/skills/to-tickets/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/to-tickets/SKILL.md: sha256:d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1
+    .agents/skills/to-tickets/agents/openai.yaml: sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090
+    .agents/skills/triage/AGENT-BRIEF.md: sha256:7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f
+    .agents/skills/triage/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/triage/OUT-OF-SCOPE.md: sha256:1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d
+    .agents/skills/triage/SKILL.md: sha256:917b0baf74be583e74f110857ed45df2766617f75c00baf61fd136d7af515edf
+    .agents/skills/triage/agents/openai.yaml: sha256:2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c
+    .agents/skills/wait-what/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/wait-what/SKILL.md: sha256:d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905
+    .agents/skills/wait-what/agents/openai.yaml: sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999
+    .agents/skills/wayfinder/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/wayfinder/SKILL.md: sha256:b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514
+    .agents/skills/wayfinder/agents/openai.yaml: sha256:88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073
+    .agents/skills/wizard/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/wizard/SKILL.md: sha256:bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1
+    .agents/skills/wizard/agents/openai.yaml: sha256:98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83
+    .agents/skills/wizard/template.sh: sha256:50acbae873cab02ded55e61be817275b83fad4e7f562b2aea49719fe2920dd64
+    .agents/skills/writing-for-agents/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/writing-for-agents/SKILL-MECHANICS.md: sha256:c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059
+    .agents/skills/writing-for-agents/SKILL.md: sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a
+    .agents/skills/writing-for-agents/agents/openai.yaml: sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b
+  content_hash: sha256:265fe0483c1d7a30fbff1db12d7fbd4e20e59a445ce95f536ef159dceedaccae
+  declared_license: MIT
+  carried_licenses:
+  - path: .apm/skills/ask-matt/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/code-review/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/codebase-design/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/diagnosing-bugs/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/domain-modeling/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/grill-me/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/grill-with-docs/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/grilling/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/handoff/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/implement-spec/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/implement/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/improve-codebase-architecture/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/pr/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/prototype/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/research/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/retro/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/setup-matt-pocock-skills/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/tdd/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/teach/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/to-questionnaire/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/to-spec/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/to-tickets/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/triage/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/wait-what/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/wayfinder/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/wizard/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: .apm/skills/writing-for-agents/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/ask-matt/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/code-review/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/codebase-design/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/diagnosing-bugs/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/domain-modeling/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/grill-with-docs/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/implement-spec/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/implement/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/improve-codebase-architecture/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/pr/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/prototype/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/research/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/retro/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/setup-matt-pocock-skills/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/tdd/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/to-spec/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/to-tickets/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/triage/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/wayfinder/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/engineering/wizard/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/claude-handoff/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/ea/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/loop-me/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/perfect-docs/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/setup-ts-deep-modules/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/software-factory/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/writing-beats/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/writing-fragments/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/in-progress/writing-shape/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/misc/git-guardrails-claude-code/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/misc/migrate-to-shoehorn/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/misc/scaffold-exercises/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/grill-me/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/grilling/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/handoff/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/teach/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/to-questionnaire/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/wait-what/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+  - path: skills/productivity/writing-for-agents/LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: owasp/secure-agent-playbook
+  materialization_repo_url: OWASP/secure-agent-playbook
+  name: agent-security-playbook
+  host: github.com
+  resolved_commit: 65d4efd2cd0b081d52101e9708792b944e4ddebb
+  version: 0.2.11
+  package_type: marketplace_plugin
+  content_hash: sha256:5bf004689a0c617eb291bcc975686ce679acb4669afa5d1648da1c11636bd97a
+  declared_license: CC-BY-4.0
+  carried_licenses:
+  - path: .claude/skills/multi-agentic-threat-model/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/agent-security-audit/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/agentic-ai-risk-assess/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/ai-security-verification/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/llm-risk-assess/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/mcp-server-review/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/multi-agentic-threat-model/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/ai-security-skills/skills/prompt-injection-test/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/api-security-review/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/code-review-security/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/iac-security-review/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/mobile-code-review/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/prd-securability-enhancement/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/sca-audit/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/secrets-scan/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/securability-engineering-review/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/securability-engineering/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/security-guidance/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: plugins/code-security-skills/skills/web-security-review/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+  - path: template/LICENSE.md
+    source: LICENSE.md
+    hash: sha256:a6ef5f90d5f4d6df60f02545fd1b2c05f7108a690af0f914098ffa0f7025dca1
+deployments:
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ask-matt
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ask-matt/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ask-matt/PHASE-BOUNDARIES.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ask-matt/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:e2256c5fe1e7a0e674eb7eb3fb5e0c70462d09cfd6ceb3dbe0afcaecc1cdbfbe
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ask-matt/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/code-review
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/code-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/code-review/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/code-review/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/codebase-design
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/codebase-design/DEEPENING.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/codebase-design/DESIGN-IT-TWICE.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/codebase-design/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/codebase-design/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/codebase-design/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/diagnosing-bugs
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/diagnosing-bugs/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/diagnosing-bugs/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/diagnosing-bugs/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/domain-modeling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/domain-modeling/ADR-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/domain-modeling/GLOSSARY-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/domain-modeling/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/domain-modeling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:52fa37ac49e192742ebb8b58fae5cc32d06f6a634b02ea6ea546afbd704778a3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/domain-modeling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-me
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-me/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-me/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-me/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-with-docs
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-with-docs/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-with-docs/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grill-with-docs/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grilling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grilling/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grilling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/grilling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/handoff
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/handoff/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/handoff/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/handoff/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement-spec
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement-spec/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement-spec/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement-spec/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:fd41efb42c60c96320d6531be7e4bf15cbf5518cd652d57dff27ccffa46988e9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/implement/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/improve-codebase-architecture
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/improve-codebase-architecture/HTML-REPORT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:deb066baae18bfb513f42895e3a805e3937720cb7966b4f41923055f69abc6b4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/improve-codebase-architecture/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/improve-codebase-architecture/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/improve-codebase-architecture/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-audit
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-audit/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-audit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-debt
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-debt/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-debt/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-gain
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-gain/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-gain/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-help
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-help/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-help/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-review
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-review/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-task-to-pr
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-task-to-pr/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail-task-to-pr/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:3ded8e0e8ae80be3cb0558adaeed836d41f807e3ead0fdc7aaeb0f7caec8a844
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ponytail/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dietrichgebert/ponytail
+  active_owner: dietrichgebert/ponytail
+  content_hash: sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/pr
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/pr/CREDITS.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:a7a087127665d7298a72280ef6e19c41ad8404523712a788c8dc3ab414bc2497
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/pr/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/pr/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/pr/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:2295b586624db4ef546f3fd4695492f039d941a46d8a1593a702ce3ca511b8ad
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/prototype
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/prototype/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/prototype/LOGIC.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/prototype/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/prototype/UI.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/prototype/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/research
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/research/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/research/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/research/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/retro
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/retro/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/retro/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/retro/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:cb6fb9d7e6b4be5975f41f6def1dd00a1255bad5d9b02696b124c924a8b8745c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/AI-AND-LLM.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:0e70f2a50c43e995def852bec686f101104599644d8f9930743eecebfed31545
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/ATTACK-CLASSES.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b0f5c101d3ed4e62809c4f83d6621b2bb484dcc83e308587ccc894b60b445e2e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/CLIENT-SIDE.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:7b53a42545a59b3a956a1d62ea93d511e7a893a8545d91343208710203a9325a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/CLOUD-AND-DEPLOYMENT.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:31a451fda67223aa246357dfa9d956095e9d996e0533cad33332a3db213ec4cb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b738277d8e6916ef29f01fec895639c8e77e3357c2d03d4a739c30bba20fe3cc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/DELEGATION.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b2cbd1149a3ac6390f97fdd7846aa866d64ce2b4b5a5a40a2ce08bd43c0d384c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:2b2c2e34d4030b8029878c09745a204ced38f25dbc38037626ec5fad77d5fcc8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/DIFF-REVIEW.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:72111ee3209136701da3af574419f1fbec03dcbc2bdfee6a306744b86cd5d00a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/FRAMEWORK-DEFAULTS.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:f06078c701b67ac345e48033e026fa3b1d25ad4e5b42f4b706a5b54dac1bc667
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/HUNTING.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:bdb224331a0a28e5679b1b6f7452e86cb6858a5b66b6125dd4a03e95b2a5097d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/MEMORY-SAFETY-AND-BINARY.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:152ebc802fb7b8cf907a924e57e9d4eca71523a1c9ae920fab51137113e6f2a1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/ORG-CONTEXT-TEMPLATE.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:009d2887fa2289d36cfeb5890f24cba8361f70e92aebb185b462cae09418504e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:58473f98f70b6de1ae09d4b5f720bccd4ee96b5a0ffe795818d90cf335cdb961
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/RECONNAISSANCE.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:4ce32a57c992780aad9d31485e20566949b97921a7da64e7d35a55de18a74a12
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:70eecfd82e8226d63405c6e69bff9aaba2b37069761caf0b9d94027858c89095
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:aaa50f472a339eb6ee810d9f7e6fb695f93c0c33bb426b816e2de62dc1445165
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:81a9548ba685b0393ecb3aadfb9a50160c6e17ed39eefb1098d252f42a99d0a7
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/THREAT-MODEL.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:a917b91fbc19a1e9cbdf2594fe26bb5c2bfda55e6240963880bbea1ed8a59ed0
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/UNIT-REVIEW.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:8d898b0a97ceb4f7ba19acd86ff47ce3184c42dfe7736f4c51e29915ff991fa8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/VALIDATION-AND-REPORTING.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:5908818a9f7d4cf7519860a23fce6f0cc66712f98fd531ae8322e30bf38fcc07
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:59d6af76ff6055f8cd25f915f6cf8058a9b31aa2c6d3c4d5402188dac0e2345a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/advise.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b4f5dc2c42fd1cd06f7e1c9a57f9bf21d5aef1c0929761101ff45822e7a60b7f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/advise.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:bab99c624b9aca4f46e28eee42b036acbbf4a53ede38dfc0f4b236e3da47c527
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/attack-classes.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:554f5222b43f1bbb61dea86839977980f07cf08408cd8963eab6d80b7c9e311a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/attack-classes.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:f8eeebf21bc7876593c0e6dfdca09114832c22144914ac8c601223f80eb29358
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/delegate/omp-audit-reader.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:9da7ba8b5df559508aac5af578a0a1055ea424f0c67e2f2026ab9417d3e9d117
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/delegate/omp-source.py
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:22d28a8cda08923a4abdeffaa9508079a053159913c6ed02c446ceb82f5804e3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/delegate/omp-source.test.py
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:2554142cb5697d4d49949ffa16b27009de8872aac04c7b1583d2a2ee7c6a5085
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/delegate/run-agents.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:19ba4757ea22a7c2ec505e7f028da8bd7be28dd27db1fd26e78f771a5744d890
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/delegate/run-agents.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:3bb7a73af5bd669e620edde7ba4883eccf6c8fbfb9db8222d868f07a5f0bf758
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/deps/parsers.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b714c5e48254a6db8e82f7a0f41362c479eb7b80510b30e2da5c4d608a4ec983
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/deps/scan-deps.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:ac466089d711252b5786076a1e667d0b754948e63bffcb0f35074a8638c2be35
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/deps/scan-deps.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:5037e9d4d429d4ae3a851cc8cef505123292a038ab0cb5bd6035a72416ae1442
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/build-packet.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:9745989e535194a0bfcd0c3d4d92db37d46b92f29bfa12384f1337b2d7f1f1d6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/build-packet.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:eae65f01f05e510e9d31f4179d70a525c9acbb69b72ed2615719f6f63e5fef4b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/examples/github-actions.yml
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:d9a769f553e7bbb269ba45df34e69ca77710849ed2c5de799b7d8c9b8363037d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/examples/gitlab-ci.yml
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:f0233d5b5ba6cf7dc43a7d03097345fd718b3d1cd6a7da479af3d438a553b2ba
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/gate.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:6ca9707fcf5697306c42d745af07df9b4d3622ca35e177119624b6b414251283
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/gate.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:e42a26d6569845777868d1112fd43f363c4f38ed4c3ba041b38327e6809590aa
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/host-contract.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:73e2ff8801d022d23040b9401d43443b4d1ceb7caf7d92d27ab3f3288c7bb224
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/instructions.host.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:78533ee9927fd2c8322f8cd4e9f68100e976d7c58184ba2116eac0a51f13a46e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:8d9ead7b0f567ab43fe884403373b25ef6bbc102e21fc8598b6106a853c0ee5e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/review-schema.json
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b150090710035ffd5783b436ef6b8555bc06fa1e5563e9be1cfccdb7298b6975
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/diff-review/verify.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b58c748055c701ef046e7be920f2ca615d66b2e001c8a9e4b33f11d03ad809b9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/examples/sparse-checkout/README.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b01c151ba8c7e0efaaaaa35dfe1c2eb7be40a5d1d24143f3cd023970b1532912
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/examples/sparse-checkout/coverage-ledger.json
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:a21baea9d93b69f5b67cdd5c02d98a632aea9fcdbecfdaeb8d1b7c0f35e7c049
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/examples/sparse-checkout/create-fixture.sh
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:09b1940463bfff8d3e95ab47ea7ae085cac571dcb465756f7cea2e4f738aa219
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/framework-defaults.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:ddcf71422005095c78761b6c0cecf99d1817856775db467760d79d4189de35af
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/framework-defaults.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:b95cb48edd7b1be3a070ee40bd38b057ac69aed3337aafe45fedb9ac5a0b2b6d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/org-context.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:f5d7e9a6d574ab8cfa25c38dbbfbb514f5b0fde1175842644e361e12b6f23e90
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/org-context.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:25bf6ad93944c573a2482d28896d36ddb79686eae26e90280a8dce2a10a99f58
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/prompt-parts.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:662ef53ca93fc540c87404a5cb7b622529195cd58a25dc58141e43de7c83a8b8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/report-schema.json
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:6575c9de4a62255699ea052ebf9a49ebfb373a32891bcd89af6f55cc84b35519
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/safe-git.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:4ce6fc80548450a47278d2d2b10ac796894830566e29754fee2a50b4b06e6953
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/safe-git.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:2d0b5cefbbe5ada4ece79de21ef0e884de7af81f0a7d3744d3c8128412ccc997
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/safe-open.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:96b5efcd4e8335f9662a086b494c895f21dcc00b2570e79042abae7fdb4e57f7
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/safe-open.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:2ee8ae62452fd3fbf7bf4df45b41f89878eea20fa4d2ff80c8f6c37f6d6f5187
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/scan-deps-zip.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:5a6a44048372de84365e79b4468a463c213c0136702f9e5ab6ca4448f8b7774d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/target-files.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:0dc8f4b12379546389524e9404b201d0426fe44ed6e85dca563b84885af323f3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/target-files.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:6ad5c01920fe5b6c666709f1b5b510e446e07f0710af0949f3707cbbd023a8a9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/candidate-rules.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:581ee6fe6c12d8a638ae218b290f97b7cab6a46b47c0b868d2cc6b1ea12f816e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/chain.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:56775dda67a513bc6d609f108d3f0ef1201f57c7a4b62274b0af1f6777c5c574
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/cross-unit.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:bab206e5b11cb99f5f6cb69d14182be0101a61a2593369bb74bff6c1c0630302
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/cross-unit.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:baf941b9f079a79408f2320e8487969c27011d41f152df987475e31200625e5f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/cross-unit.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:36900ee872948403ef6e114eb551b2408a79f80d263637a331860a948bc96ee0
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/dep-parser.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:0fe70bb461fb95ec2f34f13e625db4085d6b4af153d4d93fc649dd0f0fd41c02
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/entry-group.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:0041401522764a93c19f369cea00540829df946fec38a50f21263b22c26e9c83
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/entry-inventory.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:3701c74d9263304e0497e51ca14bd534adc0fd26b8cbfce419f509fc57759ce9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/examples/github-actions.yml
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:ed284d0b5799194ff2fa9e022d64b1231b84454226852e11f16b63c4a1015f64
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/examples/gitlab-ci.yml
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:e2e865a9c5ac4199b0d1d6ce35c77b3f0ceb92c94c85185e771b5644d00897ab
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/final-report.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:edcd87e44d6fd3509b64083e37789233f1279596586b58436906ddc8aedb2eb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/final-report.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:09576a95e7daae16d39045db2d6491db74529bd121a50931689bfbd4b01fccd6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:394f9c4828d6c7f1b074663b58ec6bb1c9d05df274c9efa5f78dc116aaadfa7c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/lifecycle-flow.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:44303b65acc666fe09d0a1eb3259dd38f068e869646177041c5a4bd166b3947a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/lifecycle-inventory.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:7e5297a99f96313dd31e1cb47d3b5b31ae48ed69ca0a1d893bdc18ba8cff4183
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/merge-units.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:89c7427e581bea1172b0d2cbe3d5c50145c3880457b7ff40c08405d40feda3be
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/merge-units.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:942c66500fc09216d55e5f0f702a193e06a096a16d0cb4637e772cd3e12c4d86
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/plan-units.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:0d9a123bd663868516a1fff27f804f16b4e1fc670592c58097c9641f647781dc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/plan-units.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:db6625492168b52b8ee7aef93643101a805ab893853034d656b93612f83eaafb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/variant.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:4810f5d45e6168dc23dea54c41e3c9ce8b5acd3ca1d7f87d3fac233a0e0a73b6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/unit-review/verify.md
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:fb91b12e88b35866f1b6d55fb25f3c30a2e178f1599d2187776515798d5f1897
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/validate-coverage-ledger.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:3e7a1e27eb92dd3ae8dda796f4959e4ed907dff6ed403def7a364d972bfb8bb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/validate-coverage-ledger.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:d2aa108318fbdd5aac9cc836451f0a771b4c6771a14c2f365edb192dba4115a5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/validate-findings.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:f66b37915410d2aa5c6106a87ef68ab7acd2dbf1177b4bd29abb10cb22eb4acf
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/security-audit/validate-findings.test.cjs
+  runtime: null
+  scope: project
+  owners:
+  - cloudflare/security-audit-skill
+  active_owner: cloudflare/security-audit-skill
+  content_hash: sha256:61767b469ccf8cd6933d0a791f49a33d86ba079b17dce99df1355c4507a6aaac
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:f127d9014f637ee69c6544477c81835fa675da82490e06aff6d3e6028092cacd
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/domain.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:593a7042218689f1d24df89df14eaf0a20e19e0d0a7d479a01947ac78f0784b9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/issue-tracker-github.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:ba87daa828db9353ba130f75a5d116a4cac77cffd0b349bf9ab10db72a9e3eb3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:f18c649797b91d0d4e6848de74087c51c7cc332747ab1e4307ac4dcec26deedd
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/issue-tracker-local.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/setup-matt-pocock-skills/triage-labels.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:ae512af838c78b8750471c42cd2b20fa32319553e61d84c9a23d171b40ce14aa
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/tdd
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/tdd/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/tdd/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/tdd/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/tdd/mocking.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/tdd/tests.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach/LEARNING-RECORD-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach/MISSION-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach/RESOURCES-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/teach/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-questionnaire
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-questionnaire/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-questionnaire/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-questionnaire/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-spec
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-spec/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-spec/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-spec/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-tickets
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-tickets/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-tickets/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/to-tickets/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/triage
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/triage/AGENT-BRIEF.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/triage/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/triage/OUT-OF-SCOPE.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/triage/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:917b0baf74be583e74f110857ed45df2766617f75c00baf61fd136d7af515edf
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/triage/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wait-what
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wait-what/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wait-what/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wait-what/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wayfinder
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wayfinder/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wayfinder/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wayfinder/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wizard
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wizard/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wizard/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wizard/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/wizard/template.sh
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:50acbae873cab02ded55e61be817275b83fad4e7f562b2aea49719fe2920dd64
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/writing-for-agents
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/writing-for-agents/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/writing-for-agents/SKILL-MECHANICS.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/writing-for-agents/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/writing-for-agents/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills
+  active_owner: mattpocock/skills
+  content_hash: sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b

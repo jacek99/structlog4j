@@ -17,3 +17,9 @@ hs_err_pid*
 .idea/
 classes/
 build/
+# Added by code-review-graph
+.code-review-graph/
+
+
+# APM dependencies
+apm_modules/

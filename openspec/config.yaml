@@ -1,0 +1,49 @@
+schema: spec-driven
+
+# AGENTS.md is the source of truth for repo conventions and hard rules;
+# this context exists so artifact-creating agents get the essentials without re-reading it.
+context: |
+  StructLog4J — structured logging for Java, built on the SLF4J API. Log entries
+  are easily parsable key/value pairs, JSON, or YAML — designed for consumption
+  by log-aggregation services (Logstash, Splunk, ElasticSearch). Any application
+  already using SLF4J can adopt it with no changes to its logging configuration.
+  Modules:
+  - structlog4j-api — core ILogger / SLoggerFactory API and default key/value formatter
+  - structlog4j-json — optional JSON formatter (javax.json / JSR 353)
+  - structlog4j-yaml — optional YAML formatter (SnakeYAML)
+  - structlog4j-test — SLF4J test harness (TestLoggerFactory) used by the other modules' tests
+  Stack: Java 8, Gradle multi-project build, SLF4J, Lombok (compile-only),
+  javax.json / JSR 353, SnakeYAML, FindBugs.
+  Build & test: ./gradlew build (compiles and runs check: FindBugs + tests), ./gradlew test.
+
+# Per-artifact rules injected into `openspec instructions <artifact>` prompts.
+rules:
+  proposal:
+    - Before finalizing, run the grilling skill (grill-me / grilling —
+      relentless design interview, one question at a time, recommended answer
+      each) and resolve every decision branch; do not finalize with open
+      questions.
+    - Apply OWASP secure-agent-playbook / Cloudflare security-audit-skill
+      guidance (deployed as the shared security-audit skill) to harden the plan
+      at source; a full 6-phase audit is impossible here — no code diff exists
+      yet.
+  design:
+    - Before finalizing, run the grilling skill (grill-me / grilling —
+      relentless design interview) and resolve every decision branch; do not
+      finalize with open questions.
+    - Apply OWASP secure-agent-playbook / Cloudflare security-audit-skill
+      guidance (deployed as the shared security-audit skill) to harden the plan
+      at source; a full 6-phase audit is impossible here — no code diff exists
+      yet.
+    - "Ponytail (reuse-first): prefer existing repo code, installed libraries,
+      or the standard SDK (java.util, javax.json, SLF4J API) before writing new
+      code; never add a dependency for a few lines."
+  tasks:
+    - "Ponytail (reuse-first): verify each task reuses existing repo code,
+      installed libraries, or the standard SDK before writing new code; never
+      add a dependency for a few lines."
+    - "Security gate: every tasks.md must end with a final task that runs the
+      full security-audit workflow (shared security-audit skill: OWASP
+      secure-agent-playbook + Cloudflare security-audit-skill) over the
+      completed change's diff; unresolved findings block completion."
+skillsScope: project

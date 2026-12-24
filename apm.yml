@@ -1,0 +1,16 @@
+name: structlog4j
+version: 1.0.0
+description: APM project for structlog4j
+# Which agent platforms to deploy to:
+targets:
+  - opencode
+
+dependencies:
+  apm:
+    - mattpocock/skills
+    - DietrichGebert/ponytail
+    - OWASP/secure-agent-playbook
+    - cloudflare/security-audit-skill
+  mcp: []
+includes: auto
+scripts: {}

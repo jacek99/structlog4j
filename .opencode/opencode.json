@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "code-review-graph": {
+        "type": "local",
+        "command": ["uvx", "--python", "3.14", "code-review-graph@2.4.0", "serve"]
+      }
+    }
+  }
+}
