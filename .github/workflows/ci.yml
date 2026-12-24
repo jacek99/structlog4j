@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [develop]
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [develop]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    name: Build & Test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Install toolchain (mise)
+        uses: jdx/mise-action@v5
+
+      - name: Cache Gradle
+        uses: actions/cache@v5
+        with:
+          path: ~/.gradle/caches
+          key: gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle.kts', 'gradle.properties') }}
+          restore-keys: gradle-${{ runner.os }}-
+
+      - name: Build
+        id: tests
+        run: mise exec -- gradle clean build
+
+      - name: Verify test results exist
+        run: |
+          if ! find . -path '*/build/test-results/test/*.xml' -print -quit | grep -q .; then
+            echo "::error::No JUnit test results were produced"
+            exit 1
+          fi
+
+      - name: Test Report
+        if: ${{ !cancelled() && steps.tests.outcome != 'skipped' }}
+        uses: dorny/test-reporter@v3
+        with:
+          name: JUnit Tests
+          path: '**/build/test-results/test/*.xml'
+          reporter: java-junit
+          use-actions-summary: true
+          fail-on-error: false
+          fail-on-empty: false
