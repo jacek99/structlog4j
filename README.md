@@ -3,55 +3,16 @@
 Structured logging Java, on top of the SLF4J API.
 Designed to generate easily parsable log messages for consumption in services such as LogStash, Splunk, ElasticSearch, etc.
 
-## Adding to your project
+## Building from source
 
-The artifacts for this library are published to the popular Bintray JCenter Maven repository.
+The artifacts are not yet published to a Maven repository. Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
 
-### Gradle
+Run `mise install` once and activate mise, then build and test with the pinned Gradle:
 
-    repositories {
-        jcenter()
-    }
+    gradle build
+    gradle test
 
-    compile 'structlog4j:structlog4j-api:1.0.0'
-
-    // Optional JSON formatter
-    compile 'structlog4j:structlog4j-json:1.0.0'
-
-    // Optional YAML formatter
-    compile 'structlog4j:structlog4j-yaml:1.0.0'
-
-### Maven
-
-    <repositories>
-      <repository>
-        <id>jcenter</id>
-          <url>http://jcenter.bintray.com</url>
-      </repository>
-    </repositories>
-
-    <dependency>
-      <groupId>structlog4j</groupId>
-      <artifactId>structlog4j-api</artifactId>
-      <version>1.0.0</version>
-      <type>pom</type>
-    </dependency>
-
-    <!-- Optional JSON formatter -->
-    <dependency>
-      <groupId>structlog4j</groupId>
-      <artifactId>structlog4j-json</artifactId>
-      <version>1.0.0</version>
-      <type>pom</type>
-    </dependency>
-
-    <!-- Optional YAML formatter -->
-    <dependency>
-      <groupId>structlog4j</groupId>
-      <artifactId>structlog4j-yaml</artifactId>
-      <version>1.0.0</version>
-      <type>pom</type>
-    </dependency>
+The build runs tests and SpotBugs with FindSecBugs, and creates library, sources, and Javadoc JARs in each module's `build/libs/` directory.
 
 # Overview
 

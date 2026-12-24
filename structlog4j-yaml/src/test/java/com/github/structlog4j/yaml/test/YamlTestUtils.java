@@ -2,9 +2,6 @@ package com.github.structlog4j.yaml.test;
 
 import java.io.StringReader;
 import java.util.List;
-import javax.json.Json;
-import javax.json.JsonReader;
-import javax.json.JsonStructure;
 import lombok.experimental.UtilityClass;
 import org.slf4j.impl.LogEntry;
 import org.yaml.snakeyaml.Yaml;
@@ -30,7 +27,7 @@ public class YamlTestUtils {
         try {
             YAML.get().load(entries.get(entryIndex).getMessage());
         } catch (Exception e) {
-            throw new RuntimeException("Unable to parse: " + entries.get(entryIndex).getMessage(),e);
+            throw new IllegalStateException("Unable to parse: " + entries.get(entryIndex).getMessage(),e);
         }
     }
 

@@ -94,18 +94,13 @@ public class ErrorYamlTests {
 
     @Test
     public void iToLogWithNullTest() {
-        IToLog toLog = new IToLog() {
-            @Override
-            public Object[] toLog() {
-                return null;
-            }
-        };
+        IToLog toLog = TestUtils.nullToLog();
 
         log.error("This is an error",toLog);
 
         // does not actually generate an error, just shows the value as empty
         assertEquals(entries.toString(),2,entries.size());
-        assertEquals(entries.toString(),"Null returned from class com.github.structlog4j.yaml.test.ErrorYamlTests$1.toLog()"
+        assertEquals(entries.toString(),"Null returned from " + toLog.getClass() + ".toLog()"
                 ,entries.get(0).getMessage());
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
@@ -126,7 +121,7 @@ public class ErrorYamlTests {
 
         // does not actually generate an error, just shows the value as empty
         assertEquals(entries.toString(),2,entries.size());
-        assertEquals(entries.toString(),"Odd number of parameters (3) returned from class com.github.structlog4j.yaml.test.ErrorYamlTests$2.toLog()",
+        assertEquals(entries.toString(),"Odd number of parameters (3) returned from " + toLog.getClass() + ".toLog()",
                 entries.get(0).getMessage());
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
@@ -147,7 +142,7 @@ public class ErrorYamlTests {
 
         // does not actually generate an error, just shows the value as empty
         assertEquals(entries.toString(),2,entries.size());
-        assertEquals(entries.toString(),"Key with spaces was passed in from class com.github.structlog4j.yaml.test.ErrorYamlTests$3.toLog(): key with spaces",entries.get(0).getMessage());
+        assertEquals(entries.toString(),"Key with spaces was passed in from " + toLog.getClass() + ".toLog(): key with spaces",entries.get(0).getMessage());
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
         assertEquals(entries.toString(),"key1: Value1\n" +
@@ -169,7 +164,7 @@ public class ErrorYamlTests {
 
         // does not actually generate an error, just shows the value as empty
         assertEquals(entries.toString(),2,entries.size());
-        assertEquals(entries.toString(),"Non-String or null key was passed in from class com.github.structlog4j.yaml.test.ErrorYamlTests$4.toLog(): null (null)",entries.get(0).getMessage());
+        assertEquals(entries.toString(),"Non-String or null key was passed in from " + toLog.getClass() + ".toLog(): null (null)",entries.get(0).getMessage());
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
         assertEquals(entries.toString(),"key1: Value1\n" +

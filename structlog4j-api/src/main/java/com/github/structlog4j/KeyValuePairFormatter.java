@@ -37,16 +37,17 @@ public class KeyValuePairFormatter implements IFormatter<StringBuilder> {
 
     @Override
     public IFormatter<StringBuilder> addMessage(Logger log, StringBuilder bld, String message) {
-        bld.append(message);
+        bld.append(sanitize(message));
         return this;
     }
 
     @Override
     public IFormatter<StringBuilder> addKeyValue(Logger log, StringBuilder bld, String key, Object val) {
-        bld.append(SPACE).append(key).append(EQUAL);
+        bld.append(SPACE).append(sanitize(key)).append(EQUAL);
 
         String value = String.valueOf(val);
         value = value.replace(QUOTES,QUOTES_ESCAPED);
+    value = sanitize(value);
         if (value.indexOf(SPACE) < 0) {
             // no spaces in the value, no need to surround it with quotes
             bld.append(value);
@@ -54,6 +55,10 @@ public class KeyValuePairFormatter implements IFormatter<StringBuilder> {
             bld.append(QUOTES).append(value).append(QUOTES);
         }
         return this;
+    }
+
+    private String sanitize(String value) {
+        return value.replace("\r", "\\r").replace("\n", "\\n");
     }
 
     @Override

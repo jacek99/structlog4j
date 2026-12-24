@@ -2,9 +2,11 @@ package org.slf4j.impl;
 
 import lombok.Value;
 import org.slf4j.Logger;
+import org.slf4j.helpers.MessageFormatter;
 import org.slf4j.Marker;
 import org.slf4j.event.Level;
 
+import java.util.Arrays;
 import java.util.LinkedList;
 import java.util.Optional;
 
@@ -35,17 +37,17 @@ public class TestLogger implements Logger {
 
     @Override
     public void trace(String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void trace(String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void trace(String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        log(Level.TRACE,format,arguments);
     }
 
     @Override
@@ -60,27 +62,27 @@ public class TestLogger implements Logger {
 
     @Override
     public void trace(Marker marker, String msg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void trace(Marker marker, String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void trace(Marker marker, String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void trace(Marker marker, String format, Object... argArray) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void trace(Marker marker, String msg, Throwable t) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
@@ -95,17 +97,17 @@ public class TestLogger implements Logger {
 
     @Override
     public void debug(String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void debug(String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void debug(String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        log(Level.DEBUG,format,arguments);
     }
 
     @Override
@@ -120,27 +122,27 @@ public class TestLogger implements Logger {
 
     @Override
     public void debug(Marker marker, String msg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void debug(Marker marker, String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void debug(Marker marker, String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void debug(Marker marker, String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void debug(Marker marker, String msg, Throwable t) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
@@ -155,17 +157,17 @@ public class TestLogger implements Logger {
 
     @Override
     public void info(String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void info(String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void info(String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        log(Level.INFO,format,arguments);
     }
 
     @Override
@@ -180,27 +182,27 @@ public class TestLogger implements Logger {
 
     @Override
     public void info(Marker marker, String msg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void info(Marker marker, String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void info(Marker marker, String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void info(Marker marker, String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void info(Marker marker, String msg, Throwable t) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
@@ -215,17 +217,17 @@ public class TestLogger implements Logger {
 
     @Override
     public void warn(String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void warn(String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        log(Level.WARN,format,arguments);
     }
 
     @Override
     public void warn(String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
@@ -240,27 +242,27 @@ public class TestLogger implements Logger {
 
     @Override
     public void warn(Marker marker, String msg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void warn(Marker marker, String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void warn(Marker marker, String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void warn(Marker marker, String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void warn(Marker marker, String msg, Throwable t) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
@@ -276,22 +278,24 @@ public class TestLogger implements Logger {
     @Override
     public void error(String format, Object arg) {
         // used in internal errors
-        format = format.replace("{}","%s");
-        entries.add(new LogEntry(Level.ERROR,String.format(format,arg), Optional.empty()));
+        entries.add(new LogEntry(Level.ERROR, MessageFormatter.format(format,arg).getMessage(), Optional.empty()));
     }
 
     @Override
     public void error(String format, Object arg1, Object arg2) {
         // used in internal errors
-        format = format.replace("{}","%s");
-        entries.add(new LogEntry(Level.ERROR,String.format(format,arg1, arg2), Optional.empty()));
+        entries.add(new LogEntry(Level.ERROR, MessageFormatter.format(format,arg1,arg2).getMessage(), Optional.empty()));
     }
 
     @Override
     public void error(String format, Object... arguments) {
-        // used in internal errors
-        format = format.replace("{}","%s");
-        entries.add(new LogEntry(Level.ERROR,String.format(format,arguments), Optional.empty()));
+        log(Level.ERROR,format,arguments);
+    }
+
+    private void log(Level level, String format, Object[] arguments) {
+        Throwable throwable = MessageFormatter.getThrowableCandidate(arguments);
+        Object[] args = throwable == null ? arguments : Arrays.copyOf(arguments, arguments.length - 1);
+        entries.add(new LogEntry(level, MessageFormatter.arrayFormat(format,args).getMessage(), Optional.ofNullable(throwable)));
     }
 
     @Override
@@ -306,26 +310,26 @@ public class TestLogger implements Logger {
 
     @Override
     public void error(Marker marker, String msg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void error(Marker marker, String format, Object arg) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void error(Marker marker, String format, Object arg1, Object arg2) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void error(Marker marker, String format, Object... arguments) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 
     @Override
     public void error(Marker marker, String msg, Throwable t) {
-        throw new RuntimeException("Not used");
+        throw new UnsupportedOperationException("Not used");
     }
 }

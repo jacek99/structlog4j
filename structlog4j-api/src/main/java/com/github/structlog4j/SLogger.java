@@ -4,6 +4,7 @@ import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import org.slf4j.LoggerFactory;
 import org.slf4j.event.Level;
+import org.slf4j.spi.LoggingEventBuilder;
 
 import java.util.Optional;
 
@@ -146,7 +147,7 @@ public class SLogger implements ILogger {
 
         } catch (Exception ex) {
             /// should never happen, a logging library has no right to generate exceptions :-)
-            slfjLogger.error("UNEXPECTED LOGGER ERROR: " + ex.getMessage(),ex);
+            slfjLogger.atError().setCause(ex).log("UNEXPECTED LOGGER ERROR: {}", sanitizeForLog(ex.getMessage()));
         }
     }
 
@@ -155,10 +156,10 @@ public class SLogger implements ILogger {
         Object[] logParams = loggable.toLog();
         //sanity checks
         if (logParams == null) {
-            slfjLogger.error("Null returned from {}.toLog()",loggable.getClass());
+            slfjLogger.atError().addArgument(loggable.getClass()).log("Null returned from {}.toLog()");
             return;
         } else if (logParams.length % 2 != 0) {
-            slfjLogger.error("Odd number of parameters ({}) returned from {}.toLog()",logParams.length,loggable.getClass());
+            slfjLogger.atError().addArgument(logParams.length).addArgument(loggable.getClass()).log("Odd number of parameters ({}) returned from {}.toLog()");
             return;
         }
 
@@ -178,9 +179,9 @@ public class SLogger implements ILogger {
                 formatter.addKeyValue(slfjLogger, bld, key, value);
             } else {
                 if (source == null) {
-                    slfjLogger.error("Key with spaces was passed in: {}", key);
+                    slfjLogger.atError().addArgument(sanitizeForLog(key)).log("Key with spaces was passed in: {}");
                 } else {
-                    slfjLogger.error("Key with spaces was passed in from {}.toLog(): {}", source.getClass(), key);
+                    slfjLogger.atError().addArgument(source.getClass()).addArgument(sanitizeForLog(key)).log("Key with spaces was passed in from {}.toLog(): {}");
                 }
                 return false;
             }
@@ -189,11 +190,9 @@ public class SLogger implements ILogger {
 
             // a non-String key was passed
             if (source == null) {
-                slfjLogger.error("Non-String or null key was passed in: {} ({})", keyObject,
-                        keyObject != null ? keyObject.getClass() : "null");
+                slfjLogger.atError().addArgument(sanitizeForLog(keyObject)).addArgument(keyObject != null ? keyObject.getClass() : "null").log("Non-String or null key was passed in: {} ({})");
             } else {
-                slfjLogger.error("Non-String or null key was passed in from {}.toLog(): {} ({})", source.getClass(), keyObject,
-                        keyObject != null ? keyObject.getClass() : "null");
+                slfjLogger.atError().addArgument(source.getClass()).addArgument(sanitizeForLog(keyObject)).addArgument(keyObject != null ? keyObject.getClass() : "null").log("Non-String or null key was passed in from {}.toLog(): {} ({})");
             }
             return false;
         }
@@ -203,45 +202,16 @@ public class SLogger implements ILogger {
     }
 
     private void log(Level level, String structuredMessage, Throwable err) {
-        switch (level) {
-            case ERROR:
-                if (err == null) {
-                    slfjLogger.error(structuredMessage);
-                } else {
-                    slfjLogger.error(structuredMessage,err);
-                }
-                break;
-            case WARN:
-                if (err == null) {
-                    slfjLogger.warn(structuredMessage);
-                } else {
-                    slfjLogger.warn(structuredMessage,err);
-                }
-                break;
-            case INFO:
-                if (err == null) {
-                    slfjLogger.info(structuredMessage);
-                } else {
-                    slfjLogger.info(structuredMessage,err);
-                }
-                break;
-            case DEBUG:
-                if (err == null) {
-                    slfjLogger.debug(structuredMessage);
-                } else {
-                    slfjLogger.debug(structuredMessage,err);
-                }
-                break;
-            case TRACE:
-                if (err == null) {
-                    slfjLogger.trace(structuredMessage);
-                } else {
-                    slfjLogger.trace(structuredMessage,err);
-                }
-                break;
-            default:
-                    // do nothing
+        LoggingEventBuilder event = slfjLogger.atLevel(level).setMessage(structuredMessage);
+        if (err != null) {
+            event.setCause(err).log();
+        } else {
+            event.log();
         }
+    }
+
+    private String sanitizeForLog(Object value) {
+        return String.valueOf(value).replace("\r", "\\r").replace("\n", "\\n");
     }
 
     // Goes down the exception hierarchy to find the actual error message at the root of the entire

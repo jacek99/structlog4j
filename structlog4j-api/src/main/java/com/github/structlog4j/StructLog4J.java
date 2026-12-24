@@ -2,6 +2,7 @@ package com.github.structlog4j;
 
 import lombok.experimental.UtilityClass;
 
+import java.util.Objects;
 import java.util.Optional;
 import java.util.function.Function;
 
@@ -51,11 +52,7 @@ public class StructLog4J {
      * @param formatter Formatter lambda
      */
     public void setValueFormatter(Function<Object,String> formatter) {
-        if (formatter != null) {
-            valueFormatter = formatter;
-        } else {
-            throw new RuntimeException("Value formatter cannot be null");
-        }
+        valueFormatter = Objects.requireNonNull(formatter, "Value formatter cannot be null");
     }
 
     /**
