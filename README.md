@@ -5,17 +5,6 @@
 Structured logging Java, on top of the SLF4J API.
 Designed to generate easily parsable log messages for consumption in services such as LogStash, Splunk, ElasticSearch, etc.
 
-## Building from source
-
-The artifacts are not yet published to a Maven repository. Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
-
-Run `mise install` once and activate mise, then build and test with the pinned Gradle:
-
-    gradle build
-    gradle test
-
-The build runs tests and SpotBugs with FindSecBugs, and creates library, sources, and Javadoc JARs in each module's `build/libs/` directory.
-
 # Overview
 
 Standard Java messages look something like this
@@ -31,13 +20,15 @@ Instead, we can generate a message like this
 or, on runtimes that consume SLF4J 2.x fluent events (e.g. Logback), rendered by your runtime's
 own serializer from the native key/value data StructLog4J attaches to every log event, e.g. in JSON:
 
-    {
-        "message": "Processed flight records",
-        "recordCount": 23,
-        "airlineCode": "UA",
-        "flightNumber": 1234,
-        "airlineName": "United"
-    }
+```json
+{
+  "message": "Processed flight records recordCount=23 airlineCode=UA flightNumber=1234 airlineName=United",
+  "recordCount": 23,
+  "airlineCode": "UA",
+  "flightNumber": 1234,
+  "airlineName": "United"
+}
+```
 
 This is very easy to parse, the message itself is just a plain description and all the context information is 
 passed as separate key/value pairs.
@@ -229,14 +220,28 @@ unaffected.
 With both conditions met, every pair becomes a top-level field that keeps its type:
 
 ```json
-{"level":"ERROR","message":"This is an error user=Jacek tenant=System requestId=1234 flag=true","user":"Jacek","tenant":"System","requestId":1234,"flag":true}
+{
+  "level": "ERROR",
+  "message": "This is an error user=Jacek tenant=System requestId=1234 flag=true",
+  "user": "Jacek",
+  "tenant": "System",
+  "requestId": 1234,
+  "flag": true
+}
 ```
+
+The `message` field still carries the pairs, because StructLog4J's default formatter appends
+them there — the top-level fields above are the ones you can query in your log aggregation
+service.
 
 Without them, a JSON entry is a single `message` field holding the formatted text — no
 top-level `user`, `requestId` or `flag` field to query in your log aggregation service:
 
 ```json
-{"level":"ERROR","message":"This is an error user=Jacek tenant=System requestId=1234 flag=true"}
+{
+  "level": "ERROR",
+  "message": "This is an error user=Jacek tenant=System requestId=1234 flag=true"
+}
 ```
 
 Framework support as of December 2026:
@@ -270,6 +275,17 @@ Verified in December 2026 against Spring Boot's structured-logging documentation
 and 1.5.x bytecode, `logstash-logback-encoder` 8.1, the Dropwizard 5.0.3 jars, the JBoss LogManager
 binding and the Log4j2 SLF4J adapter. The JUL rows (Helidon, Vert.x, Open Liberty, Payara) and
 Play Framework follow the frameworks' documented defaults and were not re-verified.
+
+## Building from source
+
+The artifacts are not yet published to a Maven repository. Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
+
+Run `mise install` once and activate mise, then build and test with the pinned Gradle:
+
+    gradle build
+    gradle test
+
+The build runs tests and SpotBugs with FindSecBugs, and creates library, sources, and Javadoc JARs in each module's `build/libs/` directory.
 
 # License
 
