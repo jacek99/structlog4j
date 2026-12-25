@@ -3,9 +3,13 @@ package com.github.structlog4j;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import org.slf4j.LoggerFactory;
+import org.slf4j.event.KeyValuePair;
 import org.slf4j.event.Level;
+import org.slf4j.spi.LoggingEventAware;
 import org.slf4j.spi.LoggingEventBuilder;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Optional;
 
 /**
@@ -100,6 +104,11 @@ public class SLogger implements ILogger {
             Throwable e = null;
             IFormatter<Object> formatter = StructLog4J.getFormatter();
             Object bld = formatter.start(slfjLogger);
+
+            // native key/value pairs are collected only for backends consuming SLF4J 2.x fluent
+            // events; the classic path stays exactly as before (null list, zero new allocations)
+            List<KeyValuePair> kvps = (slfjLogger instanceof LoggingEventAware) ? new ArrayList<>() : null;
+
             formatter.addMessage(slfjLogger, bld, message);
 
             boolean processKeyValues = true; // set to false in case we encounter errors and cannot rely on the order any more
@@ -109,14 +118,14 @@ public class SLogger implements ILogger {
                 Object param = params[i];
 
                 if (param instanceof IToLog) {
-                    handleIToLog(formatter,bld, (IToLog) param);
+                    handleIToLog(formatter,bld, (IToLog) param, kvps);
                 } else if (param instanceof Throwable) {
                     // exceptions are not logged directly (unless they implement IToLog)
                     // they will get passed separate as exceptions to the base SLF4J API
                     e = (Throwable) param;
 
                     // also log the error explicitly as a separate key/value pair for easy parsing
-                    formatter.addKeyValue(slfjLogger, bld,KEY_ERROR_MESSAGE, getCauseErrorMessage(e));
+                    addKeyValue(formatter, bld,KEY_ERROR_MESSAGE, getCauseErrorMessage(e), kvps);
 
                 } else {
                     // dynamic key/value pairs being passed in
@@ -127,7 +136,7 @@ public class SLogger implements ILogger {
                         // move on to the next field automatically and assume it's the value
                         i++;
                         if (i < params.length) {
-                            if (!handleKeyValue(formatter,bld,param,params[i],null)) {
+                            if (!handleKeyValue(formatter,bld,param,params[i],null, kvps)) {
                                 // error encountered in the key, stop processing other key/value pairs
                                 processKeyValues = false;
                             }
@@ -138,12 +147,12 @@ public class SLogger implements ILogger {
 
             // add mandatory context, if specified
             Optional<IToLog> mandatory = StructLog4J.getMandatoryContextSupplier();
-            mandatory.ifPresent(iToLog -> handleIToLog(formatter, bld, iToLog));
+            mandatory.ifPresent(iToLog -> handleIToLog(formatter, bld, iToLog, kvps));
 
             String logEntry = formatter.end(slfjLogger, bld);
 
             // actual logging via SLF4J
-            log(level, logEntry, e);
+            log(level, logEntry, e, kvps);
 
         } catch (Exception ex) {
             /// should never happen, a logging library has no right to generate exceptions :-)
@@ -152,7 +161,7 @@ public class SLogger implements ILogger {
     }
 
     // handle IToLog implementations
-    private void handleIToLog(IFormatter encoder, Object bld, IToLog loggable) {
+    private void handleIToLog(IFormatter encoder, Object bld, IToLog loggable, List<KeyValuePair> kvps) {
         Object[] logParams = loggable.toLog();
         //sanity checks
         if (logParams == null) {
@@ -164,19 +173,19 @@ public class SLogger implements ILogger {
         }
 
         for (int i = 0; i < logParams.length; i = i+2) {
-            handleKeyValue(encoder, bld, logParams[i], logParams[i + 1], loggable);
+            handleKeyValue(encoder, bld, logParams[i], logParams[i + 1], loggable, kvps);
         }
     }
 
     // common logic for handling keys
     // returns true/false depending on whether it was successful or not
-    private boolean handleKeyValue(IFormatter formatter, Object bld, Object keyObject, Object value, IToLog source) {
+    private boolean handleKeyValue(IFormatter formatter, Object bld, Object keyObject, Object value, IToLog source, List<KeyValuePair> kvps) {
         // key must be a String
         if (keyObject != null && keyObject instanceof String) {
 
             String key = (String)keyObject;
             if (key.indexOf(SPACE) < 0) {
-                formatter.addKeyValue(slfjLogger, bld, key, value);
+                addKeyValue(formatter, bld, key, value, kvps);
             } else {
                 if (source == null) {
                     slfjLogger.atError().addArgument(sanitizeForLog(key)).log("Key with spaces was passed in: {}");
@@ -201,8 +210,45 @@ public class SLogger implements ILogger {
         return true;
     }
 
-    private void log(Level level, String structuredMessage, Throwable err) {
+    // single funnel for every accepted pair: feeds the message formatter and,
+    // on fluent-aware backends, the native key/value pair list
+    private void addKeyValue(IFormatter formatter, Object bld, String key, Object value, List<KeyValuePair> kvps) {
+        formatter.addKeyValue(slfjLogger, bld, key, value);
+        if (kvps != null) {
+            // both channels must stay free of control bytes: the message path sanitizes
+            // in KeyValuePairFormatter, the native pair path here
+            kvps.add(new KeyValuePair(sanitizeForLog(key), toPairValue(value)));
+        }
+    }
+
+    // native pair value: keeps its type when its string form is clean, so fluent backends
+    // render true JSON numbers/booleans/nulls; a dirty string form is sanitized.
+    // toString() already ran once for the message, so this is a second call: a failure here
+    // must never drop the entry, the backend gets the value as-is
+    private Object toPairValue(Object value) {
+        if (value instanceof String) {
+            return sanitizeForLog(value);
+        }
+        if (value != null) {
+            try {
+                String s = String.valueOf(value);
+                if (s.indexOf('\r') >= 0 || s.indexOf('\n') >= 0) {
+                    return sanitizeForLog(s);
+                }
+            } catch (RuntimeException e) {
+                return value;
+            }
+        }
+        return value;
+    }
+
+    private void log(Level level, String structuredMessage, Throwable err, List<KeyValuePair> kvps) {
         LoggingEventBuilder event = slfjLogger.atLevel(level).setMessage(structuredMessage);
+        if (kvps != null) {
+            for (KeyValuePair kvp : kvps) {
+                event = event.addKeyValue(kvp.key, kvp.value);
+            }
+        }
         if (err != null) {
             event.setCause(err).log();
         } else {

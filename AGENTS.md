@@ -2,26 +2,24 @@
 # StructLog4J
 
 Structured logging for Java, built on the SLF4J API. Log entries are easily parsable
-key/value pairs, JSON, or YAML — designed for consumption by log-aggregation services
+key/value pairs — designed for consumption by log-aggregation services
 such as Logstash, Splunk, and ElasticSearch. Any application already using SLF4J can
 adopt it with no changes to its existing logging configuration.
 
 ## Modules
 
-- `structlog4j-api` — core `ILogger` / `SLoggerFactory` API and default key/value formatting
-- `structlog4j-json` — optional JSON formatter
-- `structlog4j-yaml` — optional YAML formatter
-- `structlog4j-test` — SLF4J test harness (`TestLoggerFactory`) used by the other modules' tests
+- `structlog4j-api` — core `ILogger` / `SLoggerFactory` API, default key/value formatting, and the
+  SLF4J test harness (`TestLoggerFactory`, `TestLogger`, `AwareTestLogger`) in its test sources
 
 ## Core Technologies
 
 - Java 21
-- Gradle 9.9.4 (multi-project build, Kotlin DSL, managed by mise)
+- Gradle 9.9.4 (single-module build, Kotlin DSL, managed by mise)
 - SLF4J 2.x (logging API)
 - Lombok (compile-only)
-- Jakarta JSON / Parsson (JSON formatter)
-- SnakeYAML (YAML formatter)
 - SpotBugs with FindSecBugs (static analysis)
+- Test scope only: Logback, logstash-logback-encoder (JSON), SnakeYAML (YAML) — none of them reaches
+  the published artifact
 
 ## Building & Testing
 
