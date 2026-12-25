@@ -47,7 +47,8 @@ public class StructLog4J {
 
     /**
      * ALlows to define a lambda that can perform custom formatting of any object that is passed in as a value
-     * to any key/value entry
+     * to any key/value entry. Applies to the formatted message only — native key/value pairs emitted
+     * to fluent-aware backends (SLF4J 2.x) carry the original typed values.
      *
      * @param formatter Formatter lambda
      */

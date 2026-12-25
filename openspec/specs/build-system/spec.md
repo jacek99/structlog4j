@@ -21,11 +21,22 @@ All modules SHALL compile and test against Java 21, and the build SHALL fail wit
 
 #### Scenario: Build on Java 21
 - **WHEN** `gradle build` runs under JDK 21
-- **THEN** all four modules compile and their tests pass
+- **THEN** the single module (structlog4j-api) compiles and its tests pass
 
 #### Scenario: Older JDK rejected
 - **WHEN** the build is invoked with a JDK older than 21
 - **THEN** it fails with a toolchain error instead of producing lower-version artifacts
+
+### Requirement: Test-only backend dependencies stay out of the artifact
+The logging backend and serialization libraries used by the test suite SHALL be declared as test-scoped dependencies only, so that the published dependency tree of the library contains neither a logging backend nor a serialization library.
+
+#### Scenario: Published dependency tree stays free of backends
+- **WHEN** the dependency tree of the published library is resolved
+- **THEN** it contains no logging backend and no JSON or YAML serialization library
+
+#### Scenario: Backend dependencies are available to the tests
+- **WHEN** the test suite runs
+- **THEN** the logging backend and the serializers it exercises are on the test classpath
 
 ### Requirement: Static analysis gates check
 `gradle check` SHALL run SpotBugs with the FindSecBugs plugin at maximum effort and low report level, and SHALL fail on every finding at or above that threshold. The build SHALL be green only when zero findings exist — no new exclusions are permitted to get there.

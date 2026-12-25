@@ -7,6 +7,11 @@
     <Match>
         <Class name="~.*Test$"/>
     </Match>
+    <!-- Test-harness logger: records values verbatim by design; sanitizing here would
+         mask unsanitized output from the tests that assert on it -->
+    <Match>
+        <Class name="~.*AwareTestLogger"/>
+    </Match>
 
     <!-- False positives -->
 
