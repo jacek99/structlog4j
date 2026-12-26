@@ -26,6 +26,10 @@ public class AwareTestLogger implements Logger, LoggingEventAware {
         return events;
     }
 
+    public LinkedList<LogEntry> getEntries() {
+        return testLogger.getEntries();
+    }
+
     @Override
     public void log(LoggingEvent event) {
         events.add(event);

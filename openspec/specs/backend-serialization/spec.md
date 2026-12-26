@@ -3,19 +3,31 @@
 Defines how the logging runtime renders the library's structured output: the plain-text message stays byte-identical to the pre-2.0 format, and a backend that consumes native key/value pairs renders them as separate, typed fields in structured formats such as JSON and YAML.
 
 ## Requirements
-### Requirement: Plain-text rendering is unchanged by the fluent hand-off
-When a runtime renders the entry's message with a plain-text pattern, the rendered text SHALL be byte-identical to the pre-2.0 format, and the presence of native key/value data SHALL NOT alter it.
 
-#### Scenario: Message text is byte-identical to the pre-2.0 format
-- **WHEN** an entry with key/value pairs is rendered by a plain-text message pattern
-- **THEN** the rendered line equals the pre-2.0 format exactly: the message first, then space-separated key=value pairs, values quoted only when they contain spaces
+### Requirement: Plain-text message holds only the message on pair-capable backends
+When a pair-capable backend renders an entry with a message-only pattern, the rendered line SHALL contain the logged message alone, with no key/value pair text. Pairs SHALL appear in plain text only through the pattern's key/value pair conversion, each pair exactly once.
 
-#### Scenario: Native key/value data does not change the message
-- **WHEN** an entry carries native key/value data and is rendered by a plain-text message pattern
-- **THEN** the rendered message contains no extra, duplicated or reordered key/value text
+#### Scenario: Message-only pattern shows the message alone
+- **WHEN** an entry with key/value pairs is rendered by a plain-text pattern that renders only the message
+- **THEN** the rendered line equals the logged message and contains no key=value text
+
+#### Scenario: Pair conversion renders each pair once
+- **WHEN** the same entry is rendered by a plain-text pattern that also renders key/value pairs
+- **THEN** the rendered line contains the message and each pair exactly once
+
+### Requirement: Plain-text on backends without native pairs
+When a backend cannot carry native key/value data, the rendered plain-text line SHALL contain every pair exactly once, before the message, as space-separated key=value tokens with values quoted only when they contain spaces.
+
+#### Scenario: Pairs render before the message
+- **WHEN** an entry with key/value pairs is rendered as plain text by a backend that cannot carry native pairs
+- **THEN** the line holds the space-separated key=value pairs followed by the message, with no pair repeated
+
+#### Scenario: Library adds no pair text to the message
+- **WHEN** the same entry is rendered by that backend
+- **THEN** the message itself contains no key=value text added by the library
 
 ### Requirement: Structured formats render key/value pairs as typed fields
-When a backend consumes native key/value data, each pair SHALL be rendered as its own field in the structured output, and the value SHALL keep its original type — numbers stay numbers and booleans stay booleans. A null value SHALL reach the backend as a null and SHALL NOT be rendered as the string `null`; whether it appears as a null field or is omitted altogether is the backend's choice.
+When a backend consumes native key/value data, each pair SHALL be rendered as its own field in the structured output, and the value SHALL keep its original type — numbers stay numbers and booleans stay booleans. A null value SHALL reach the backend as a null and SHALL NOT be rendered as the string `null`; whether it appears as a null field or is omitted altogether is the backend's choice. The structured message field SHALL hold only the logged message.
 
 #### Scenario: JSON output carries each pair as a field
 - **WHEN** an entry with key/value pairs is encoded as JSON
@@ -33,9 +45,17 @@ When a backend consumes native key/value data, each pair SHALL be rendered as it
 - **WHEN** an entry with key/value pairs is encoded as YAML
 - **THEN** the YAML document contains one mapping entry per pair, keyed by the pair's key, alongside the entry's message
 
+#### Scenario: Message field holds only the message
+- **WHEN** an entry with key/value pairs is encoded as JSON or YAML
+- **THEN** the message field equals the logged message and contains no key=value pair text
+
 ### Requirement: Serialization is verified against a real runtime backend
 The test suite SHALL render entries through a real SLF4J runtime backend in plain text, JSON and YAML, and SHALL assert the rendered output of every format.
 
 #### Scenario: Every format is covered
 - **WHEN** the test suite runs
 - **THEN** it asserts the plain-text line, the JSON fields and the YAML entries produced from the same log entry
+
+#### Scenario: Message and pairs are asserted separately
+- **WHEN** the test suite asserts a structured document
+- **THEN** it asserts that the message field equals the logged message and that every pair appears as its own field

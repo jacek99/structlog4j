@@ -2,6 +2,7 @@ package com.github.structlog4j.backend;
 
 import static com.github.structlog4j.test.TestUtils.initForTesting;
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 
@@ -33,7 +34,7 @@ import java.util.Map;
 
 /**
  * Renders one log entry through a real Logback backend in three formats and asserts each output:
- * plain text byte-exact (the pre-2.0 format), JSON and YAML by parsed structure.
+ * plain text (the message alone), JSON and YAML by parsed structure.
  */
 @RunWith(Parameterized.class)
 public class BackendSerializationTests {
@@ -43,7 +44,6 @@ public class BackendSerializationTests {
     }
 
     private static final String MESSAGE = "This is an error";
-    private static final String FORMATTED_MESSAGE = "This is an error user=Jacek tenant=System requestId=1234 flag=true nothing=null";
 
     @Parameterized.Parameters(name = "{0}")
     public static Collection<Object[]> formats() {
@@ -106,15 +106,19 @@ public class BackendSerializationTests {
         log.error(MESSAGE, "user", "Jacek", "tenant", "System", "requestId", 1234, "flag", true, "nothing", null);
         String rendered = new String(output.toByteArray(), StandardCharsets.UTF_8);
         switch (format) {
-            case PLAIN_TEXT -> assertEquals(FORMATTED_MESSAGE, rendered);
+            case PLAIN_TEXT -> assertPlainText(rendered);
             case JSON -> assertJson(rendered);
             case YAML -> assertYaml(rendered);
         }
     }
+    private void assertPlainText(String rendered) {
+        assertEquals("the plain-text pattern prints the message alone", MESSAGE, rendered.trim());
+        assertFalse("the plain-text message must not carry pair text", rendered.contains("user="));
+    }
 
     private void assertJson(String rendered) throws IOException {
         JsonNode json = new ObjectMapper().readTree(rendered);
-        assertEquals(FORMATTED_MESSAGE, json.get("message").asText());
+        assertEquals(MESSAGE, json.get("message").asText());
         assertEquals("Jacek", json.get("user").asText());
         assertEquals("System", json.get("tenant").asText());
         assertTrue("requestId must stay a JSON number", json.get("requestId").isNumber());
@@ -127,7 +131,7 @@ public class BackendSerializationTests {
     private void assertYaml(String rendered) {
         Yaml yaml = new Yaml(new SafeConstructor(new LoaderOptions()));
         Map<String, Object> document = yaml.load(rendered);
-        assertEquals(FORMATTED_MESSAGE, document.get("message"));
+        assertEquals(MESSAGE, document.get("message"));
         assertEquals("Jacek", document.get("user"));
         assertEquals("System", document.get("tenant"));
         assertEquals(1234, document.get("requestId"));
