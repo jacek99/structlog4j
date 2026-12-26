@@ -10,6 +10,7 @@ import org.slf4j.event.KeyValuePair;
 import org.slf4j.event.Level;
 import org.slf4j.event.LoggingEvent;
 import org.slf4j.impl.AwareTestLogger;
+import org.slf4j.impl.LogEntry;
 
 import java.util.LinkedList;
 import java.util.List;
@@ -51,7 +52,7 @@ public class SLoggerAwareTests {
 
         LoggingEvent event = events.get(0);
         // byte-identical to the classic path
-        assertEquals("This is an error user=Jacek tenant=System requestId=1234", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
 
         List<KeyValuePair> kvps = event.getKeyValuePairs();
         assertEquals(events.toString(), 3, kvps.size());
@@ -68,7 +69,7 @@ public class SLoggerAwareTests {
         log.error("This is an error","count",10,"active",true,"missing",null);
 
         LoggingEvent event = events.get(0);
-        assertEquals("This is an error count=10 active=true missing=null", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
 
         List<KeyValuePair> kvps = event.getKeyValuePairs();
         assertEquals(10, kvps.get(0).value);
@@ -81,7 +82,7 @@ public class SLoggerAwareTests {
         log.error("This is an error","text","line1\r\nline2");
 
         LoggingEvent event = events.get(0);
-        assertEquals("This is an error text=line1\\r\\nline2", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
 
         assertEquals("line1\\r\\nline2", event.getKeyValuePairs().get(0).value);
     }
@@ -92,7 +93,7 @@ public class SLoggerAwareTests {
         log.error("This is an error", ex, "user","Jacek");
 
         LoggingEvent event = events.get(0);
-        assertEquals("This is an error errorMessage=\"root cause\" user=Jacek", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
         assertSame("full stack trace conveyed as the event cause", ex, event.getThrowable());
 
         List<KeyValuePair> kvps = event.getKeyValuePairs();
@@ -107,7 +108,7 @@ public class SLoggerAwareTests {
         log.error("This is an error", iToLog, "user","Jacek");
 
         LoggingEvent event = events.get(0);
-        assertEquals("This is an error userName=\"Test User\" tenantId=TEST_TENANT user=Jacek", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
 
         List<KeyValuePair> kvps = event.getKeyValuePairs();
         assertEquals(3, kvps.size());
@@ -122,7 +123,7 @@ public class SLoggerAwareTests {
         log.error("This is an error","user","Jacek");
 
         LoggingEvent event = events.get(0);
-        assertEquals("This is an error user=Jacek userName=\"Test User\" tenantId=TEST_TENANT", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
 
         List<KeyValuePair> kvps = event.getKeyValuePairs();
         assertEquals(3, kvps.size());
@@ -142,8 +143,8 @@ public class SLoggerAwareTests {
         log.error("This is an error","data",dirty,"bad\nkey","x");
 
         LoggingEvent event = events.get(0);
-        // message path: KeyValuePairFormatter sanitizes key and value
-        assertEquals("This is an error data=line1\\r\\nline2 bad\\nkey=x", event.getMessage());
+        // message path: the message is sanitized, the pair carries the sanitized value
+        assertEquals("This is an error", event.getMessage());
 
         List<KeyValuePair> kvps = event.getKeyValuePairs();
         assertEquals("dirty non-String value sanitized in native pair", "line1\\r\\nline2", kvps.get(0).value);
@@ -166,7 +167,22 @@ public class SLoggerAwareTests {
         log.error("This is an error", "data", flaky);
 
         LoggingEvent event = events.get(0);
-        assertEquals("This is an error data=clean", event.getMessage());
+        assertEquals("This is an error", event.getMessage());
         assertSame("a second toString() failure must not drop the entry", flaky, event.getKeyValuePairs().get(0).value);
+    }
+
+    @Test
+    public void reservedMessageKeyIsRenamedTest() {
+        log.error("This is an error", "message", "hello");
+
+        List<LogEntry> entries = ((AwareTestLogger) log.getSlfjLogger()).getEntries();
+        assertEquals("one warning entry per renamed key", 1, entries.size());
+        assertEquals(Level.WARN, entries.get(0).getLevel());
+        assertTrue(entries.get(0).getMessage().contains("renamed to 'message2'"));
+
+        LoggingEvent event = events.get(0);
+        assertEquals("This is an error", event.getMessage());
+        assertEquals("message2", event.getKeyValuePairs().get(0).key);
+        assertEquals("hello", event.getKeyValuePairs().get(0).value);
     }
 }

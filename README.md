@@ -15,14 +15,14 @@ This is human readable, but very difficult to parse by code in a log aggregation
 
 Instead, we can generate a message like this
 
-    Processed flight records recordCount=23 airlineCode=UA flightNumber=1234 airlineName=United
+    recordCount=23 airlineCode=UA flightNumber=1234 airlineName=United Processed flight records
 
 or, on runtimes that consume SLF4J 2.x fluent events (e.g. Logback), rendered by your runtime's
 own serializer from the native key/value data StructLog4J attaches to every log event, e.g. in JSON:
 
 ```json
 {
-  "message": "Processed flight records recordCount=23 airlineCode=UA flightNumber=1234 airlineName=United",
+  "message": "Processed flight records",
   "recordCount": 23,
   "airlineCode": "UA",
   "flightNumber": 1234,
@@ -65,7 +65,7 @@ Just pass in key/value pairs as parameters (all keys **must** be String, values 
 
 which would generate a log message like:
 
-    Starting processing user=johndoe@gmail.com tenantId=SOME_TENANT_ID
+    user=johndoe@gmail.com tenantId=SOME_TENANT_ID Starting processing
 
 ## Logging exceptions
 
@@ -81,7 +81,7 @@ important) and we will log its root cause message and the entire exception stack
 
 which would generate a log message like:
 
-    Error occurred during batch processing user=johndoe@gmail.com tenantId=SOME_TENANT_ID errorMessage="ORA-14094: Oracle Hates You"
+    user=johndoe@gmail.com tenantId=SOME_TENANT_ID errorMessage="ORA-14094: Oracle Hates You" Error occurred during batch processing
     ...followed by regular full stack trace of the exception...
 
 ## Enforcing custom logging format per object
@@ -105,7 +105,7 @@ Then you can just pass in the object instance directly, without the need to spec
 
 and that will generate a log entry like:
 
-    Starting processing user=johndoe@gmail.com tenantId=SOME_TENANT_ID
+    user=johndoe@gmail.com tenantId=SOME_TENANT_ID Starting processing
 
 ## All together now
 
@@ -120,7 +120,7 @@ You can mix and match all of these together without any issues:
 
 and you would get:
 
-    Error occurred during batch processing user=johndoe@gmail.com tenantId=SOME_TENANT_ID errorMessage="ORA-14094: Oracle Hates You" hostname=DEV_SERVER1
+    user=johndoe@gmail.com tenantId=SOME_TENANT_ID errorMessage="ORA-14094: Oracle Hates You" hostname=DEV_SERVER1 Error occurred during batch processing
     ...followed by regular full stack trace of the exception...
 
 ## Specifying mandatory context key/value pairs
@@ -137,16 +137,24 @@ Now these mandatory key/value pairs will be logged automatically on **every** lo
 # Logging Formats
 
 ## Key/Value Pairs
+Every key/value pair is attached to the log event as native SLF4J key/value data, and the runtime
+decides how to render it. There is no built-in text format any more, so a plain-text log line
+depends on the runtime and on your pattern:
 
-By default we log in the standard key/value pair format, e.g.:
+- **Logback** — the message is logged as it is, with no pair text in it. A `%msg` pattern prints
+  the message alone; add Logback's `%kvp` conversion to the pattern to render the pairs as well.
+  `%kvp` double-quotes every value (`user="Jacek"`), `%kvp{NONE}` renders them unquoted
+  (`user=Jacek`).
+- **Runtimes that do not consume fluent events** (Log4j2, JBoss LogManager/Quarkus,
+  `slf4j-simple`, `reload4j`) — SLF4J merges the pairs into the message text, pairs first and the
+  message last:
 
-    Starting processing user=johndoe@gmail.com tenantId=SOME_TENANT_ID
+        user=johndoe@gmail.com tenantId=SOME_TENANT_ID Starting processing
 
-No extra configuration is necesary.
+  Values that contain a space are quoted (`user="John Doe"`).
 
-In addition, on runtimes that consume SLF4J 2.x fluent events (e.g. Logback), every pair is
-attached to the log event as native key/value data — see "Migrating to StructLog4J 2.0" below
-for how to get structured JSON/YAML output from your runtime's own serializers.
+See "Migrating to StructLog4J 2.0" below for how to get structured JSON/YAML output from your
+runtime's own serializers.
 
 # Migrating to StructLog4J 2.0
 
@@ -155,13 +163,13 @@ StructLog4J no longer ships its own serializers — serialization is delegated t
 runtime. Users should use the default serializers shipped with Logback or any other runtime
 that uses the SLF4J API:
 
-- **Plain text**: nothing changes — the default key/value pair format is byte-identical to 1.x.
-  Logback also ships built-in key/value pattern support (`%kvp`), which renders the native pairs
-  in your pattern layout — note that the pairs are already part of the message, so a pattern using
-  both `%msg` and `%kvp` prints every pair twice.
+- **Plain text**: the message no longer carries the pairs. On Logback a `%msg` pattern prints the
+  message alone — add the built-in `%kvp` conversion to your pattern to keep the pairs in the text
+  (`%kvp` double-quotes every value, `%kvp{NONE}` renders them unquoted). On runtimes that do not
+  consume fluent events SLF4J merges the pairs into the message text, in front of the message.
 - **JSON / YAML**: remove the `structlog4j-json` / `structlog4j-yaml` dependency and the
-  `StructLog4J.setFormatter(JsonFormatter/YamlFormatter.getInstance())` call from your startup
-  code, and configure your runtime's own encoder instead. Logback ships no JSON encoder itself;
+  formatter setup from your startup code (the `StructLog4J` formatter API no longer exists), and
+  configure your runtime's own encoder instead. Logback ships no JSON encoder itself;
   the ecosystem-standard choice is
   [logstash-logback-encoder](https://github.com/logfellow/logstash-logback-encoder), which
   renders SLF4J key/value pairs as JSON fields.
@@ -171,13 +179,15 @@ The `structlog4j-test` module has been removed as well: the SLF4J test harness (
 builds a single module. That module was never published, so no dependency needs to be dropped.
 
 Under the hood, StructLog4J 2.0 emits every key/value pair through the SLF4J 2.x fluent API
-(`addKeyValue`), in addition to the formatted message. On runtimes that consume fluent events
-(e.g. Logback) each pair arrives as native event data with its original type — numbers, booleans
-and `null` stay typed — so structured encoders can render it directly, with no message parsing.
-The public `ILogger` / `SLoggerFactory` API and the plain-text output are unchanged, and custom
-message formatters via `StructLog4J.setFormatter` continue to work. Native pairs are attached
-regardless of the formatter in use, so a custom formatter that already serializes pairs into the
-message will have them duplicated as native fields in structured encoders. A value that is
+(`addKeyValue`) as native event data, and the message carries no pair text. On runtimes that
+consume fluent events (e.g. Logback) each pair arrives with its original type — numbers,
+booleans and `null` stay typed — so structured encoders can render it directly, with no message
+parsing.
+The public `ILogger` / `SLoggerFactory` API is unchanged. Custom message formatters are gone:
+`IFormatter`, `KeyValuePairFormatter` and `StructLog4J.setFormatter` / `getFormatter` have been
+removed, because the pairs now travel as native data instead of being serialized into the message.
+A pair with the key `message` is renamed to `message2` (with a warning), so that it cannot
+override the message field of a structured encoder — the 1.0 behaviour. A value that is
 neither a string, a number, a boolean nor `null` is handed to the runtime as the original
 object, so a structured encoder renders its whole structure — log the individual fields
 rather than the object.
@@ -185,15 +195,16 @@ rather than the object.
 Not every runtime consumes fluent events. **Logback** does — its `%kvp` pattern and encoders such
 as `logstash-logback-encoder` see the pairs as native data. **Log4j2's SLF4J adapter**,
 **JBoss LogManager (Quarkus)**, **`slf4j-simple`** and **`reload4j`** do not implement
-`org.slf4j.spi.LoggingEventAware`; with those runtimes the pairs stay in the message text only. The per-framework picture is in
+`org.slf4j.spi.LoggingEventAware`; with those runtimes SLF4J merges the pairs into the message
+text, in front of the message. The per-framework picture is in
 [Migrating to StructLog4J for 100% of the features](#migrating-to-structlog4j-for-100-of-the-features) below.
 
 # Migrating to StructLog4J for 100% of the features
 
-**With plain-text logging everything works exactly the same on every runtime.** The message,
-the key/value pairs, the level and the exceptions are identical whichever backend you use —
-nothing in this section changes that. The differences only show up when the runtime renders
-structured output (JSON or YAML).
+**Plain text is rendered by the runtime.** Logback prints the message alone (add `%kvp` to the
+pattern for the pairs), the other runtimes merge the pairs in front of the message. The message,
+the level and the exceptions are identical whichever backend you use. The differences show up
+when the runtime renders structured output (JSON or YAML).
 
 The structured features — each key/value pair as its own typed top-level field in JSON or
 YAML — need two things from the runtime:
@@ -206,11 +217,11 @@ YAML — need two things from the runtime:
    the pairs as fields — `logstash-logback-encoder` 7.4+ with `setIncludeKeyValuePairs(true)`,
    Spring Boot 3.4+ structured logging, or your own encoder.
 
-StructLog4J checks the first condition on every log call (`instanceof LoggingEventAware`). When
-the backend is not fluent-aware it does not attach native pairs at all: the pairs are already in
-the formatted message, and attaching them again would make SLF4J's
+StructLog4J attaches the pairs on every runtime. On a fluent-aware backend they reach the event
+as native data, with their original type. On a backend that is not fluent-aware, SLF4J's
 [`org.slf4j.helpers.DefaultLoggingEventBuilder`](https://www.slf4j.org/api/org/slf4j/helpers/DefaultLoggingEventBuilder.html)
-prepend them a second time. Nothing is lost for a human reader; the structured fields are.
+merges them into the message text, in front of the message — nothing is lost for a human reader,
+but there are no structured fields to query.
 
 ## JSON / YAML encoding
 
@@ -222,7 +233,7 @@ With both conditions met, every pair becomes a top-level field that keeps its ty
 ```json
 {
   "level": "ERROR",
-  "message": "This is an error user=Jacek tenant=System requestId=1234 flag=true",
+  "message": "This is an error",
   "user": "Jacek",
   "tenant": "System",
   "requestId": 1234,
@@ -230,17 +241,17 @@ With both conditions met, every pair becomes a top-level field that keeps its ty
 }
 ```
 
-The `message` field still carries the pairs, because StructLog4J's default formatter appends
-them there — the top-level fields above are the ones you can query in your log aggregation
-service.
+The `message` field carries the message alone — every pair appears exactly once, as a top-level
+field you can query in your log aggregation service.
 
-Without them, a JSON entry is a single `message` field holding the formatted text — no
+On a runtime that does not consume fluent events, there are no top-level fields at all: the
+pairs are merged into the message text, so the entry is a single `message` field — no
 top-level `user`, `requestId` or `flag` field to query in your log aggregation service:
 
 ```json
 {
   "level": "ERROR",
-  "message": "This is an error user=Jacek tenant=System requestId=1234 flag=true"
+  "message": "user=Jacek tenant=System requestId=1234 flag=true This is an error"
 }
 ```
 

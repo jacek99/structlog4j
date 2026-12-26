@@ -8,7 +8,7 @@ adopt it with no changes to its existing logging configuration.
 
 ## Modules
 
-- `structlog4j-api` — core `ILogger` / `SLoggerFactory` API, default key/value formatting, and the
+- `structlog4j-api` — core `ILogger` / `SLoggerFactory` API, native key/value pair emission, and the
   SLF4J test harness (`TestLoggerFactory`, `TestLogger`, `AwareTestLogger`) in its test sources
 
 ## Core Technologies

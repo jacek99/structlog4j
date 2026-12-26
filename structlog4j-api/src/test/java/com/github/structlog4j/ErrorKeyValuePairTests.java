@@ -63,7 +63,7 @@ public class ErrorKeyValuePairTests {
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
         // the second key was ignored even though it was valid, we simply could not rely on the order any more with corrupted keys
-        assertEquals(entries.toString(),"This is an error userName=test_user tenantId=TEST_TENANT errorMessage=\"Important exception\"",entries.get(1).getMessage());
+        assertEquals(entries.toString(),"userName=test_user tenantId=TEST_TENANT errorMessage=\"Important exception\" This is an error",entries.get(1).getMessage());
         // validate we did not lose the exception even if it was after the key that had the error
         assertTrue(entries.toString(),entries.get(1).getError().isPresent());
     }
@@ -119,7 +119,7 @@ public class ErrorKeyValuePairTests {
         assertEquals(entries.toString(),"Key with spaces was passed in from " + toLog.getClass() + ".toLog(): key with spaces",entries.get(0).getMessage());
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
-        assertEquals(entries.toString(),"This is an error key1=Value1",entries.get(1).getMessage());
+        assertEquals(entries.toString(),"key1=Value1 This is an error",entries.get(1).getMessage());
     }
 
 
@@ -140,6 +140,6 @@ public class ErrorKeyValuePairTests {
         assertEquals(entries.toString(),"Non-String or null key was passed in from " + toLog.getClass() + ".toLog(): null (null)",entries.get(0).getMessage());
 
         // validate that despite the error we still managed to process the log entry and logged as much as we could
-        assertEquals(entries.toString(),"This is an error key1=Value1",entries.get(1).getMessage());
+        assertEquals(entries.toString(),"key1=Value1 This is an error",entries.get(1).getMessage());
     }
 }

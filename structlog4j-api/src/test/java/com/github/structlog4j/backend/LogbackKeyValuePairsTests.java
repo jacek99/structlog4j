@@ -1,6 +1,7 @@
 package com.github.structlog4j.backend;
 
 import static com.github.structlog4j.test.TestUtils.initForTesting;
+import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
 import ch.qos.logback.classic.LoggerContext;
@@ -18,12 +19,13 @@ import java.nio.charset.StandardCharsets;
 
 /**
  * Proves the runtime received the entry as native key/value data: Logback's %kvp pattern renders the
- * pairs on their own. It is asserted separately from %msg, which prints the same pairs a second time.
+ * pairs on their own. The %msg pattern prints the message alone, because the message carries no pair text.
  */
 public class LogbackKeyValuePairsTests {
 
     private LoggerContext context;
     private ByteArrayOutputStream output;
+    private ch.qos.logback.classic.Logger logbackLogger;
     private SLogger log;
 
     @Before
@@ -33,18 +35,7 @@ public class LogbackKeyValuePairsTests {
         context.setMDCAdapter(new LogbackMDCAdapter());
         context.start();
         output = new ByteArrayOutputStream();
-        ch.qos.logback.classic.Logger logbackLogger = context.getLogger(LogbackKeyValuePairsTests.class.getName());
-        PatternLayoutEncoder encoder = new PatternLayoutEncoder();
-        encoder.setContext(context);
-        encoder.setPattern("%kvp");
-        encoder.start();
-        OutputStreamAppender<ILoggingEvent> appender = new OutputStreamAppender<>();
-        appender.setName("kvp");
-        appender.setContext(context);
-        appender.setEncoder(encoder);
-        appender.setOutputStream(output);
-        appender.start();
-        logbackLogger.addAppender(appender);
+        logbackLogger = context.getLogger(LogbackKeyValuePairsTests.class.getName());
         log = new SLogger(logbackLogger);
     }
 
@@ -55,10 +46,51 @@ public class LogbackKeyValuePairsTests {
 
     @Test
     public void rendersTheNativeKeyValuePairs() {
+        appendWithPattern("%kvp");
+
         log.error("This is an error", "user", "Jacek", "requestId", 1234, "nothing", null);
+
         String rendered = new String(output.toByteArray(), StandardCharsets.UTF_8);
         assertTrue(rendered, rendered.contains("user=\"Jacek\""));
         assertTrue(rendered, rendered.contains("requestId=\"1234\""));
         assertTrue(rendered, rendered.contains("nothing=\"null\""));
+    }
+
+    @Test
+    public void rendersUnquotedPairsWithNoneQuoteSpec() {
+        appendWithPattern("%kvp{NONE}");
+
+        log.error("This is an error", "user", "Jacek", "requestId", 1234, "nothing", null);
+
+        String rendered = new String(output.toByteArray(), StandardCharsets.UTF_8);
+        assertTrue(rendered, rendered.contains("user=Jacek"));
+        assertTrue(rendered, rendered.contains("requestId=1234"));
+        assertTrue(rendered, rendered.contains("nothing=null"));
+        assertFalse(rendered, rendered.contains("user=\"Jacek\""));
+    }
+
+    @Test
+    public void messagePatternShowsTheMessageAlone() {
+        appendWithPattern("%msg");
+
+        log.error("This is an error", "user", "Jacek");
+
+        String rendered = new String(output.toByteArray(), StandardCharsets.UTF_8);
+        assertTrue(rendered, rendered.trim().equals("This is an error"));
+        assertFalse(rendered, rendered.contains("user="));
+    }
+
+    private void appendWithPattern(String pattern) {
+        PatternLayoutEncoder encoder = new PatternLayoutEncoder();
+        encoder.setContext(context);
+        encoder.setPattern(pattern);
+        encoder.start();
+        OutputStreamAppender<ILoggingEvent> appender = new OutputStreamAppender<>();
+        appender.setName(pattern);
+        appender.setContext(context);
+        appender.setEncoder(encoder);
+        appender.setOutputStream(output);
+        appender.start();
+        logbackLogger.addAppender(appender);
     }
 }
