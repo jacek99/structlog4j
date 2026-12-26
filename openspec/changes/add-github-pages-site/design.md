@@ -2,7 +2,7 @@
 
 ## Context
 
-- StructLog4J has no website and no GitHub Pages site (the GitHub API reports none for `jacek99/structlog4j`), so the repository's README is the only description of the project.
+- StructLog4J has no website of its own (at planning time the GitHub API reported no Pages site for `jacek99/structlog4j`), so the repository's README is the only description of the project.
 - The artifacts are **not** published to a Maven repository (see "Building from source" in the README), so the page cannot advertise a `dependency` snippet — the hero carries a "Show on GitHub" call to action instead.
 - A finished, proven implementation of the same visual language already exists in the sibling repository `jacek99/opencode-openspec-plugin`: `site/index.html`, `site/style.css`, `site/site.js`, `.github/workflows/pages.yml` and the `open-site` mise task. That site's `style.css` is itself a direct transcription of the Anthropic design tokens, so copying it is copying the design language, not copying a lookalike.
 - The Anthropic design document is third-party analysis from `VoltAgent/awesome-design-md` (`design-md/anthropic/DESIGN.md`); it carries its own `analyzedBy` and license lines, which are kept verbatim in the copy stored in this repository.

@@ -65,32 +65,32 @@ The site's colors, typography, spacing and depth treatment SHALL follow the Anth
 - **THEN** the page renders on an ivory canvas with hairline-ruled elements and no drop shadows
 
 ### Requirement: A local command assembles and opens the site
-The project SHALL provide a task runner command that assembles the site's files and its image assets into a temporary directory and opens the main page from the file system, so a contributor can preview the site without a server and without a port.
+The project SHALL provide a task runner command that assembles the site's files into a temporary directory and opens the main page from the file system, so a contributor can preview the site without a server and without a port.
 
 #### Scenario: Local preview is started
 - **WHEN** a contributor runs the local site command
 - **THEN** the site is assembled into a temporary directory and the main page is opened from it
 
 ### Requirement: The site is published by a dedicated workflow
-The project SHALL publish the site through a GitHub Actions workflow that assembles the site's files and the repository's `img/` assets into the deployed artifact.
+The project SHALL publish the site through a GitHub Actions workflow that assembles the site's files into the deployed artifact.
 
 #### Scenario: Publication runs
 - **WHEN** a publication run starts
-- **THEN** the deployed artifact contains the site's files and the repository's image assets, and the site is published to GitHub Pages
+- **THEN** the deployed artifact contains the site's files, and the site is published to GitHub Pages
 
 #### Scenario: Workflow permissions are inspected
 - **WHEN** a reviewer inspects the publication workflow
 - **THEN** it requests read access to repository contents and the permissions needed to deploy to GitHub Pages, and no write access to repository contents
 
 ### Requirement: Publication runs on site changes to develop and can be started manually
-The publication workflow SHALL run for pushes to `develop` that change the site or the image assets it uses, SHALL NOT run for pushes to other branches, and SHALL be startable manually.
+The publication workflow SHALL run for pushes to `develop` that change the site, SHALL NOT run for pushes to other branches, and SHALL be startable manually.
 
 #### Scenario: Site change is pushed to develop
-- **WHEN** a commit touching the site or its image assets is pushed to `develop`
+- **WHEN** a commit touching the site is pushed to `develop`
 - **THEN** a publication run starts for that push
 
 #### Scenario: Unrelated change is pushed to develop
-- **WHEN** a commit touching neither the site nor its image assets is pushed to `develop`
+- **WHEN** a commit that does not touch the site is pushed to `develop`
 - **THEN** no publication run starts
 
 #### Scenario: Manual run
