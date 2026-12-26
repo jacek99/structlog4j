@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StructLog4J : structured logging for Java, on top of the SLF4J API</title>
+  <meta name="description" content="Structured logging Java, on top of the SLF4J API. Easily parsable key/value pairs, designed for LogStash, Splunk and ElasticSearch.">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+  <header class="nav-bar">
+    <div class="container nav-bar-inner">
+      <a class="wordmark" href="index.html">structlog4j</a>
+      <button class="nav-pill nav-menu-toggle" aria-expanded="false" aria-controls="nav-pills">☰ Menu</button>
+      <nav class="nav-pills" id="nav-pills">
+        <div class="nav-item">
+          <a class="nav-pill" href="#overview">Overview</a>
+          <div class="nav-item-sub">Structured<br>Logging</div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-pill" href="#usage">Usage</a>
+          <div class="nav-item-sub">Key/Value<br>Pairs</div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-pill" href="#formats">Formats</a>
+          <div class="nav-item-sub">JSON Encoding</div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-pill" href="#migration">Migration</a>
+          <div class="nav-item-sub">Upgrading<br>to 2.0</div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-pill" href="https://github.com/jacek99/structlog4j" target="_blank" rel="noopener">GitHub ↗</a>
+          <div class="nav-item-sub">Get the code</div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-pill" href="https://www.linkedin.com/in/jacekfurmankiewicz/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <div class="nav-item-sub">Author<br>Profile</div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-statement">
+    <div class="container">
+      <p class="statement">
+        <span class="lead">Structured logging for Java, on top of the SLF4J API.</span>
+        Log entries are easily parsable key/value pairs — designed for LogStash, Splunk
+        and ElasticSearch — and any application already using SLF4J adopts them without
+        touching its logging configuration.
+      </p>
+      <div class="install-strip">
+        <a class="button-primary" href="https://github.com/jacek99/structlog4j" target="_blank" rel="noopener">Show on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="section-count-bar">OVERVIEW</div>
+      <h2 class="section-title">Free text in, queryable fields out</h2>
+      <p class="section-intro">
+        A human-readable sentence is hard to parse in a log aggregation service — every
+        developer writes any format they like. StructLog4J attaches the context as native
+        key/value pairs instead, so the runtime renders each one as its own field.
+      </p>
+      <pre class="code-block">Processed flight records recordCount="23" airlineCode="UA" flightNumber="1234" airlineName="United"</pre>
+      <div class="feature-rows">
+        <div class="feature-row">
+          <h3>Native key/value data</h3>
+          <p>Every pair reaches the log event through the SLF4J 2.x fluent API, with its original type — it is never formatted into the message text.</p>
+        </div>
+        <div class="feature-row">
+          <h3>Drop-in for SLF4J</h3>
+          <p>No change to the existing logging configuration: instantiate a different logger and keep everything else.</p>
+        </div>
+        <div class="feature-row">
+          <h3>Ready for aggregation</h3>
+          <p>LogStash, Splunk and ElasticSearch receive indexable fields instead of free-form sentences, which makes log analysis trivial.</p>
+        </div>
+      </div>
+      <p class="section-more"><a href="https://github.com/jacek99/structlog4j#overview" target="_blank" rel="noopener">Read the full Overview in the README ↗</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="usage">
+    <div class="container">
+      <div class="section-count-bar">USAGE</div>
+      <h2 class="section-title">One logger, plain key/value pairs</h2>
+      <p class="section-intro">
+        <code>ILogger</code> mirrors the SLF4J levels and adds nothing else. Pass the pairs
+        as parameters — the keys are Strings, the values can be anything.
+      </p>
+      <pre class="code-block">private ILogger log = SLoggerFactory.getLogger(MyClass.class);
+
+log.info("Starting processing",
+    "user", securityContext.getPrincipal().getName(),
+    "tenantId", securityContext.getTenantId());</pre>
+      <div class="feature-rows">
+        <div class="feature-row">
+          <h3>Exceptions</h3>
+          <div>
+            <p>No separate API for a Throwable — pass it as one of the parameters and the root cause message and the full stack trace are logged with it.</p>
+            <pre class="code-block">} catch (Exception e) {
+    log.error("Error occurred during batch processing",
+        "user", securityContext.getPrincipal().getName(),
+        "tenantId", securityContext.getTenantId(),
+        e);
+}</pre>
+          </div>
+        </div>
+        <div class="feature-row">
+          <h3>Your own objects</h3>
+          <div>
+            <p>A POJO can implement <code>IToLog</code> to name its fields; the object is then passed directly, without repeating its key/value pairs.</p>
+            <pre class="code-block">public class TenantSecurityContext implements IToLog {
+
+    private String userName;
+    private String tenantId;
+
+    @Override
+    public Object[] toLog() {
+        return new Object[]{"userName",getUserName(),"tenantId",getTenantId()};
+    }
+}
+
+log.info("Starting processing",securityContext);</pre>
+          </div>
+        </div>
+        <div class="feature-row">
+          <h3>Mandatory context</h3>
+          <div>
+            <p><code>StructLog4J.setMandatoryContextSupplier(...)</code> adds pairs such as the host name or the service name to every entry, automatically.</p>
+            <pre class="code-block">StructLog4J.setMandatoryContextSupplier(() -> new Object[]{
+    "hostname", InetAddress.getLocalHost().getHostName(),
+    "serviceName","MyService"});</pre>
+          </div>
+        </div>
+      </div>
+      <p class="section-more"><a href="https://github.com/jacek99/structlog4j#usage" target="_blank" rel="noopener">Read the full Usage in the README ↗</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="formats">
+    <div class="container">
+      <div class="section-count-bar">LOGGING FORMATS</div>
+      <h2 class="section-title">The runtime renders the pairs</h2>
+      <p class="section-intro">
+        StructLog4J ships no serializer of its own — the logging runtime decides how a pair
+        is rendered.
+      </p>
+      <div class="feature-rows">
+        <div class="feature-row">
+          <h3>Plain text</h3>
+          <div>
+            <p>The <code>%msg %kvp</code> pattern renders the pairs into the message text.</p>
+            <pre class="code-block">Starting processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID"</pre>
+          </div>
+        </div>
+        <div class="feature-row">
+          <h3>JSON</h3>
+          <div>
+            <p>On a fluent-aware backend such as Logback, a pair-aware encoder turns every pair into a typed top-level field.</p>
+            <pre class="code-block">{
+  "level": "INFO",
+  "message": "Starting processing",
+  "user": "johndoe@gmail.com",
+  "tenantId": "SOME_TENANT_ID"
+}</pre>
+          </div>
+        </div>
+        <div class="feature-row">
+          <h3>Runtimes without fluent events</h3>
+          <p>Log4j2, JBoss LogManager, <code>slf4j-simple</code> and <code>reload4j</code> have SLF4J merge the pairs into the message text — nothing is lost for a human reader.</p>
+        </div>
+      </div>
+      <p class="section-more"><a href="https://github.com/jacek99/structlog4j#logging-formats" target="_blank" rel="noopener">Read the full Logging Formats in the README ↗</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="migration">
+    <div class="container">
+      <div class="section-count-bar">MIGRATING TO 2.0</div>
+      <h2 class="section-title">The formatters are gone</h2>
+      <p class="section-intro">
+        StructLog4J 2.0 delegates serialization to the logging runtime. The formatter
+        modules were removed, and the public <code>ILogger</code> /
+        <code>SLoggerFactory</code> API is unchanged.
+      </p>
+      <pre class="code-block">&lt;pattern&gt;%msg %kvp&lt;/pattern&gt;</pre>
+      <div class="feature-rows">
+        <div class="feature-row">
+          <h3>Drop the formatter modules</h3>
+          <p>Remove the formatter dependencies and the formatter setup, then configure your runtime's own encoder — <code>logstash-logback-encoder</code> is the ecosystem standard.</p>
+        </div>
+        <div class="feature-row">
+          <h3>Custom formatters removed</h3>
+          <p><code>IFormatter</code>, <code>KeyValuePairFormatter</code> and <code>StructLog4J.setFormatter</code> are gone: the pairs travel as native data instead of being serialized into the message.</p>
+        </div>
+        <div class="feature-row">
+          <h3>One module now</h3>
+          <p>The <code>structlog4j-test</code> module was removed as well — the SLF4J test harness lives in the <code>structlog4j-api</code> test sources, so the project builds a single module.</p>
+        </div>
+      </div>
+      <p class="section-more"><a href="https://github.com/jacek99/structlog4j#migrating-to-structlog4j-20" target="_blank" rel="noopener">Read the full Migration guide in the README ↗</a></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="wordmark">structlog4j</span>
+      <nav class="nav-pills">
+        <a class="nav-pill" href="https://github.com/jacek99/structlog4j" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="nav-pill" href="https://github.com/jacek99/structlog4j#readme" target="_blank" rel="noopener">README ↗</a>
+        <a class="nav-pill" href="https://www.linkedin.com/in/jacekfurmankiewicz/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </nav>
+      <span class="copyright">© 2026 Jacek Furmankiewicz</span>
+    </div>
+  </footer>
+
+</body>
+</html>
