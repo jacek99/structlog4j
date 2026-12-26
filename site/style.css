@@ -1,0 +1,279 @@
+/* Anthropic design language (docs/anthropic-DESIGN.md) applied to this site.
+   Depth comes from tone steps and 1px hairlines — no shadows anywhere. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  /* colors — every DESIGN.md color value */
+  --primary: #141413;
+  --on-primary: #faf9f5;
+  --charcoal: #30302e;
+  --control-dark: #262624;
+  --canvas: #faf9f5;
+  --surface-card: #f5f4ed;
+  --surface-strong: #e8e6dc;
+  --surface-dark: #141413;
+  --hairline: #dedcd1;
+  --hairline-strong: #c2c0b6;
+  --hairline-dark: #3d3d3a;
+  --ink: #141413;
+  --ink-muted: #5e5d59;
+  --ink-subtle: #87867f;
+  --ink-faint: #b0aea5;
+
+  /* spacing — 8px base, 80px gutter, 96px section rhythm */
+  --xxs: 4px;
+  --xs: 8px;
+  --sm: 12px;
+  --md: 16px;
+  --lg: 24px;
+  --xl: 32px;
+  --xxl: 48px;
+  --gutter: 80px;
+  --section: 96px;
+  --column: 1280px;
+
+  /* rounded */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-full: 9999px;
+
+  /* font substitutes sanctioned by DESIGN.md */
+  --sans: 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+.section[id] { scroll-margin-top: 96px; }
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 25.5px;
+}
+
+a { color: inherit; text-decoration: none; }
+p a:hover, .section-title a:hover, .section-count-bar a:hover { text-decoration: underline; }
+img { display: block; max-width: 100%; }
+
+.container {
+  max-width: var(--column);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* nav-bar: 84px canvas header, pill controls, hairline rule */
+.nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--canvas);
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline);
+}
+.nav-bar-inner {
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lg);
+}
+.wordmark {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 21px;
+  color: var(--ink);
+}
+.nav-pills { display: flex; align-items: flex-start; gap: var(--xs); flex-wrap: wrap; }
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 8px 12px 8px 16px;
+  border-radius: var(--r-full);
+  background: var(--surface-card);
+  color: var(--hairline-dark);
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.13px;
+}
+.nav-pill:hover { background: var(--surface-strong); color: var(--charcoal); }
+.nav-pill-active { background: var(--surface-strong); color: var(--charcoal); }
+.nav-pill-active:hover { background: var(--surface-strong); color: var(--charcoal); }
+.nav-item { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.nav-item-sub { font-size: 11px; line-height: 14px; color: var(--ink-subtle); text-align: center; }
+.nav-menu-toggle { display: none; border: 0; font-family: inherit; cursor: pointer; }
+
+/* hero-statement: bold sans lead flowing into serif at the same size */
+.hero-statement { padding: var(--section) 0; }
+.statement {
+  font-family: var(--serif);
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 51px;
+  letter-spacing: -0.41px;
+  max-width: 24em;
+}
+.statement .lead {
+  font-family: var(--sans);
+  font-weight: 600;
+}
+
+/* install strip */
+.install-strip {
+  display: flex;
+  align-items: center;
+  gap: var(--lg);
+  padding: var(--xl) 0;
+  flex-wrap: wrap;
+}
+.button-primary {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 12px 24px;
+  border-radius: var(--r-md);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 17px;
+  line-height: 25.5px;
+}
+.button-primary:hover { background: var(--charcoal); }
+
+/* sections: 96px section rhythm */
+.section { padding: var(--section) 0; }
+/* a section directly after a hero statement already gets its 96px rhythm
+   from the hero's bottom padding — don't stack a second 96px on top */
+.hero-statement + .section { padding-top: 0; }
+.section-alt { background: var(--surface-card); }
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 31px;
+  margin-bottom: var(--lg);
+}
+.section-intro {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 31px;
+  max-width: 36em;
+  margin-bottom: var(--xl);
+}
+
+/* hairline-ruled feature rows */
+.feature-rows { border-bottom: 1px solid var(--hairline); }
+.feature-row {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: var(--lg);
+  padding: var(--sm) 2px;
+  border-top: 1px solid var(--hairline);
+}
+.feature-row h3 {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 27px;
+}
+.feature-row p {
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--ink-muted);
+}
+
+.section-more {
+  margin-top: var(--lg);
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+/* inline code and code blocks */
+code {
+  font-family: var(--mono);
+  font-size: 13px;
+  background: var(--surface-strong);
+  color: var(--charcoal);
+  border-radius: var(--r-xs);
+  padding: 3px 4px;
+}
+.code-block {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 21px;
+  background: var(--surface-strong);
+  color: var(--charcoal);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-sm);
+  padding: var(--md);
+  margin: var(--md) 0;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* section-count-bar: mono uppercase label over a hairline */
+.section-count-bar {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.13px;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding: var(--lg) 0;
+  border-top: 1px solid var(--hairline);
+}
+
+/* footer: near-black closing band */
+.footer {
+  background: var(--surface-dark);
+  color: var(--ink-subtle);
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.13px;
+  padding: var(--xxl) 0;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lg);
+  flex-wrap: wrap;
+}
+.footer a { color: var(--ink-subtle); }
+.footer a:hover { color: var(--on-primary); }
+.footer .wordmark { color: var(--on-primary); }
+
+@media (max-width: 900px) {
+  .container { padding: 0 var(--lg); }
+  .feature-row { grid-template-columns: 1fr; gap: var(--xs); }
+  .statement { font-size: 28px; line-height: 36px; }
+  .section-intro { font-size: 18px; line-height: 27px; }
+  /* hamburger only once site.js adds html.js — no-JS keeps the wrapped pills.
+     Scoped to .nav-bar so the footer pills are untouched. */
+  html.js .nav-menu-toggle { display: inline-flex; }
+  html.js .nav-bar .nav-pills { display: none; }
+  /* menu opens as a panel over the page — content below stays put */
+  html.js .nav-bar.menu-open .nav-pills {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--sm);
+    padding: var(--sm) var(--lg) var(--md);
+    background: var(--canvas);
+    border-bottom: 1px solid var(--hairline);
+  }
+  /* stacked pills sit flush right, under the toggle */
+  html.js .nav-bar.menu-open .nav-item { align-items: flex-end; }
+}
