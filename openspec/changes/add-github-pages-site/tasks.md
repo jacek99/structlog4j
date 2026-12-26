@@ -19,11 +19,11 @@
 
 - [x] 4.1 Create `.github/workflows/pages.yml` that runs on `push` to `develop` filtered by the path `site/**` plus `workflow_dispatch`, with `permissions: contents: read, pages: write, id-token: write`, the `github-pages` environment, and `actions/checkout@v4` → `actions/configure-pages@v5` → assemble (`site/*` into `dist/`) → `actions/upload-pages-artifact@v3` → `actions/deploy-pages@v4`, and verify the file parses as YAML and every `uses:` is pinned to a major version (`python3 -c "import yaml;yaml.safe_load(open('.github/workflows/pages.yml'))"`)
 - [x] 4.2 Enable GitHub Pages for the repository with source *GitHub Actions* (repository setting, admin rights — `gh api repos/jacek99/structlog4j/pages` must return a site with `"build_type": "workflow"`)
-- [ ] 4.3 Trigger the publication workflow manually (`gh workflow run pages.yml --ref develop`) and verify the run succeeds and reports a deployment URL (`gh run list --workflow pages.yml`)
+- [x] 4.3 Trigger the publication workflow manually (`gh workflow run pages.yml --ref develop`) and verify the run succeeds and reports a deployment URL (`gh run list --workflow pages.yml`)
 
 ## 5. Verification
 
-- [ ] 5.1 Fetch the published site over HTTP and verify the wordmark and the four section anchors are served (`curl -sS "$URL" | grep -c 'structlog4j'` and `curl -sS "$URL" | grep -c 'id="overview"\|id="usage"\|id="formats"\|id="migration"'` returns 4)
+- [x] 5.1 Fetch the published site over HTTP and verify the wordmark and the four section anchors are served (`curl -sS "$URL" | grep -c 'structlog4j'` and `curl -sS "$URL" | grep -c 'id="overview"\|id="usage"\|id="formats"\|id="migration"'` returns 4)
 - [x] 5.2 Verify the site loads no third-party JavaScript, analytics or cookies — the only external request is the Google Fonts stylesheet (`grep -o 'src="http[^"]*"' site/index.html` returns nothing and `grep -ci 'gtag\|analytics\|cookie' site/index.html site/site.js` returns 0)
 - [x] 5.3 Refresh the code knowledge graph for the finished change (`code-review-graph update`), as required by the repository's agent rules
 
