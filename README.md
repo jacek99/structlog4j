@@ -13,12 +13,13 @@ Standard Java messages look something like this
 
 This is human readable, but very difficult to parse by code in a log aggregation serivce, as every developer can enter any free form text they want, in any format.
 
-Instead, we can generate a message like this
+Instead, we can generate a log entry like this
 
-    recordCount=23 airlineCode=UA flightNumber=1234 airlineName=United Processed flight records
+    Processed flight records recordCount="23" airlineCode="UA" flightNumber="1234" airlineName="United"
 
-or, on runtimes that consume SLF4J 2.x fluent events (e.g. Logback), rendered by your runtime's
-own serializer from the native key/value data StructLog4J attaches to every log event, e.g. in JSON:
+On Logback that is the message followed by the key/value pairs, rendered by the `%msg %kvp`
+pattern. The pairs are attached to the log event as native key/value data, so your runtime's own
+serializer renders them as typed fields, e.g. in JSON:
 
 ```json
 {
@@ -63,9 +64,9 @@ Just pass in key/value pairs as parameters (all keys **must** be String, values 
                 "user", securityContext.getPrincipal().getName(),
                 "tenanId",securityContext.getTenantId());
 
-which would generate a log message like:
+which would generate a log entry like (Logback, `%msg %kvp`):
 
-    user=johndoe@gmail.com tenantId=SOME_TENANT_ID Starting processing
+    Starting processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID"
 
 ## Logging exceptions
 
@@ -81,7 +82,7 @@ important) and we will log its root cause message and the entire exception stack
 
 which would generate a log message like:
 
-    user=johndoe@gmail.com tenantId=SOME_TENANT_ID errorMessage="ORA-14094: Oracle Hates You" Error occurred during batch processing
+    Error occurred during batch processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID" errorMessage="ORA-14094: Oracle Hates You"
     ...followed by regular full stack trace of the exception...
 
 ## Enforcing custom logging format per object
@@ -103,9 +104,9 @@ Then you can just pass in the object instance directly, without the need to spec
 
     log.info("Starting processing",securityContext);
 
-and that will generate a log entry like:
+and that will generate a log entry like (Logback, `%msg %kvp`):
 
-    user=johndoe@gmail.com tenantId=SOME_TENANT_ID Starting processing
+    Starting processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID"
 
 ## All together now
 
@@ -120,7 +121,7 @@ You can mix and match all of these together without any issues:
 
 and you would get:
 
-    user=johndoe@gmail.com tenantId=SOME_TENANT_ID errorMessage="ORA-14094: Oracle Hates You" hostname=DEV_SERVER1 Error occurred during batch processing
+    Error occurred during batch processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID" errorMessage="ORA-14094: Oracle Hates You" hostname="DEV_SERVER1"
     ...followed by regular full stack trace of the exception...
 
 ## Specifying mandatory context key/value pairs
@@ -144,7 +145,9 @@ depends on the runtime and on your pattern:
 - **Logback** — the message is logged as it is, with no pair text in it. A `%msg` pattern prints
   the message alone; add Logback's `%kvp` conversion to the pattern to render the pairs as well.
   `%kvp` double-quotes every value (`user="Jacek"`), `%kvp{NONE}` renders them unquoted
-  (`user=Jacek`).
+  (`user=Jacek`). With the usual `%msg %kvp` pattern a line reads:
+
+        Starting processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID"
 - **Runtimes that do not consume fluent events** (Log4j2, JBoss LogManager/Quarkus,
   `slf4j-simple`, `reload4j`) — SLF4J merges the pairs into the message text, pairs first and the
   message last:
