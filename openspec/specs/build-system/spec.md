@@ -16,15 +16,15 @@ The repository SHALL build with the Gradle version pinned in `mise.toml`, invoke
 - **WHEN** the repository tree is inspected
 - **THEN** no `gradlew`, `gradlew.bat`, or `gradle/wrapper/` directory exists
 
-### Requirement: Java 21 floor
-All modules SHALL compile and test against Java 21, and the build SHALL fail with a clear error when run with an older JDK.
+### Requirement: Java 17 floor
+All modules SHALL compile and test against Java 17, and the build SHALL fail with a clear error when run with an older JDK.
 
-#### Scenario: Build on Java 21
-- **WHEN** `gradle build` runs under JDK 21
-- **THEN** the single module (structlog4j-api) compiles and its tests pass
+#### Scenario: Build on Java 17
+- **WHEN** `gradle build` runs under JDK 17
+- **THEN** the single module (structlog4j-api) compiles and its tests pass, and the published artifact carries Java 17 bytecode
 
 #### Scenario: Older JDK rejected
-- **WHEN** the build is invoked with a JDK older than 21
+- **WHEN** the build is invoked with a JDK older than 17
 - **THEN** it fails with a toolchain error instead of producing lower-version artifacts
 
 ### Requirement: Test-only backend dependencies stay out of the artifact

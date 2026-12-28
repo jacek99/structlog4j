@@ -1,6 +1,6 @@
 [tools]
 gradle = "9.9.4"
-java = "zulu-21"
+java = "zulu-17"
 
 [tasks.open-site]
 description = "Assemble the deployable site (site/ pages), then open it from the file system (no server, no port)"

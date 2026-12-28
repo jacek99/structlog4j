@@ -13,7 +13,7 @@ adopt it with no changes to its existing logging configuration.
 
 ## Core Technologies
 
-- Java 21
+- Java 17
 - Gradle 9.9.4 (single-module build, Kotlin DSL, managed by mise)
 - SLF4J 2.x (logging API)
 - Lombok (compile-only)
@@ -35,7 +35,7 @@ GitHub Actions workflow `.github/workflows/ci.yml` verifies every change on the 
 - **Triggers**: pull requests targeting `develop` (opened, pushed, reopened, marked
   ready for review) and pushes to `develop` after a merge.
 - **Build**: `mise exec -- gradle clean build` on the same mise-pinned toolchain
-  (Gradle 9.9.4, Java 21) used locally — compile, SpotBugs + FindSecBugs, tests.
+  (Gradle 9.9.4, Java 17) used locally — compile, SpotBugs + FindSecBugs, tests.
 - **Test results**: the run summary lists every JUnit test case with its outcome
   (Gradle's JUnit XML rendered by `dorny/test-reporter`); the run fails when the
   build produced no test results at all.

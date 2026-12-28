@@ -84,13 +84,8 @@ public class ErrorKeyValuePairTests {
 
     @Test
     public void iToLogWithWrongNumberOfParametersTest() {
-        IToLog toLog = new IToLog() {
-            @Override
-            public Object[] toLog() {
-                // do not return second key
-                return new Object[]{"key1","Value1","key2"};
-            }
-        };
+        // do not return second key
+        IToLog toLog = () -> new Object[]{"key1","Value1","key2"};
 
         log.error("This is an error",toLog);
 
@@ -104,13 +99,8 @@ public class ErrorKeyValuePairTests {
 
     @Test
     public void iToLogWithKeyWithSpacesTest() {
-        IToLog toLog = new IToLog() {
-            @Override
-            public Object[] toLog() {
-                // do not return second key
-                return new Object[]{"key1","Value1","key with spaces","Value 2"};
-            }
-        };
+        // do not return second key
+        IToLog toLog = () -> new Object[]{"key1","Value1","key with spaces","Value 2"};
 
         log.error("This is an error",toLog);
 
@@ -125,13 +115,8 @@ public class ErrorKeyValuePairTests {
 
     @Test
     public void iToLogWithNullKeyTest() {
-        IToLog toLog = new IToLog() {
-            @Override
-            public Object[] toLog() {
-                // do not return second key
-                return new Object[]{"key1","Value1",null,"Value 2"};
-            }
-        };
+        // do not return second key
+        IToLog toLog = () -> new Object[]{"key1","Value1",null,"Value 2"};
 
         log.error("This is an error",toLog);
 

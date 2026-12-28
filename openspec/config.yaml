@@ -10,7 +10,7 @@ context: |
   Modules:
   - structlog4j-api — core ILogger / SLoggerFactory API, native key/value pair emission, and the
     SLF4J test harness (TestLoggerFactory, TestLogger, AwareTestLogger) in its test sources
-  Stack: Java 21, Gradle 9.9.4 single-module build (Kotlin DSL, mise-pinned), SLF4J 2.x,
+  Stack: Java 17, Gradle 9.9.4 single-module build (Kotlin DSL, mise-pinned), SLF4J 2.x,
   Lombok (compile-only), SpotBugs + FindSecBugs.
   Test scope only: Logback, logstash-logback-encoder (JSON), SnakeYAML (YAML).
   Build & test: gradle build (compiles and runs check: SpotBugs + FindSecBugs + tests), gradle test.

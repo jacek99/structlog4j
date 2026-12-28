@@ -134,12 +134,7 @@ public class SLoggerAwareTests {
 
     @Test
     public void sanitizedNonStringValuesAndKeysTest() {
-        Object dirty = new Object() {
-            @Override
-            public String toString() {
-                return "line1\r\nline2";
-            }
-        };
+        Object dirty = new DirtyValue();
         log.error("This is an error","data",dirty,"bad\nkey","x");
 
         LoggingEvent event = events.get(0);
@@ -154,16 +149,7 @@ public class SLoggerAwareTests {
 
     @Test
     public void throwingToStringKeepsEntryTest() {
-        Object flaky = new Object() {
-            private int calls = 0;
-            @Override
-            public String toString() {
-                if (++calls > 1) {
-                    throw new IllegalStateException("boom");
-                }
-                return "clean";
-            }
-        };
+        Object flaky = new FlakyValue();
         log.error("This is an error", "data", flaky);
 
         LoggingEvent event = events.get(0);
@@ -184,5 +170,25 @@ public class SLoggerAwareTests {
         assertEquals("This is an error", event.getMessage());
         assertEquals("message2", event.getKeyValuePairs().get(0).key);
         assertEquals("hello", event.getKeyValuePairs().get(0).value);
+    }
+
+    /** Non-String value whose toString() carries a line break. */
+    private static final class DirtyValue {
+        @Override
+        public String toString() {
+            return "line1\r\nline2";
+        }
+    }
+
+    /** Value that fails on the second toString() call. */
+    private static final class FlakyValue {
+        private int calls = 0;
+        @Override
+        public String toString() {
+            if (++calls > 1) {
+                throw new IllegalStateException("boom");
+            }
+            return "clean";
+        }
     }
 }
