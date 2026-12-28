@@ -290,9 +290,33 @@ and 1.5.x bytecode, `logstash-logback-encoder` 8.1, the Dropwizard 5.0.3 jars, t
 binding and the Log4j2 SLF4J adapter. The JUL rows (Helidon, Vert.x, Open Liberty, Payara) and
 Play Framework follow the frameworks' documented defaults and were not re-verified.
 
+# Getting the library
+
+Releases are published to [Maven Central](https://central.sonatype.com/) under `io.github.jacek99.structlog4j:structlog4j-api`:
+
+```xml
+<dependency>
+    <groupId>io.github.jacek99.structlog4j</groupId>
+    <artifactId>structlog4j-api</artifactId>
+    <version>2.0.0</version>
+</dependency>
+```
+
+```kotlin
+implementation("io.github.jacek99.structlog4j:structlog4j-api:2.0.0")
+```
+
+Snapshot builds of every merge to `develop` are published to Central's snapshot repository,
+`https://central.sonatype.com/repository/maven-snapshots/`. Add it as a repository and use a
+`-SNAPSHOT` version:
+
+```kotlin
+maven { url = uri("https://central.sonatype.com/repository/maven-snapshots/") }
+```
+
 ## Building from source
 
-The artifacts are not yet published to a Maven repository. Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
+Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
 
 Run `mise install` once and activate mise, then build and test with the pinned Gradle:
 
@@ -300,6 +324,34 @@ Run `mise install` once and activate mise, then build and test with the pinned G
     gradle test
 
 The build runs tests and SpotBugs with FindSecBugs, and creates library, sources, and Javadoc JARs in each module's `build/libs/` directory.
+
+# Releasing
+
+Publishing is automated by the [Publish workflow](https://github.com/jacek99/structlog4j/actions/workflows/publish.yml):
+every push to `develop` publishes an unsigned `-SNAPSHOT` build to Central's snapshot repository, and every
+published GitHub release publishes a signed release to Maven Central.
+
+## One-time setup
+
+1. Generate a passphrase-protected GPG signing key and publish its public key to a keyserver (Central validates
+   releases against keyservers), then export the armored private key with `gpg --export-secret-keys --armor <key id>`.
+2. Mint a Central Portal user token (central.sonatype.com → user token) and enable SNAPSHOTs for the namespace.
+3. Add the repository secrets `MAVEN_CENTRAL_USERNAME` and `MAVEN_CENTRAL_PASSWORD` (the Portal token pair) —
+   the snapshot job uses these.
+4. Create the `maven-central` environment and add the same `MAVEN_CENTRAL_USERNAME` / `MAVEN_CENTRAL_PASSWORD`
+   plus `SIGNING_KEY` (the armored private key) and `SIGNING_KEY_PASSWORD` — the release job uses these, and no
+   other workflow can read them. (Environment approval rules are unavailable on personal-account repositories,
+   so the release job runs without a manual approval step.)
+
+## Cutting a release
+
+1. Set `version` in `gradle.properties` to the release version (no `-SNAPSHOT` suffix) and merge to `develop`.
+2. Tag the release commit `v<version>` (e.g. `v2.0.0`) and publish a GitHub release from that tag. The release
+   job fails unless the tag is exactly `v<version>` and the version is not a SNAPSHOT.
+3. The job builds, signs, uploads and publishes automatically once Central validation passes — a published release
+   is permanent and cannot be withdrawn, so check the tag and version before publishing the release.
+4. Set `version` back to the next `-SNAPSHOT` on `develop`. While `develop` carries a release version, the
+   snapshot job fails by design.
 
 # License
 

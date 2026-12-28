@@ -1,0 +1,93 @@
+name: Publish
+
+on:
+  push:
+    branches: [develop]
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    name: Publish SNAPSHOT
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: publish-snapshot-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Require SNAPSHOT version
+        run: |
+          VERSION="$(grep -E '^version=' gradle.properties | head -1 | cut -d= -f2)"
+          if [[ "$VERSION" != *-SNAPSHOT ]]; then
+            echo "::error::gradle.properties declares version '$VERSION' — develop must carry a -SNAPSHOT version"
+            exit 1
+          fi
+
+      - name: Install toolchain (mise)
+        uses: jdx/mise-action@v5
+
+      - name: Cache Gradle
+        uses: actions/cache@v5
+        with:
+          path: ~/.gradle/caches
+          key: gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle.kts', 'gradle.properties') }}
+          restore-keys: gradle-${{ runner.os }}-
+
+      - name: Build
+        run: mise exec -- gradle build
+
+      - name: Publish SNAPSHOT
+        env:
+          ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          ORG_GRADLE_PROJECT_mavenCentralPassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+        run: mise exec -- gradle :structlog4j-api:publishToMavenCentral --no-configuration-cache
+
+  release:
+    name: Publish release
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: maven-central
+    concurrency:
+      group: publish-release-${{ github.event.release.tag_name }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - name: Require release version matching tag
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          VERSION="$(grep -E '^version=' gradle.properties | head -1 | cut -d= -f2)"
+          if [[ "$VERSION" == *-SNAPSHOT ]]; then
+            echo "::error::gradle.properties declares version '$VERSION' — a release requires a non-SNAPSHOT version"
+            exit 1
+          fi
+          if [[ "v$VERSION" != "$RELEASE_TAG" ]]; then
+            echo "::error::release tag '$RELEASE_TAG' does not match version '$VERSION' — expected tag 'v$VERSION'"
+            exit 1
+          fi
+
+      - name: Install toolchain (mise)
+        uses: jdx/mise-action@v5
+
+      - name: Build
+        run: mise exec -- gradle build
+
+      - name: Publish release
+        env:
+          ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          ORG_GRADLE_PROJECT_mavenCentralPassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+          ORG_GRADLE_PROJECT_signingInMemoryKey: ${{ secrets.SIGNING_KEY }}
+          ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.SIGNING_KEY_PASSWORD }}
+        run: mise exec -- gradle :structlog4j-api:publishAndReleaseToMavenCentral --no-configuration-cache
