@@ -49,6 +49,8 @@ dependencies {
 }
 
 tasks.test {
-    // deterministic binding: the harness provider wins over the Logback provider on the test classpath
+    // deterministic binding: the harness provider wins over the Logback provider on the test classpath;
+    // the ClassNotFoundException stack trace from Gradle's own test-worker bootstrap is expected noise —
+    // that classloader cannot see the test classpath, while the tests below bind the harness provider and pass
     systemProperty("slf4j.provider", "org.slf4j.impl.TestSLF4JServiceProvider")
 }
