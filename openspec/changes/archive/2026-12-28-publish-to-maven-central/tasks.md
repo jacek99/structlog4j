@@ -26,7 +26,7 @@
 - [x] 4.1 Generate a passphrase-protected GPG key, publish its public key to a keyserver and export the armored private key — verify `gpg --list-secret-keys` shows the key and the keyserver serves the public key
 - [x] 4.2 Mint a Central Portal user token and enable SNAPSHOTs for the namespace — verify the Portal lists the namespace with snapshots enabled and the token authenticates
 - [x] 4.3 Create the repository secrets `MAVEN_CENTRAL_USERNAME` and `MAVEN_CENTRAL_PASSWORD`, and the `maven-central` environment holding the same token plus `SIGNING_KEY` and `SIGNING_KEY_PASSWORD` (no approval rule: environment protection rules are unavailable on personal-account repositories; owner accepted automatic releases) — verified with `gh secret list` and `gh api repos/:owner/:repo/environments`
-- [ ] 4.4 Merge to `develop` and verify the snapshot job publishes `2.0.0-SNAPSHOT` and that it resolves from the Central snapshot repository; if the upload fails with 403, enable snapshots for the exact group `io.github.jacek99.structlog4j` and re-run the job
+- [x] 4.4 Merge to `develop` and verify the snapshot job publishes `2.0.0-SNAPSHOT` and that it resolves from the Central snapshot repository; if the upload fails with 403, enable snapshots for the exact group `io.github.jacek99.structlog4j` and re-run the job
 
 ## 5. Integration checks
 
