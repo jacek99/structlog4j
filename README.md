@@ -308,7 +308,7 @@ Play Framework follow the frameworks' documented defaults and were not re-verifi
 
 # Building from source
 
-Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
+Build locally with Java 17 and Gradle 9.9.4, both pinned in `mise.toml`.
 
 Run `mise install` once and activate mise, then build and test with the pinned Gradle:
 
