@@ -160,12 +160,12 @@ The publishing plugin SHALL be declared at an exact version and SHALL resolve fr
 
 ### Requirement: Consumer and maintainer documentation
 
-The README SHALL state the Maven and Gradle coordinates of the published artifact and the repository URL consumers must add to resolve SNAPSHOT versions, and SHALL describe the release procedure: set a release version, tag `v<version>`, publish a GitHub release, then restore a `-SNAPSHOT` version on `develop`.
+The README SHALL state the Maven and Gradle coordinates of the published artifact, and SHALL describe the release procedure: set a release version, tag `v<version>`, publish a GitHub release, then restore a `-SNAPSHOT` version on `develop`.
 
 #### Scenario: Consumer finds the coordinates
 
 - **WHEN** a consumer reads the README
-- **THEN** they find the coordinates for Maven and Gradle and the snapshot repository URL
+- **THEN** they find the coordinates for Maven and Gradle
 
 #### Scenario: Maintainer finds the release procedure
 
