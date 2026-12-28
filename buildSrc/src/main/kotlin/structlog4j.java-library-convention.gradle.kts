@@ -46,7 +46,7 @@ tasks.withType<Javadoc>().configureEach {
 }
 
 // guards the toolchain pin above: the published jar must stay Java 17 bytecode (major version 61)
-val verifyJava17Bytecode by tasks.registering {
+val verifyJava17Bytecode = tasks.register("verifyJava17Bytecode") {
     val jarFile = tasks.named<Jar>("jar").flatMap { it.archiveFile }
     inputs.file(jarFile)
     doLast {

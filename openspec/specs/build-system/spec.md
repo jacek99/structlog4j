@@ -66,3 +66,10 @@ All build logic SHALL be written in Kotlin DSL scripts and a shared buildSrc con
 #### Scenario: Groovy scripts gone
 - **WHEN** the repository's build files are listed
 - **THEN** every build script is a `*.gradle.kts` file and the legacy `*.gradle` scripts are absent
+
+### Requirement: Deprecation-free build
+The build SHALL emit no Gradle deprecation warnings, keeping it compatible with the next major Gradle version. A full build run with all warnings enabled SHALL end without the "Deprecated Gradle features were used" summary.
+
+#### Scenario: Clean build with all warnings enabled
+- **WHEN** `gradle clean build --warning-mode all` runs on the mise-pinned Gradle
+- **THEN** the output contains no deprecation warning and no "Deprecated Gradle features were used" summary line, and the build succeeds
