@@ -5,6 +5,22 @@
 Structured logging Java, on top of the SLF4J API.
 Designed to generate easily parsable log messages for consumption in services such as LogStash, Splunk, ElasticSearch, etc.
 
+# Getting the library
+
+Releases are published to [Maven Central](https://central.sonatype.com/) under `io.github.jacek99.structlog4j:structlog4j-api`:
+
+```xml
+<dependency>
+    <groupId>io.github.jacek99.structlog4j</groupId>
+    <artifactId>structlog4j-api</artifactId>
+    <version>2.0.0</version>
+</dependency>
+```
+
+```kotlin
+implementation("io.github.jacek99.structlog4j:structlog4j-api:2.0.0")
+```
+
 # Overview
 
 Standard Java messages look something like this
@@ -290,31 +306,7 @@ and 1.5.x bytecode, `logstash-logback-encoder` 8.1, the Dropwizard 5.0.3 jars, t
 binding and the Log4j2 SLF4J adapter. The JUL rows (Helidon, Vert.x, Open Liberty, Payara) and
 Play Framework follow the frameworks' documented defaults and were not re-verified.
 
-# Getting the library
-
-Releases are published to [Maven Central](https://central.sonatype.com/) under `io.github.jacek99.structlog4j:structlog4j-api`:
-
-```xml
-<dependency>
-    <groupId>io.github.jacek99.structlog4j</groupId>
-    <artifactId>structlog4j-api</artifactId>
-    <version>2.0.0</version>
-</dependency>
-```
-
-```kotlin
-implementation("io.github.jacek99.structlog4j:structlog4j-api:2.0.0")
-```
-
-Snapshot builds of every merge to `develop` are published to Central's snapshot repository,
-`https://central.sonatype.com/repository/maven-snapshots/`. Add it as a repository and use a
-`-SNAPSHOT` version:
-
-```kotlin
-maven { url = uri("https://central.sonatype.com/repository/maven-snapshots/") }
-```
-
-## Building from source
+# Building from source
 
 Build locally with Java 21 and Gradle 9.9.4, both pinned in `mise.toml`.
 
