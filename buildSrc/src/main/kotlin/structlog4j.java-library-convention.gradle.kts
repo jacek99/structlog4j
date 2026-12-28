@@ -12,8 +12,8 @@ java {
     toolchain {
         languageVersion.set(JavaLanguageVersion.of(21))
     }
-    withSourcesJar()
-    withJavadocJar()
+    // sources/javadoc jars are owned by the publishing plugin (applied in structlog4j-api) —
+    // withSourcesJar()/withJavadocJar() here would produce the same archives twice
 }
 
 val lombokVersion = providers.gradleProperty("lombokVersion")

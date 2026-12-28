@@ -1,5 +1,36 @@
 plugins {
     id("structlog4j.java-library-convention")
+    id("com.vanniktech.maven.publish") version "0.37.0"
+}
+
+mavenPublishing {
+    publishToMavenCentral()
+    signAllPublications()
+
+    pom {
+        name = "StructLog4J"
+        description = "Structured logging for Java, on top of the SLF4J API. Designed to generate easily parsable log messages for consumption in services such as LogStash, Splunk, ElasticSearch, etc."
+        url = "https://github.com/jacek99/structlog4j"
+        licenses {
+            license {
+                name = "MIT License"
+                url = "https://opensource.org/licenses/MIT"
+            }
+        }
+        developers {
+            developer {
+                id = "jacek99"
+                name = "Jacek Furmankiewicz"
+                email = "jacek99@gmail.com"
+                url = "https://github.com/jacek99"
+            }
+        }
+        scm {
+            url = "https://github.com/jacek99/structlog4j"
+            connection = "scm:git:git://github.com/jacek99/structlog4j.git"
+            developerConnection = "scm:git:ssh://git@github.com/jacek99/structlog4j.git"
+        }
+    }
 }
 
 val slf4jVersion = providers.gradleProperty("slf4jVersion")
