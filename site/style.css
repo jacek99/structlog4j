@@ -219,6 +219,30 @@ code {
   white-space: pre;
 }
 
+/* copy control: a button overlaid on the top-right corner of a code snippet */
+.code-wrap { position: relative; margin: var(--md) 0; }
+.code-wrap .code-block { margin: 0; }
+.copy-button {
+  position: absolute;
+  top: var(--xs);
+  right: var(--xs);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-xs);
+  background: var(--surface-card);
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+.copy-button:hover { color: var(--ink); border-color: var(--hairline-strong); }
+.copy-button .copied-icon { display: none; }
+.copy-button-copied .copy-icon { display: none; }
+.copy-button-copied .copied-icon { display: block; }
+
 /* section-count-bar: mono uppercase label over a hairline */
 .section-count-bar {
   font-family: var(--mono);
