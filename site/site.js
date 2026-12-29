@@ -19,6 +19,50 @@ for (const pill of document.querySelectorAll(".nav-pills .nav-pill")) {
   })
 }
 
+// Copy control: puts the code snippet next to the button on the clipboard.
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text)
+  }
+  // Insecure context (the local file:// preview): fall back to a temporary selection.
+  return new Promise((resolve, reject) => {
+    const area = document.createElement("textarea")
+    area.value = text
+    area.setAttribute("readonly", "")
+    area.style.position = "fixed"
+    area.style.opacity = "0"
+    document.body.appendChild(area)
+    area.select()
+    let copied = false
+    try {
+      copied = document.execCommand("copy")
+    } catch {
+      copied = false
+    }
+    document.body.removeChild(area)
+    copied ? resolve() : reject(new Error("copy is not available"))
+  })
+}
+
+for (const button of document.querySelectorAll(".copy-button")) {
+  button.addEventListener("click", async () => {
+    const code = button.parentElement.querySelector("pre")
+    if (!code) return
+    try {
+      await copyText(code.textContent)
+    } catch {
+      return
+    }
+    button.dataset.label ??= button.getAttribute("aria-label")
+    button.setAttribute("aria-label", "Copied")
+    button.classList.add("copy-button-copied")
+    setTimeout(() => {
+      button.classList.remove("copy-button-copied")
+      button.setAttribute("aria-label", button.dataset.label)
+    }, 2000)
+  })
+}
+
 // Extend the static copyright range once the calendar moves past 2026.
 const year = new Date().getFullYear()
 if (year > 2026) {
