@@ -144,7 +144,9 @@
 log.info("Starting processing",
     "user", securityContext.getPrincipal().getName(),
     "tenantId", securityContext.getTenantId());</pre>
-      <div class="feature-rows">
+      <p class="output-label">Log output:</p>
+      <pre class="code-block output-block">Starting processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID"</pre>
+      <div class="feature-rows feature-rows-stacked">
         <div class="feature-row">
           <h3>Exceptions</h3>
           <div>
@@ -155,6 +157,10 @@ log.info("Starting processing",
         "tenantId", securityContext.getTenantId(),
         e);
 }</pre>
+            <p class="output-label">Log output:</p>
+            <pre class="code-block output-block">Error occurred during batch processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID" errorMessage="ORA-14094: Oracle Hates You"
+java.lang.RuntimeException: ORA-14094: Oracle Hates You
+...</pre>
           </div>
         </div>
         <div class="feature-row">
@@ -173,6 +179,8 @@ log.info("Starting processing",
 }
 
 log.info("Starting processing",securityContext);</pre>
+            <p class="output-label">Log output:</p>
+            <pre class="code-block output-block">Starting processing userName="johndoe@gmail.com" tenantId="SOME_TENANT_ID"</pre>
           </div>
         </div>
         <div class="feature-row">
@@ -182,6 +190,8 @@ log.info("Starting processing",securityContext);</pre>
             <pre class="code-block">StructLog4J.setMandatoryContextSupplier(() -> new Object[]{
     "hostname", InetAddress.getLocalHost().getHostName(),
     "serviceName","MyService"});</pre>
+            <p class="output-label">Log output:</p>
+            <pre class="code-block output-block">Starting processing user="johndoe@gmail.com" tenantId="SOME_TENANT_ID" hostname="DEV_SERVER1" serviceName="MyService"</pre>
           </div>
         </div>
       </div>

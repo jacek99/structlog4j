@@ -174,11 +174,18 @@ img { display: block; max-width: 100%; }
 .feature-rows { border-bottom: 1px solid var(--hairline); }
 .feature-row {
   display: grid;
-  grid-template-columns: 340px 1fr;
+  grid-template-columns: 340px minmax(0, 1fr);
   gap: var(--lg);
   padding: var(--sm) 2px;
   border-top: 1px solid var(--hairline);
 }
+/* Usage section: heading above its text and samples, one column */
+.feature-rows-stacked .feature-row {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--lg);
+}
+/* the prose keeps the measure it had in the two-column layout */
+.feature-rows-stacked .feature-row p { max-width: 50em; }
 .feature-row h3 {
   font-size: 21px;
   font-weight: 700;
@@ -188,6 +195,16 @@ img { display: block; max-width: 100%; }
   font-size: 15px;
   line-height: 22px;
   color: var(--ink-muted);
+}
+/* output-label: mono caption above a log output block.
+   p.output-label (not .output-label) so it wins over .feature-row p above */
+p.output-label {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.13px;
+  color: var(--ink-muted);
+  margin: var(--lg) 0 var(--xxs);
 }
 
 .section-more {
@@ -217,6 +234,13 @@ code {
   margin: var(--md) 0;
   overflow-x: auto;
   white-space: pre;
+}
+
+/* log output blocks: wrap the long entry line instead of stretching the row.
+   Placed after .code-block so it wins (equal specificity, later rule). */
+.output-block {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
 }
 
 /* copy control: a button overlaid on the top-right corner of a code snippet */
@@ -277,7 +301,7 @@ code {
 
 @media (max-width: 900px) {
   .container { padding: 0 var(--lg); }
-  .feature-row { grid-template-columns: 1fr; gap: var(--xs); }
+  .feature-row { grid-template-columns: minmax(0, 1fr); gap: var(--xs); }
   .statement { font-size: 28px; line-height: 36px; }
   .section-intro { font-size: 18px; line-height: 27px; }
   /* hamburger only once site.js adds html.js — no-JS keeps the wrapped pills.
